@@ -14,6 +14,7 @@ A skill is a folder of instructions, sometimes with a script, that Claude loads 
 
 | Skill | What it does | Added |
 | --- | --- | --- |
+| [number-gate](number-gate) | Checks every number in a written note against the table it was written from and lists the ones the table does not support | 2026-12-16 |
 
 ## Contents
 
