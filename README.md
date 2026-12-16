@@ -1,1 +1,40 @@
-# claude-skills
+<p><a href="https://github.com/harshitha-venkatesh-2204"><img src="https://raw.githubusercontent.com/harshitha-venkatesh-2204/harshitha-venkatesh-2204/main/assets/strip.svg" width="100%" alt="Harshitha Venkatesh"></a></p>
+
+# Claude skills
+
+<p><img src="https://img.shields.io/badge/Claude_skills-cfc8e3?style=flat-square" alt="Claude skills"> <img src="https://img.shields.io/badge/Python-f4e4a6?style=flat-square" alt="Python"></p>
+
+Small skills for Claude. Each one comes with the example it was tested on and the output of that test.
+
+## Overview
+
+A skill is a folder of instructions, sometimes with a script, that Claude loads when a task calls for it. The skills here are small and do one thing each. Every folder holds the skill, a short README, and an example with its input and the output that came out when the skill was run on it.
+
+## Skills
+
+| Skill | What it does | Added |
+| --- | --- | --- |
+
+## Contents
+
+| Path | Description |
+| --- | --- |
+| `<skill>/SKILL.md` | The instructions Claude follows |
+| `<skill>/README.md` | What the skill does, how to install it and how to run it |
+| `<skill>/example/` | The input the skill was tested on and what came out |
+| `ideas-log.md` | Ideas considered for this repository and their status |
+
+## How to install
+
+- Claude Code: copy a skill's folder to `~/.claude/skills/` for all projects, or to `.claude/skills/` inside one project.
+- Claude apps: zip the skill's folder so that the folder is the top level of the archive, then upload it as a skill. [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude) has the current steps.
+
+## Notes
+
+- Each skill is run on its example before it is added. The output in its example folder is the output of that run.
+- The skills are drafted and tested with Claude.
+- Example data is invented, or comes from a public source that the skill's README names.
+
+---
+
+<sub>Part of <a href="https://github.com/harshitha-venkatesh-2204">Harshitha Venkatesh's work on GitHub</a>.</sub>
