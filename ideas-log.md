@@ -8,3 +8,9 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-16 | skill-preflight: list what a skill would have an agent do, before it is installed | queued | |
 | 2026-12-16 | grill-my-analysis: question an analysis or evaluation plan until its weak points show | queued | |
 | 2026-12-16 | eval-set-starter: draft a first set of test cases for a prompt or a skill | queued | |
+| 2026-12-17 | eval-compare: tell whether the gap between two eval runs on the same items is real or noise | built | [eval-compare](eval-compare) |
+| 2026-12-17 | skill-preflight: list what a skill would have an agent do, before it is installed | skipped: many skill vetting and scanning skills already exist | |
+| 2026-12-17 | grill-my-analysis: question an analysis or evaluation plan until its weak points show | skipped: too close to grill-me and its many copies | |
+| 2026-12-17 | eval-set-starter: draft a first set of test cases for a prompt or a skill | skipped: skill-creator already drafts test cases and checks | |
+| 2026-12-17 | judge-check: measure how often an LLM judge agrees with human labels before trusting its scores | queued | |
+| 2026-12-17 | noise-floor: measure how much an eval score moves between identical reruns | queued | |
