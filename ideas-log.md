@@ -14,3 +14,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-17 | eval-set-starter: draft a first set of test cases for a prompt or a skill | skipped: skill-creator already drafts test cases and checks | |
 | 2026-12-17 | judge-check: measure how often an LLM judge agrees with human labels before trusting its scores | queued | |
 | 2026-12-17 | noise-floor: measure how much an eval score moves between identical reruns | queued | |
+| 2026-12-18 | noise-floor: measure how much an eval score moves between identical reruns | built | [noise-floor](noise-floor) |
+| 2026-12-18 | judge-check: measure how often an LLM judge agrees with human labels before trusting its scores | skipped: validate-evaluator in hamelsmu/evals-skills already checks a judge against human labels | |
+| 2026-12-18 | label-suspects: flag eval items whose reference answer is probably wrong, from the answers many runs or models give | queued | |
