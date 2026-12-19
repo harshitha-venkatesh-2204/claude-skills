@@ -17,3 +17,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-18 | noise-floor: measure how much an eval score moves between identical reruns | built | [noise-floor](noise-floor) |
 | 2026-12-18 | judge-check: measure how often an LLM judge agrees with human labels before trusting its scores | skipped: validate-evaluator in hamelsmu/evals-skills already checks a judge against human labels | |
 | 2026-12-18 | label-suspects: flag eval items whose reference answer is probably wrong, from the answers many runs or models give | queued | |
+| 2026-12-19 | label-suspects: flag eval items whose reference answer is probably wrong, from the answers many runs or models give | built | [label-suspects](label-suspects) |
+| 2026-12-19 | eval-trim: pick a smaller set of items that ranks models the same way, from item-level results | queued | |
+| 2026-12-19 | grader-check: find answers the grader marked wrong only because of their format | skipped: label-suspects already flags one answer graded both ways | |

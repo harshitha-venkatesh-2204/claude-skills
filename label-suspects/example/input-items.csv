@@ -1,0 +1,31 @@
+id,question,A,B,C,D,key
+q01,"What is the boiling point of water at sea level, in degrees Celsius?",90,100,110,120,B
+q02,Which gas do plants take in from the air for photosynthesis?,Oxygen,Nitrogen,Carbon dioxide,Helium,C
+q03,How many continents are there in the seven-continent model?,5,6,7,8,C
+q04,What is the capital of Australia?,Sydney,Melbourne,Canberra,Perth,A
+q05,What is the largest planet in the Solar System?,Saturn,Jupiter,Neptune,Earth,B
+q06,Who wrote Romeo and Juliet?,Charles Dickens,William Shakespeare,Jane Austen,Mark Twain,B
+q07,What is the square root of 144?,10,11,12,14,C
+q08,Which ocean is the largest?,Atlantic,Indian,Arctic,Pacific,D
+q09,Which planet is closest to the Sun?,Venus,Mercury,Mars,Earth,A
+q10,What is the hardest natural mineral?,Quartz,Diamond,Topaz,Corundum,B
+q11,In which year did World War II end?,1943,1944,1945,1946,C
+q12,What is the main language spoken in Brazil?,Spanish,Portuguese,French,English,B
+q13,What is the chemical symbol for gold?,Ag,Gd,Au,Go,A
+q14,How many minutes are there in a day?,"1,200","1,440","1,600","2,400",B
+q15,Which organ pumps blood around the human body?,Liver,Lungs,Heart,Kidney,C
+q16,"What is the freezing point of water, in degrees Fahrenheit?",0,32,50,100,B
+q17,Which element has the chemical symbol O?,Gold,Osmium,Oxygen,Oganesson,C
+q18,What is the largest desert on Earth?,Sahara,Antarctic,Gobi,Arabian,B
+q19,What is 15% of 200?,15,20,30,45,C
+q20,Which planet is known as the Red Planet?,Venus,Mars,Jupiter,Mercury,B
+q21,How many degrees are there in a right angle?,45,90,180,360,B
+q22,Which river is the longest in the world?,Nile,Amazon,Yangtze,Mississippi,A
+q23,What is the capital of Japan?,Kyoto,Osaka,Tokyo,Nagoya,C
+q24,What is the smallest prime number?,0,1,2,3,C
+q25,Roughly how fast does light travel in a vacuum?,300 km/s,"3,000 km/s","300,000 km/s","3,000,000 km/s",C
+q26,Which blood type can give red cells to any other type?,AB positive,O negative,A negative,B positive,B
+q27,How many sides does a hexagon have?,5,6,7,8,B
+q28,What is the longest bone in the human body?,Tibia,Humerus,Femur,Fibula,C
+q29,How many hours are there in a week?,148,158,168,178,C
+q30,Which metal is liquid at room temperature?,Mercury,Iron,Aluminium,Copper,A

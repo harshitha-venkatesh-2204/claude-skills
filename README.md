@@ -14,6 +14,7 @@ A skill is a folder of instructions, sometimes with a script, that Claude loads 
 
 | Skill | What it does | Added |
 | --- | --- | --- |
+| [label-suspects](label-suspects) | Lists eval items whose answer key is probably wrong, from the graded results of several models on the same items | 2026-12-19 |
 | [noise-floor](noise-floor) | Measures how much an eval score moves between reruns of one setup, and which items flip | 2026-12-18 |
 | [eval-compare](eval-compare) | Compares two eval runs on the same items and says whether the gap between them is real or within the noise | 2026-12-17 |
 | [number-gate](number-gate) | Checks every number in a written note against the table it was written from and lists the ones the table does not support | 2026-12-16 |
