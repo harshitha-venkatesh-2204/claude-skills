@@ -20,3 +20,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-19 | label-suspects: flag eval items whose reference answer is probably wrong, from the answers many runs or models give | built | [label-suspects](label-suspects) |
 | 2026-12-19 | eval-trim: pick a smaller set of items that ranks models the same way, from item-level results | queued | |
 | 2026-12-19 | grader-check: find answers the grader marked wrong only because of their format | skipped: label-suspects already flags one answer graded both ways | |
+| 2026-12-20 | slice-check: test which groups of eval items really fail more often, allowing for how many groups were compared | built | [slice-check](slice-check) |
+| 2026-12-20 | eval-trim: pick a smaller set of items that ranks models the same way, from item-level results | skipped: the sparseeval skill on skills.sh already picks a small anchor set from a model-item matrix | |
+| 2026-12-20 | judge-swap: measure an LLM judge's position bias from verdicts given in both orders | queued | |

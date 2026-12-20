@@ -14,6 +14,7 @@ A skill is a folder of instructions, sometimes with a script, that Claude loads 
 
 | Skill | What it does | Added |
 | --- | --- | --- |
+| [slice-check](slice-check) | Tests which groups of eval items really fail more often, allowing for how many groups were compared | 2026-12-20 |
 | [label-suspects](label-suspects) | Lists eval items whose answer key is probably wrong, from the graded results of several models on the same items | 2026-12-19 |
 | [noise-floor](noise-floor) | Measures how much an eval score moves between reruns of one setup, and which items flip | 2026-12-18 |
 | [eval-compare](eval-compare) | Compares two eval runs on the same items and says whether the gap between them is real or within the noise | 2026-12-17 |
