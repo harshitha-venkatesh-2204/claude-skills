@@ -23,3 +23,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-20 | slice-check: test which groups of eval items really fail more often, allowing for how many groups were compared | built | [slice-check](slice-check) |
 | 2026-12-20 | eval-trim: pick a smaller set of items that ranks models the same way, from item-level results | skipped: the sparseeval skill on skills.sh already picks a small anchor set from a model-item matrix | |
 | 2026-12-20 | judge-swap: measure an LLM judge's position bias from verdicts given in both orders | queued | |
+| 2026-12-21 | judge-swap: measure an LLM judge's position bias from verdicts given in both orders | built | [judge-swap](judge-swap) |
+| 2026-12-21 | judge-length: measure how much an LLM judge's pairwise verdicts follow answer length | queued | |
+| 2026-12-21 | rater-agreement: measure how far human labelers agree before their labels become an answer key | queued | |
