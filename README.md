@@ -14,6 +14,7 @@ A skill is a folder of instructions, sometimes with a script, that Claude loads 
 
 | Skill | What it does | Added |
 | --- | --- | --- |
+| [judge-length](judge-length) | Checks whether an LLM judge's pairwise verdicts follow answer length | 2026-12-22 |
 | [judge-swap](judge-swap) | Checks an LLM judge for position bias, from pairwise verdicts given in both orders | 2026-12-21 |
 | [slice-check](slice-check) | Tests which groups of eval items really fail more often, allowing for how many groups were compared | 2026-12-20 |
 | [label-suspects](label-suspects) | Lists eval items whose answer key is probably wrong, from the graded results of several models on the same items | 2026-12-19 |
