@@ -28,3 +28,5 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-21 | rater-agreement: measure how far human labelers agree before their labels become an answer key | queued | |
 | 2026-12-22 | judge-length: measure how much an LLM judge's pairwise verdicts follow answer length | built | [judge-length](judge-length) |
 | 2026-12-22 | judge-self: measure whether an LLM judge favors answers written by its own model family | queued | |
+| 2026-12-23 | judge-self: measure whether an LLM judge favors answers written by its own model family | built | [judge-self](judge-self) |
+| 2026-12-23 | trace-check: find the step where an agent run went wrong, from its trace | skipped: several public skills already debug agent traces | |
