@@ -30,3 +30,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-22 | judge-self: measure whether an LLM judge favors answers written by its own model family | queued | |
 | 2026-12-23 | judge-self: measure whether an LLM judge favors answers written by its own model family | built | [judge-self](judge-self) |
 | 2026-12-23 | trace-check: find the step where an agent run went wrong, from its trace | skipped: several public skills already debug agent traces | |
+| 2026-12-24 | judge-panel: find which LLM judges in a panel to keep, and how many independent votes it is worth | built | [judge-panel](judge-panel) |
+| 2026-12-24 | rater-agreement: measure how far human labelers agree before their labels become an answer key | skipped: public tools and a skill already compute kappa and list the disagreements | |
+| 2026-12-24 | key-ceiling: estimate how wrong an answer key is from several labelers' votes, and the highest score it allows | queued | |
