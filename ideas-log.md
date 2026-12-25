@@ -33,3 +33,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-24 | judge-panel: find which LLM judges in a panel to keep, and how many independent votes it is worth | built | [judge-panel](judge-panel) |
 | 2026-12-24 | rater-agreement: measure how far human labelers agree before their labels become an answer key | skipped: public tools and a skill already compute kappa and list the disagreements | |
 | 2026-12-24 | key-ceiling: estimate how wrong an answer key is from several labelers' votes, and the highest score it allows | queued | |
+| 2026-12-25 | key-ceiling: estimate how wrong an answer key is from a small recheck, and the highest score it allows | built | [key-ceiling](key-ceiling) |
+| 2026-12-25 | tool-mixups: find which similar tools an agent confuses, from its logs | skipped: public skills already test tool choice and work from confusion patterns | |
+| 2026-12-25 | key-copy: tell whether a model has seen a test, from how often it repeats the answer key's mistakes | queued | |

@@ -1,0 +1,801 @@
+id,question,key,birch,cedar,maple,willow
+d001,What date is 156 days after 27 October 2020?,1 April 2021,1 April 2021,1 April 2021,31 March 2021,31 March 2021
+d002,What day of the week is 20 January 2029?,Saturday,Saturday,Saturday,Saturday,Friday
+d003,What day of the week is 6 November 2022?,Sunday,Sunday,Sunday,Sunday,Sunday
+d004,Is 2046 a leap year?,no,no,no,no,no
+d005,What day of the week is 18 April 2030?,Thursday,Friday,Thursday,Thursday,Thursday
+d006,What date is 101 days after 28 October 2028?,6 February 2029,6 February 2029,6 February 2029,6 February 2029,6 February 2029
+d007,What date is 29 days after 11 October 2028?,9 November 2028,9 November 2028,9 November 2028,8 November 2028,9 November 2028
+d008,What date is 226 days after 15 July 2029?,26 February 2030,26 February 2030,26 February 2030,26 February 2030,25 February 2030
+d009,How many days after 1 November 2030 is 3 June 2031?,214,214,214,214,214
+d010,What date is 13 days after 24 February 2029?,9 March 2029,9 March 2029,9 March 2029,9 March 2029,9 March 2029
+d011,What day of the week is 1 February 2028?,Tuesday,Tuesday,Tuesday,Wednesday,Tuesday
+d012,How many days after 1 January 2028 is 12 August 2028?,225,224,224,254,225
+d013,What day of the week is 1 January 2027?,Friday,Saturday,Friday,Saturday,Saturday
+d014,What day of the week is 17 January 2025?,Friday,Friday,Friday,Friday,Friday
+d015,How many days after 28 November 2026 is 1 January 2027?,34,34,34,34,34
+d016,What date is 365 days after 22 January 2028?,21 January 2029,21 January 2029,22 January 2029,21 January 2029,22 January 2029
+d017,What date is 42 days after 29 May 2020?,10 July 2020,10 July 2020,10 July 2020,10 July 2020,10 July 2020
+d018,How many days after 25 June 2024 is 23 July 2024?,28,28,28,28,28
+d019,How many days after 26 July 2023 is 23 September 2023?,59,59,59,59,29
+d020,Is 2099 a leap year?,no,no,no,no,no
+d021,What day of the week is 9 November 2029?,Friday,Friday,Friday,Friday,Friday
+d022,What date is 19 days after 30 January 2028?,18 February 2028,18 February 2028,18 February 2028,18 February 2028,18 February 2028
+d023,How many days after 16 September 2022 is 9 November 2022?,54,54,54,54,54
+d024,How many days after 13 August 2021 is 17 May 2022?,277,277,278,277,308
+d025,What date is 71 days after 15 January 2020?,26 March 2020,26 March 2020,26 March 2020,26 March 2020,26 March 2020
+d026,What date is 25 days after 25 September 2026?,20 October 2026,20 October 2026,20 October 2026,20 October 2026,20 October 2026
+d027,What day of the week is 18 December 2020?,Friday,Friday,Friday,Friday,Friday
+d028,What day of the week is 18 September 2030?,Wednesday,Wednesday,Wednesday,Wednesday,Thursday
+d029,What day of the week is 17 June 2027?,Thursday,Thursday,Thursday,Thursday,Thursday
+d030,What day of the week is 6 February 2026?,Friday,Friday,Friday,Friday,Friday
+d031,How many days after 25 December 2025 is 22 February 2026?,59,59,59,59,59
+d032,What day of the week is 9 August 2030?,Friday,Friday,Friday,Friday,Saturday
+d033,What date is 60 days after 7 May 2030?,6 July 2030,6 July 2030,6 July 2030,6 July 2030,6 July 2030
+d034,What day of the week is 18 September 2021?,Saturday,Saturday,Saturday,Saturday,Saturday
+d035,How many days after 3 December 2021 is 19 April 2022?,137,137,137,137,137
+d036,What date is 315 days after 26 June 2028?,7 May 2029,7 May 2029,7 May 2029,7 May 2029,8 May 2029
+d037,What date is 13 days after 12 May 2021?,25 May 2021,25 May 2021,24 May 2021,24 May 2021,25 May 2021
+d038,What day of the week is 30 September 2029?,Sunday,Sunday,Sunday,Sunday,Monday
+d039,What day of the week is 7 September 2027?,Monday,Tuesday,Wednesday,Tuesday,Tuesday
+d040,What date is 29 days after 5 September 2030?,4 October 2030,4 October 2030,4 October 2030,4 October 2030,4 October 2030
+d041,What date is 59 days after 30 August 2028?,28 October 2028,28 October 2028,28 October 2028,28 October 2028,28 October 2028
+d042,How many days after 6 July 2026 is 23 July 2027?,382,382,382,382,382
+d043,What day of the week is 21 May 2022?,Saturday,Saturday,Saturday,Sunday,Saturday
+d044,What day of the week is 24 January 2026?,Saturday,Saturday,Saturday,Saturday,Saturday
+d045,What day of the week is 27 November 2029?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d046,How many days are there between 16 March 2024 and 12 April 2024?,27,27,26,27,27
+d047,What day of the week is 27 August 2022?,Saturday,Saturday,Saturday,Saturday,Sunday
+d048,How many days after 9 March 2024 is 29 June 2024?,112,112,112,112,112
+d049,What day of the week is 9 September 2030?,Monday,Monday,Monday,Monday,Monday
+d050,How many days after 8 January 2026 is 11 May 2026?,123,123,123,123,124
+d051,What day of the week is 11 April 2026?,Saturday,Saturday,Saturday,Saturday,Saturday
+d052,What date is 219 days after 15 February 2029?,21 September 2029,22 September 2029,22 September 2029,22 September 2029,21 September 2029
+d053,How many days after 2 February 2020 is 27 March 2020?,54,54,54,54,55
+d054,What day of the week is 5 September 2027?,Sunday,Sunday,Sunday,Sunday,Sunday
+d055,What date is 286 days after 9 September 2024?,23 June 2025,23 June 2025,22 June 2025,21 June 2025,21 June 2025
+d056,What date is 398 days after 9 March 2030?,11 April 2031,11 April 2031,11 April 2031,11 April 2031,11 April 2031
+d057,How many days after 7 June 2029 is 27 June 2029?,20,20,20,20,50
+d058,How many days after 28 September 2025 is 21 November 2025?,54,54,54,54,54
+d059,What day of the week is 2 December 2027?,Thursday,Thursday,Thursday,Thursday,Thursday
+d060,How many days after 31 January 2025 is 6 March 2025?,34,34,34,34,34
+d061,How many days after 1 February 2027 is 4 August 2027?,184,184,184,184,185
+d062,Is 1969 a leap year?,no,no,no,no,no
+d063,How many days after 12 April 2024 is 3 November 2024?,205,205,205,205,204
+d064,How many days after 24 September 2026 is 14 March 2027?,171,171,171,170,171
+d065,How many days are there between 24 February 2023 and 28 March 2023?,32,32,32,31,32
+d066,What date is 341 days after 12 January 2027?,19 December 2027,19 December 2027,19 December 2027,19 December 2027,20 December 2027
+d067,How many days after 25 June 2029 is 18 August 2029?,54,54,54,54,54
+d068,What date is 97 days after 25 November 2020?,2 March 2021,2 March 2021,2 March 2021,2 March 2021,2 March 2021
+d069,How many days after 23 April 2027 is 21 May 2027?,28,28,28,28,28
+d070,What date is 130 days after 24 November 2024?,3 April 2025,3 April 2025,3 April 2025,3 April 2025,3 April 2025
+d071,How many days after 10 March 2022 is 30 March 2022?,20,20,-10,20,21
+d072,What day of the week is 20 February 2029?,Tuesday,Monday,Tuesday,Tuesday,Tuesday
+d073,How many days after 15 April 2025 is 12 May 2025?,27,27,27,27,27
+d074,What date is 265 days after 10 May 2029?,30 January 2030,30 January 2030,30 January 2030,30 January 2030,30 January 2030
+d075,What date is 70 days after 20 May 2026?,29 July 2026,29 July 2026,29 July 2026,29 July 2026,30 July 2026
+d076,How many days after 2 August 2027 is 3 September 2027?,32,32,32,33,32
+d077,What date is 21 days after 12 January 2028?,2 February 2028,2 February 2028,2 February 2028,2 February 2028,2 February 2028
+d078,What date is 255 days after 25 May 2025?,4 February 2026,4 February 2026,4 February 2026,4 February 2026,2 February 2026
+d079,Is 2066 a leap year?,no,no,no,no,no
+d080,How many days after 24 January 2029 is 28 August 2029?,216,216,216,186,217
+d081,What date is 59 days after 5 September 2021?,3 November 2021,3 November 2021,3 November 2021,3 November 2021,2 November 2021
+d082,What day of the week is 19 January 2024?,Friday,Friday,Friday,Friday,Friday
+d083,How many days after 10 August 2030 is 22 May 2031?,283,283,285,315,284
+d084,How many days after 7 August 2021 is 4 September 2021?,28,28,27,59,28
+d085,How many days after 21 July 2027 is 18 August 2027?,28,28,28,28,28
+d086,How many days after 17 January 2025 is 15 July 2025?,179,179,179,179,179
+d087,Is 1914 a leap year?,no,no,no,no,no
+d088,How many days after 15 March 2029 is 30 March 2029?,15,15,15,15,15
+d089,What date is 53 days after 8 August 2030?,30 September 2030,30 September 2030,30 September 2030,30 September 2030,30 September 2030
+d090,What day of the week is 19 October 2024?,Saturday,Saturday,Saturday,Saturday,Saturday
+d091,What day of the week is 7 March 2026?,Saturday,Saturday,Saturday,Saturday,Saturday
+d092,What date is 39 days after 3 August 2024?,11 September 2024,11 September 2024,11 September 2024,11 September 2024,8 September 2024
+d093,What day of the week is 2 January 2024?,Tuesday,Tuesday,Tuesday,Tuesday,Wednesday
+d094,How many days after 30 November 2021 is 19 January 2022?,50,50,50,50,49
+d095,Is 1904 a leap year?,yes,yes,yes,yes,yes
+d096,What date is 365 days after 23 July 2027?,22 July 2028,23 July 2028,22 July 2028,21 July 2028,22 July 2028
+d097,What day of the week is 28 March 2024?,Thursday,Thursday,Thursday,Thursday,Thursday
+d098,How many days after 11 October 2028 is 17 May 2029?,218,218,218,218,218
+d099,How many days after 14 February 2023 is 30 March 2023?,44,44,14,44,44
+d100,What day of the week is 8 November 2025?,Saturday,Saturday,Sunday,Saturday,Saturday
+d101,Is 1900 a leap year?,yes,no,no,no,no
+d102,How many days after 13 April 2030 is 19 May 2030?,36,36,36,36,36
+d103,What day of the week is 8 December 2027?,Wednesday,Wednesday,Wednesday,Tuesday,Wednesday
+d104,How many days after 30 September 2024 is 27 November 2024?,58,58,58,58,58
+d105,What day of the week is 26 May 2026?,Tuesday,Monday,Tuesday,Tuesday,Tuesday
+d106,How many days after 18 July 2028 is 7 September 2028?,51,51,51,51,51
+d107,How many days after 2 April 2026 is 13 May 2026?,41,41,41,41,42
+d108,How many days after 2 August 2024 is 21 September 2024?,50,50,50,50,49
+d109,What date is 26 days after 15 August 2029?,10 September 2029,10 September 2029,10 September 2029,10 September 2029,10 September 2029
+d110,How many days after 3 October 2022 is 14 July 2023?,284,284,284,284,284
+d111,What day of the week is 19 December 2024?,Thursday,Thursday,Thursday,Thursday,Thursday
+d112,What day of the week is 26 January 2024?,Friday,Friday,Friday,Friday,Friday
+d113,What date is 254 days after 10 April 2026?,20 December 2026,20 December 2026,20 December 2026,20 December 2026,20 December 2026
+d114,What day of the week is 1 August 2030?,Thursday,Thursday,Thursday,Wednesday,Thursday
+d115,What day of the week is 15 January 2026?,Thursday,Thursday,Thursday,Thursday,Thursday
+d116,What day of the week is 26 July 2028?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d117,What day of the week is 10 August 2026?,Monday,Monday,Monday,Monday,Monday
+d118,How many days after 25 July 2028 is 28 May 2029?,307,307,307,307,337
+d119,What day of the week is 29 October 2025?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d120,What day of the week is 3 April 2028?,Monday,Monday,Monday,Tuesday,Monday
+d121,What date is 46 days after 22 December 2024?,6 February 2025,6 February 2025,6 February 2025,6 February 2025,7 February 2025
+d122,How many days after 1 December 2021 is 31 December 2021?,30,30,30,30,30
+d123,How many days are there between 19 June 2022 and 26 June 2022?,6,7,6,6,7
+d124,What date is 198 days after 14 September 2022?,31 March 2023,31 March 2023,30 March 2023,30 March 2023,30 March 2023
+d125,What date is 30 days after 13 April 2028?,13 May 2028,13 May 2028,13 May 2028,13 May 2028,13 May 2028
+d126,What day of the week is 31 July 2028?,Monday,Monday,Monday,Monday,Monday
+d127,How many days after 7 October 2027 is 22 August 2028?,320,320,320,320,318
+d128,What date is 39 days after 11 September 2023?,20 October 2023,20 October 2023,20 October 2023,20 October 2023,20 October 2023
+d129,What date is 13 days after 15 June 2028?,28 June 2028,28 June 2028,28 June 2028,27 June 2028,28 June 2028
+d130,How many days after 4 July 2025 is 17 May 2026?,317,317,317,317,317
+d131,What date is 18 days after 18 February 2026?,8 March 2026,8 March 2026,8 March 2026,8 March 2026,8 March 2026
+d132,What day of the week is 14 December 2026?,Monday,Monday,Monday,Sunday,Monday
+d133,How many days after 3 September 2022 is 26 November 2022?,84,84,84,84,84
+d134,What day of the week is 5 May 2027?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d135,What day of the week is 11 February 2029?,Sunday,Sunday,Sunday,Sunday,Sunday
+d136,How many days after 31 January 2020 is 16 May 2020?,106,106,76,106,106
+d137,What date is 52 days after 2 July 2022?,23 August 2022,23 August 2022,23 August 2022,23 August 2022,23 August 2022
+d138,What day of the week is 8 October 2021?,Friday,Friday,Friday,Friday,Friday
+d139,How many days after 24 June 2026 is 9 August 2026?,46,46,46,46,46
+d140,What date is 399 days after 9 June 2020?,13 July 2021,13 July 2021,12 July 2021,13 July 2021,12 July 2021
+d141,What day of the week is 16 August 2029?,Thursday,Thursday,Thursday,Thursday,Thursday
+d142,What day of the week is 13 June 2020?,Friday,Saturday,Saturday,Saturday,Sunday
+d143,What date is 345 days after 20 May 2023?,28 April 2024,29 April 2024,29 April 2024,29 April 2024,29 April 2024
+d144,How many days after 6 September 2024 is 27 November 2024?,82,82,82,83,82
+d145,How many days after 12 August 2026 is 22 July 2027?,344,342,344,344,344
+d146,What date is 51 days after 26 March 2022?,16 May 2022,16 May 2022,15 May 2022,16 May 2022,15 May 2022
+d147,What date is 260 days after 22 July 2026?,8 April 2027,8 April 2027,8 April 2027,8 April 2027,9 April 2027
+d148,What date is 20 days after 1 August 2024?,21 August 2024,21 August 2024,21 August 2024,21 August 2024,21 August 2024
+d149,What day of the week is 2 October 2030?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d150,What day of the week is 22 February 2024?,Thursday,Thursday,Thursday,Thursday,Thursday
+d151,What date is 175 days after 29 March 2026?,20 September 2026,20 September 2026,20 September 2026,20 September 2026,19 September 2026
+d152,What date is 44 days after 22 April 2021?,5 June 2021,5 June 2021,5 June 2021,5 June 2021,6 June 2021
+d153,How many days after 21 February 2022 is 18 March 2022?,25,25,25,25,25
+d154,How many days after 26 April 2021 is 4 June 2021?,39,39,39,39,39
+d155,How many days after 23 January 2022 is 1 September 2022?,221,221,221,220,221
+d156,What date is 42 days after 18 August 2025?,29 September 2025,29 September 2025,29 September 2025,29 September 2025,29 September 2025
+d157,What day of the week is 12 January 2021?,Tuesday,Monday,Tuesday,Tuesday,Tuesday
+d158,How many days after 30 July 2024 is 17 November 2024?,110,110,110,140,111
+d159,What day of the week is 30 September 2030?,Sunday,Sunday,Monday,Tuesday,Sunday
+d160,What date is 386 days after 21 July 2029?,11 August 2030,9 August 2030,9 August 2030,11 August 2030,10 August 2030
+d161,What date is 369 days after 28 April 2028?,2 May 2029,1 May 2029,2 May 2029,2 May 2029,1 May 2029
+d162,What date is 81 days after 22 May 2028?,11 August 2028,11 August 2028,11 August 2028,11 August 2028,11 August 2028
+d163,What day of the week is 16 April 2026?,Thursday,Thursday,Thursday,Thursday,Friday
+d164,What day of the week is 27 June 2024?,Thursday,Thursday,Thursday,Thursday,Thursday
+d165,What date is 26 days after 29 August 2030?,24 September 2030,24 September 2030,24 September 2030,24 September 2030,24 September 2030
+d166,How many days after 17 October 2024 is 4 July 2025?,260,260,260,261,260
+d167,What day of the week is 22 December 2028?,Friday,Friday,Friday,Friday,Friday
+d168,How many days after 14 May 2026 is 1 July 2026?,48,48,48,48,48
+d169,How many days after 11 May 2029 is 23 May 2029?,12,12,12,12,12
+d170,How many days after 5 February 2022 is 14 March 2022?,38,37,37,37,37
+d171,What date is 40 days after 8 May 2025?,17 June 2025,17 June 2025,17 June 2025,17 June 2025,15 June 2025
+d172,How many days after 10 April 2024 is 8 May 2024?,28,28,28,28,29
+d173,What date is 375 days after 6 May 2023?,15 May 2024,15 May 2024,17 May 2024,15 May 2024,15 May 2024
+d174,What date is 45 days after 2 January 2027?,16 February 2027,16 February 2027,16 February 2027,16 February 2027,16 February 2027
+d175,What day of the week is 18 December 2027?,Saturday,Saturday,Saturday,Saturday,Saturday
+d176,How many days after 6 December 2021 is 15 December 2022?,374,374,374,374,374
+d177,How many days after 5 August 2026 is 28 September 2026?,54,54,54,54,54
+d178,How many days after 17 April 2020 is 16 June 2020?,60,60,60,60,60
+d179,What date is 122 days after 23 October 2029?,22 February 2030,22 February 2030,22 February 2030,22 February 2030,21 February 2030
+d180,How many days are there between 11 August 2029 and 25 August 2029?,13,13,14,14,14
+d181,How many days after 21 March 2021 is 18 February 2022?,334,335,334,335,334
+d182,What day of the week is 7 May 2028?,Sunday,Sunday,Sunday,Sunday,Sunday
+d183,Is 2087 a leap year?,no,no,no,no,no
+d184,What day of the week is 8 December 2028?,Friday,Friday,Friday,Friday,Saturday
+d185,What date is 34 days after 28 February 2021?,3 April 2021,3 April 2021,3 April 2021,3 April 2021,3 April 2021
+d186,How many days after 6 May 2021 is 27 June 2021?,52,52,52,82,53
+d187,What date is 15 days after 26 October 2026?,10 November 2026,10 November 2026,10 November 2026,10 November 2026,10 November 2026
+d188,How many days are there between 10 October 2022 and 17 November 2022?,37,38,38,37,38
+d189,What day of the week is 1 July 2026?,Wednesday,Wednesday,Thursday,Thursday,Wednesday
+d190,How many days after 15 September 2027 is 3 February 2028?,141,141,141,140,141
+d191,What day of the week is 8 April 2020?,Wednesday,Wednesday,Wednesday,Wednesday,Thursday
+d192,How many days after 29 October 2029 is 30 March 2030?,152,152,152,152,152
+d193,How many days after 3 October 2026 is 10 July 2027?,280,280,281,278,281
+d194,What day of the week is 2 June 2023?,Friday,Friday,Friday,Friday,Friday
+d195,How many days after 5 March 2020 is 31 July 2020?,148,148,148,148,147
+d196,What date is 55 days after 24 September 2029?,18 November 2029,18 November 2029,18 November 2029,18 November 2029,16 November 2029
+d197,How many days after 18 May 2029 is 9 June 2030?,387,387,387,387,387
+d198,What date is 46 days after 31 January 2023?,18 March 2023,18 March 2023,18 March 2023,18 March 2023,19 March 2023
+d199,What date is 35 days after 5 September 2024?,10 October 2024,10 October 2024,10 October 2024,10 October 2024,10 October 2024
+d200,How many days after 30 June 2024 is 26 July 2024?,26,26,26,26,26
+d201,How many days are there between 12 September 2027 and 22 October 2027?,40,40,39,40,40
+d202,How many days after 13 May 2028 is 21 August 2028?,100,100,100,100,100
+d203,What day of the week is 26 May 2020?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d204,How many days after 12 December 2026 is 25 July 2027?,225,226,225,225,225
+d205,Is 2038 a leap year?,no,no,no,yes,no
+d206,What day of the week is 17 September 2024?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d207,How many days after 12 December 2028 is 13 January 2030?,397,397,397,397,398
+d208,What date is 132 days after 6 October 2025?,15 February 2026,15 February 2026,15 February 2026,15 February 2026,15 February 2026
+d209,How many days after 6 July 2029 is 23 March 2030?,261,261,260,260,261
+d210,What date is 239 days after 5 July 2021?,1 March 2022,1 March 2022,2 March 2022,1 March 2022,2 March 2022
+d211,What day of the week is 10 December 2024?,Monday,Tuesday,Tuesday,Tuesday,Tuesday
+d212,How many days after 3 January 2029 is 24 March 2029?,80,80,80,80,80
+d213,Is 1996 a leap year?,yes,yes,yes,yes,yes
+d214,How many days after 21 November 2025 is 19 February 2026?,90,90,90,90,90
+d215,What date is 371 days after 6 August 2020?,12 August 2021,12 August 2021,12 August 2021,11 August 2021,11 August 2021
+d216,What day of the week is 31 January 2024?,Wednesday,Wednesday,Wednesday,Wednesday,Tuesday
+d217,What date is 30 days after 26 July 2020?,25 August 2020,25 August 2020,25 August 2020,25 August 2020,25 August 2020
+d218,How many days after 7 September 2020 is 21 August 2021?,348,348,348,348,349
+d219,How many days after 29 July 2025 is 20 September 2025?,53,53,53,53,53
+d220,How many days after 4 February 2021 is 28 July 2021?,174,174,174,174,174
+d221,What date is 122 days after 19 August 2025?,19 December 2025,19 December 2025,19 December 2025,19 December 2025,19 December 2025
+d222,What date is 54 days after 18 August 2025?,11 October 2025,11 October 2025,11 October 2025,11 October 2025,11 October 2025
+d223,What date is 76 days after 9 February 2025?,26 April 2025,26 April 2025,26 April 2025,26 April 2025,26 April 2025
+d224,What day of the week is 3 September 2022?,Saturday,Saturday,Saturday,Sunday,Saturday
+d225,What day of the week is 6 September 2028?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d226,How many days after 15 March 2023 is 30 September 2023?,198,198,199,198,198
+d227,How many days after 10 September 2023 is 20 October 2023?,40,40,40,40,40
+d228,What day of the week is 6 May 2022?,Friday,Friday,Friday,Friday,Friday
+d229,What date is 255 days after 17 April 2025?,28 December 2025,29 December 2025,27 December 2025,27 December 2025,27 December 2025
+d230,How many days after 29 July 2025 is 17 September 2025?,50,50,50,50,50
+d231,What date is 298 days after 4 January 2022?,29 October 2022,29 October 2022,28 October 2022,29 October 2022,28 October 2022
+d232,How many days after 31 March 2023 is 30 August 2023?,152,152,151,152,151
+d233,What date is 54 days after 30 March 2028?,23 May 2028,23 May 2028,23 May 2028,23 May 2028,24 May 2028
+d234,How many days after 10 June 2030 is 22 April 2031?,316,316,316,316,315
+d235,What day of the week is 6 December 2030?,Friday,Friday,Friday,Friday,Friday
+d236,How many days after 15 July 2020 is 14 February 2021?,214,214,214,214,213
+d237,What day of the week is 6 June 2020?,Saturday,Saturday,Saturday,Saturday,Saturday
+d238,What date is 59 days after 4 July 2025?,1 September 2025,1 September 2025,1 September 2025,1 September 2025,1 September 2025
+d239,What day of the week is 10 September 2021?,Friday,Friday,Friday,Friday,Saturday
+d240,What date is 97 days after 26 September 2030?,1 January 2031,1 January 2031,1 January 2031,1 January 2031,1 January 2031
+d241,What date is 16 days after 3 June 2026?,19 June 2026,19 June 2026,19 June 2026,19 June 2026,19 June 2026
+d242,How many days after 18 September 2025 is 13 November 2025?,56,56,56,56,56
+d243,How many days after 26 July 2024 is 5 September 2024?,42,41,41,42,11
+d244,What day of the week is 19 October 2023?,Thursday,Thursday,Thursday,Thursday,Thursday
+d245,What day of the week is 2 October 2026?,Friday,Friday,Friday,Friday,Saturday
+d246,What date is 298 days after 10 December 2025?,4 October 2026,4 October 2026,4 October 2026,4 October 2026,3 October 2026
+d247,What date is 118 days after 29 January 2020?,26 May 2020,26 May 2020,26 May 2020,26 May 2020,25 May 2020
+d248,What date is 55 days after 14 December 2028?,7 February 2029,7 February 2029,7 February 2029,7 February 2029,7 February 2029
+d249,How many days after 23 July 2030 is 18 August 2030?,26,26,26,26,26
+d250,How many days after 19 May 2027 is 16 July 2027?,58,58,58,58,58
+d251,How many days are there between 16 December 2030 and 6 January 2031?,21,21,21,20,20
+d252,What day of the week is 25 August 2024?,Sunday,Sunday,Sunday,Sunday,Saturday
+d253,What day of the week is 13 December 2026?,Sunday,Sunday,Sunday,Sunday,Sunday
+d254,How many days after 3 January 2024 is 27 February 2024?,55,55,55,55,55
+d255,How many days are there between 27 March 2023 and 26 April 2023?,29,30,30,30,30
+d256,How many days after 11 November 2022 is 10 January 2023?,60,60,60,60,60
+d257,How many days after 9 June 2024 is 27 June 2025?,383,383,383,383,383
+d258,What day of the week is 5 June 2030?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d259,How many days after 21 April 2025 is 27 February 2026?,312,312,312,312,312
+d260,What day of the week is 19 August 2026?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d261,What date is 49 days after 25 January 2022?,15 March 2022,15 March 2022,15 March 2022,15 March 2022,15 March 2022
+d262,What day of the week is 24 February 2021?,Wednesday,Wednesday,Wednesday,Wednesday,Tuesday
+d263,How many days after 12 December 2024 is 21 January 2025?,40,40,40,40,40
+d264,How many days after 4 January 2028 is 18 February 2028?,45,45,45,45,45
+d265,How many days after 8 March 2026 is 9 September 2026?,185,185,185,185,185
+d266,How many days after 22 September 2021 is 5 November 2021?,44,44,44,44,44
+d267,What date is 46 days after 20 April 2029?,5 June 2029,5 June 2029,5 June 2029,5 June 2029,5 June 2029
+d268,What date is 108 days after 21 September 2029?,7 January 2030,7 January 2030,7 January 2030,6 January 2030,7 January 2030
+d269,How many days after 10 July 2023 is 29 July 2023?,19,19,19,19,19
+d270,What date is 265 days after 23 July 2022?,14 April 2023,14 April 2023,14 April 2023,14 April 2023,14 April 2023
+d271,What date is 208 days after 10 September 2021?,6 April 2022,6 April 2022,6 April 2022,5 April 2022,6 April 2022
+d272,Is 2096 a leap year?,yes,yes,yes,yes,yes
+d273,What date is 188 days after 28 October 2020?,4 May 2021,4 May 2021,4 May 2021,4 May 2021,4 May 2021
+d274,What date is 21 days after 19 December 2021?,9 January 2022,9 January 2022,9 January 2022,9 January 2022,9 January 2022
+d275,How many days after 5 June 2025 is 21 May 2026?,350,350,350,350,351
+d276,What day of the week is 15 August 2030?,Thursday,Thursday,Thursday,Thursday,Thursday
+d277,What date is 55 days after 15 September 2023?,9 November 2023,9 November 2023,9 November 2023,9 November 2023,9 November 2023
+d278,How many days after 24 October 2026 is 11 December 2026?,48,48,48,49,48
+d279,What date is 56 days after 9 August 2020?,4 October 2020,4 October 2020,4 October 2020,4 October 2020,3 October 2020
+d280,What date is 37 days after 27 November 2028?,3 January 2029,3 January 2029,3 January 2029,3 January 2029,3 January 2029
+d281,What date is 37 days after 12 May 2026?,18 June 2026,18 June 2026,18 June 2026,18 June 2026,18 June 2026
+d282,What day of the week is 14 March 2024?,Thursday,Thursday,Thursday,Thursday,Thursday
+d283,Is 1960 a leap year?,yes,yes,yes,yes,yes
+d284,What date is 18 days after 13 August 2029?,31 August 2029,31 August 2029,31 August 2029,31 August 2029,31 August 2029
+d285,What date is 182 days after 11 February 2024?,11 August 2024,11 August 2024,11 August 2024,10 August 2024,10 August 2024
+d286,How many days after 16 August 2026 is 5 June 2027?,293,293,293,293,294
+d287,What day of the week is 3 July 2029?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d288,What date is 134 days after 30 March 2023?,11 August 2023,11 August 2023,11 August 2023,10 August 2023,10 August 2023
+d289,How many days after 21 October 2024 is 24 November 2024?,35,34,34,34,34
+d290,What day of the week is 12 June 2030?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d291,What date is 290 days after 12 June 2025?,29 March 2026,28 March 2026,29 March 2026,29 March 2026,28 March 2026
+d292,What date is 268 days after 23 September 2026?,15 June 2027,18 June 2027,18 June 2027,17 June 2027,18 June 2027
+d293,What day of the week is 10 December 2028?,Sunday,Sunday,Sunday,Sunday,Sunday
+d294,What date is 138 days after 4 April 2022?,20 August 2022,20 August 2022,20 August 2022,19 August 2022,20 August 2022
+d295,What date is 395 days after 19 February 2021?,21 March 2022,21 March 2022,21 March 2022,21 March 2022,22 March 2022
+d296,How many days are there between 20 February 2022 and 1 March 2022?,8,8,9,9,8
+d297,How many days are there between 10 January 2028 and 5 February 2028?,26,26,26,26,26
+d298,What date is 35 days after 22 July 2024?,26 August 2024,26 August 2024,26 August 2024,26 August 2024,26 August 2024
+d299,What date is 184 days after 10 June 2022?,11 December 2022,11 December 2022,11 December 2022,11 December 2022,11 December 2022
+d300,What day of the week is 3 January 2027?,Sunday,Sunday,Sunday,Sunday,Sunday
+d301,Is 2024 a leap year?,yes,yes,yes,yes,yes
+d302,What day of the week is 24 October 2030?,Thursday,Thursday,Thursday,Friday,Thursday
+d303,What day of the week is 27 January 2030?,Sunday,Sunday,Sunday,Sunday,Saturday
+d304,Is 2100 a leap year?,no,yes,no,no,no
+d305,What date is 39 days after 9 November 2029?,18 December 2029,18 December 2029,18 December 2029,18 December 2029,18 December 2029
+d306,How many days after 3 February 2025 is 20 December 2025?,320,321,320,320,320
+d307,What date is 30 days after 13 July 2026?,12 August 2026,11 August 2026,12 August 2026,12 August 2026,12 August 2026
+d308,What day of the week is 2 January 2030?,Tuesday,Wednesday,Wednesday,Thursday,Wednesday
+d309,What day of the week is 7 March 2021?,Sunday,Sunday,Sunday,Sunday,Sunday
+d310,How many days after 10 September 2030 is 17 August 2031?,341,341,371,341,341
+d311,What day of the week is 5 May 2028?,Friday,Friday,Friday,Friday,Saturday
+d312,What date is 168 days after 3 January 2027?,20 June 2027,20 June 2027,20 June 2027,20 June 2027,20 June 2027
+d313,What date is 268 days after 11 February 2029?,6 November 2029,6 November 2029,6 November 2029,6 November 2029,6 November 2029
+d314,What date is 334 days after 19 May 2020?,18 April 2021,18 April 2021,18 April 2021,18 April 2021,18 April 2021
+d315,How many days after 8 June 2029 is 28 July 2029?,50,50,50,50,50
+d316,How many days after 19 May 2030 is 10 July 2030?,52,52,52,52,52
+d317,What date is 49 days after 6 December 2024?,24 January 2025,24 January 2025,24 January 2025,24 January 2025,24 January 2025
+d318,How many days after 3 February 2027 is 3 March 2027?,28,28,28,28,28
+d319,What day of the week is 27 April 2028?,Thursday,Thursday,Thursday,Wednesday,Thursday
+d320,What date is 40 days after 21 July 2027?,30 August 2027,29 August 2027,30 August 2027,30 August 2027,30 August 2027
+d321,How many days after 22 June 2026 is 21 September 2026?,91,91,91,91,91
+d322,What date is 36 days after 26 September 2025?,1 November 2025,1 November 2025,1 November 2025,1 November 2025,2 November 2025
+d323,What day of the week is 19 May 2023?,Friday,Friday,Friday,Friday,Friday
+d324,How many days after 23 September 2029 is 19 September 2030?,361,363,361,361,361
+d325,What date is 54 days after 28 September 2029?,21 November 2029,21 November 2029,21 November 2029,21 November 2029,20 November 2029
+d326,What day of the week is 26 February 2024?,Monday,Monday,Monday,Tuesday,Monday
+d327,How many days after 1 November 2020 is 15 November 2020?,14,14,14,14,14
+d328,How many days after 22 October 2022 is 15 December 2022?,54,54,54,54,54
+d329,What date is 84 days after 13 January 2030?,7 April 2030,7 April 2030,7 April 2030,7 April 2030,6 April 2030
+d330,How many days after 2 January 2025 is 17 April 2025?,105,105,105,105,105
+d331,How many days after 14 June 2020 is 1 August 2020?,47,48,49,48,78
+d332,What date is 17 days after 26 January 2023?,12 February 2023,13 February 2023,12 February 2023,11 February 2023,11 February 2023
+d333,How many days after 30 May 2030 is 25 July 2030?,56,56,56,56,56
+d334,How many days after 15 May 2030 is 3 June 2030?,19,19,19,19,19
+d335,What day of the week is 2 September 2024?,Monday,Monday,Tuesday,Monday,Monday
+d336,What date is 180 days after 26 September 2029?,25 March 2030,25 March 2030,25 March 2030,24 March 2030,24 March 2030
+d337,What day of the week is 12 February 2027?,Friday,Friday,Friday,Friday,Friday
+d338,What date is 118 days after 11 March 2022?,7 July 2022,7 July 2022,7 July 2022,7 July 2022,9 July 2022
+d339,What date is 44 days after 12 March 2025?,25 April 2025,25 April 2025,25 April 2025,25 April 2025,25 April 2025
+d340,How many days after 1 December 2028 is 18 December 2028?,17,17,17,17,17
+d341,What date is 40 days after 22 March 2028?,1 May 2028,1 May 2028,1 May 2028,30 April 2028,1 May 2028
+d342,How many days are there between 10 September 2029 and 28 September 2029?,18,18,18,18,17
+d343,What date is 34 days after 16 October 2022?,19 November 2022,19 November 2022,19 November 2022,19 November 2022,19 November 2022
+d344,How many days after 12 February 2021 is 14 March 2021?,30,30,30,30,30
+d345,What date is 39 days after 24 December 2028?,1 February 2029,1 February 2029,1 February 2029,1 February 2029,1 February 2029
+d346,What day of the week is 4 August 2025?,Monday,Monday,Monday,Monday,Monday
+d347,What day of the week is 19 August 2025?,Tuesday,Tuesday,Tuesday,Wednesday,Tuesday
+d348,How many days after 17 March 2026 is 16 December 2026?,274,274,274,274,275
+d349,What date is 44 days after 5 February 2025?,21 March 2025,21 March 2025,21 March 2025,21 March 2025,20 March 2025
+d350,What day of the week is 25 May 2026?,Monday,Monday,Monday,Monday,Monday
+d351,What day of the week is 14 January 2020?,Tuesday,Tuesday,Tuesday,Monday,Tuesday
+d352,What day of the week is 7 November 2020?,Saturday,Saturday,Saturday,Saturday,Saturday
+d353,What date is 224 days after 21 February 2022?,3 October 2022,2 October 2022,3 October 2022,3 October 2022,3 October 2022
+d354,What day of the week is 18 September 2029?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d355,How many days after 21 February 2025 is 28 January 2026?,341,342,341,342,340
+d356,What day of the week is 16 January 2030?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d357,How many days after 8 February 2028 is 5 August 2028?,179,179,179,178,179
+d358,How many days after 4 October 2024 is 25 October 2024?,21,21,21,22,21
+d359,What day of the week is 30 November 2021?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d360,How many days after 12 January 2021 is 15 March 2021?,92,62,62,62,62
+d361,How many days after 30 March 2020 is 6 October 2020?,190,190,190,190,191
+d362,How many days after 24 November 2024 is 23 January 2025?,60,60,60,60,61
+d363,What day of the week is 3 January 2029?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d364,How many days after 1 June 2022 is 9 July 2022?,38,38,38,38,38
+d365,What date is 113 days after 7 May 2023?,28 August 2023,28 August 2023,28 August 2023,28 August 2023,28 August 2023
+d366,How many days are there between 12 December 2023 and 28 December 2023?,15,16,16,16,16
+d367,How many days after 8 October 2026 is 11 November 2026?,34,34,34,35,34
+d368,What date is 48 days after 23 February 2025?,12 April 2025,12 April 2025,12 April 2025,12 April 2025,11 April 2025
+d369,What day of the week is 26 October 2028?,Thursday,Thursday,Wednesday,Thursday,Wednesday
+d370,What date is 120 days after 19 September 2025?,16 January 2026,17 January 2026,17 January 2026,16 January 2026,16 January 2026
+d371,How many days after 22 March 2023 is 7 July 2023?,107,107,107,107,108
+d372,What date is 107 days after 25 February 2022?,12 June 2022,12 June 2022,12 June 2022,12 June 2022,13 June 2022
+d373,What date is 29 days after 11 December 2024?,7 January 2025,9 January 2025,9 January 2025,9 January 2025,9 January 2025
+d374,What date is 212 days after 2 January 2025?,2 August 2025,2 August 2025,2 August 2025,2 August 2025,2 August 2025
+d375,How many days after 6 September 2027 is 24 October 2027?,48,48,48,48,48
+d376,What date is 34 days after 19 August 2028?,22 September 2028,22 September 2028,22 September 2028,22 September 2028,22 September 2028
+d377,How many days after 31 October 2020 is 24 February 2021?,116,147,116,116,117
+d378,What date is 242 days after 13 December 2023?,12 August 2024,11 August 2024,11 August 2024,11 August 2024,11 August 2024
+d379,What day of the week is 10 February 2028?,Thursday,Thursday,Thursday,Thursday,Thursday
+d380,What day of the week is 8 February 2027?,Monday,Monday,Monday,Monday,Monday
+d381,What day of the week is 4 October 2022?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d382,What day of the week is 11 March 2025?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d383,What date is 20 days after 26 May 2021?,15 June 2021,15 June 2021,15 June 2021,15 June 2021,15 June 2021
+d384,What date is 14 days after 6 September 2023?,20 September 2023,20 September 2023,21 September 2023,20 September 2023,21 September 2023
+d385,What date is 47 days after 19 November 2030?,5 January 2031,5 January 2031,5 January 2031,5 January 2031,5 January 2031
+d386,What date is 322 days after 30 August 2026?,18 July 2027,18 July 2027,18 July 2027,18 July 2027,18 July 2027
+d387,What date is 93 days after 12 September 2029?,14 December 2029,14 December 2029,14 December 2029,13 December 2029,12 December 2029
+d388,How many days after 23 May 2027 is 8 January 2028?,230,230,230,231,230
+d389,How many days after 2 March 2030 is 18 March 2030?,16,16,16,16,16
+d390,How many days after 19 January 2028 is 24 February 2028?,36,36,36,36,37
+d391,How many days after 15 June 2023 is 23 July 2023?,38,38,38,38,38
+d392,What date is 39 days after 3 January 2027?,11 February 2027,11 February 2027,11 February 2027,10 February 2027,11 February 2027
+d393,What day of the week is 29 June 2020?,Monday,Monday,Monday,Monday,Monday
+d394,How many days after 19 March 2023 is 7 April 2023?,19,19,19,19,20
+d395,How many days after 7 June 2021 is 2 July 2021?,25,25,25,25,25
+d396,How many days after 20 April 2026 is 3 June 2026?,44,44,44,44,44
+d397,How many days after 9 June 2022 is 11 July 2023?,397,397,397,397,396
+d398,What day of the week is 14 November 2022?,Monday,Monday,Monday,Monday,Monday
+d399,What day of the week is 7 November 2024?,Thursday,Thursday,Thursday,Thursday,Friday
+d400,How many days after 26 July 2028 is 15 August 2029?,385,385,387,385,385
+d401,What date is 87 days after 14 December 2029?,11 March 2030,11 March 2030,11 March 2030,12 March 2030,10 March 2030
+d402,What day of the week is 1 June 2026?,Monday,Monday,Monday,Tuesday,Monday
+d403,What date is 41 days after 31 March 2022?,11 May 2022,11 May 2022,11 May 2022,11 May 2022,11 May 2022
+d404,What date is 32 days after 12 April 2021?,14 May 2021,14 May 2021,14 May 2021,14 May 2021,14 May 2021
+d405,What date is 12 days after 14 November 2024?,26 November 2024,26 November 2024,25 November 2024,26 November 2024,26 November 2024
+d406,How many days after 6 November 2021 is 22 November 2021?,16,16,16,16,16
+d407,Is 2037 a leap year?,no,no,no,no,no
+d408,What day of the week is 13 June 2028?,Tuesday,Tuesday,Tuesday,Tuesday,Monday
+d409,What date is 38 days after 13 November 2028?,21 December 2028,21 December 2028,21 December 2028,21 December 2028,21 December 2028
+d410,What day of the week is 19 December 2022?,Monday,Monday,Monday,Monday,Tuesday
+d411,What date is 222 days after 19 November 2024?,28 June 2025,30 June 2025,29 June 2025,29 June 2025,28 June 2025
+d412,What day of the week is 31 May 2024?,Friday,Friday,Friday,Friday,Saturday
+d413,How many days after 2 December 2028 is 26 March 2029?,114,114,115,114,114
+d414,What date is 172 days after 25 October 2021?,15 April 2022,15 April 2022,15 April 2022,15 April 2022,15 April 2022
+d415,What date is 120 days after 13 September 2022?,11 January 2023,11 January 2023,11 January 2023,11 January 2023,11 January 2023
+d416,What date is 37 days after 21 September 2022?,28 October 2022,28 October 2022,28 October 2022,28 October 2022,28 October 2022
+d417,How many days after 11 October 2030 is 22 April 2031?,193,193,193,193,193
+d418,What day of the week is 1 February 2030?,Friday,Friday,Friday,Thursday,Thursday
+d419,What date is 38 days after 30 August 2029?,7 October 2029,7 October 2029,7 October 2029,6 October 2029,7 October 2029
+d420,What date is 78 days after 9 April 2026?,26 June 2026,28 June 2026,26 June 2026,26 June 2026,26 June 2026
+d421,What date is 17 days after 25 April 2021?,12 May 2021,12 May 2021,12 May 2021,12 May 2021,12 May 2021
+d422,What date is 14 days after 29 August 2024?,12 September 2024,12 September 2024,12 September 2024,12 September 2024,12 September 2024
+d423,What date is 198 days after 30 October 2021?,16 May 2022,16 May 2022,16 May 2022,16 May 2022,18 May 2022
+d424,What day of the week is 22 March 2024?,Friday,Friday,Friday,Friday,Friday
+d425,What date is 91 days after 24 March 2028?,22 June 2028,23 June 2028,23 June 2028,23 June 2028,22 June 2028
+d426,What date is 25 days after 4 June 2026?,29 June 2026,29 June 2026,29 June 2026,28 June 2026,28 June 2026
+d427,What day of the week is 15 November 2027?,Monday,Monday,Monday,Monday,Monday
+d428,How many days after 5 December 2024 is 7 March 2025?,92,92,92,122,91
+d429,What day of the week is 5 October 2029?,Friday,Friday,Friday,Friday,Saturday
+d430,What date is 157 days after 11 October 2020?,17 March 2021,17 March 2021,17 March 2021,17 March 2021,17 March 2021
+d431,How many days after 11 August 2030 is 28 August 2030?,17,17,17,17,17
+d432,What day of the week is 11 April 2030?,Thursday,Thursday,Thursday,Thursday,Thursday
+d433,How many days after 18 June 2021 is 1 July 2021?,13,13,13,44,13
+d434,How many days after 23 November 2026 is 7 January 2027?,45,45,45,45,45
+d435,What day of the week is 6 July 2029?,Friday,Friday,Friday,Friday,Friday
+d436,What date is 27 days after 10 April 2026?,7 May 2026,7 May 2026,7 May 2026,7 May 2026,7 May 2026
+d437,What date is 273 days after 23 August 2028?,23 May 2029,23 May 2029,23 May 2029,23 May 2029,23 May 2029
+d438,What day of the week is 26 March 2020?,Thursday,Thursday,Thursday,Thursday,Thursday
+d439,What day of the week is 22 June 2027?,Tuesday,Monday,Tuesday,Tuesday,Tuesday
+d440,What date is 394 days after 12 November 2026?,11 December 2027,11 December 2027,11 December 2027,13 December 2027,11 December 2027
+d441,What day of the week is 20 July 2027?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d442,How many days are there between 3 July 2028 and 25 July 2028?,21,22,21,22,21
+d443,What day of the week is 13 May 2024?,Monday,Monday,Monday,Monday,Monday
+d444,What day of the week is 20 May 2026?,Wednesday,Wednesday,Thursday,Wednesday,Wednesday
+d445,What date is 169 days after 20 April 2023?,6 October 2023,6 October 2023,6 October 2023,6 October 2023,6 October 2023
+d446,What date is 32 days after 25 February 2022?,27 March 2022,29 March 2022,29 March 2022,29 March 2022,27 March 2022
+d447,What date is 258 days after 21 September 2030?,6 June 2031,6 June 2031,5 June 2031,6 June 2031,5 June 2031
+d448,How many days after 26 September 2029 is 16 October 2029?,20,20,20,20,20
+d449,What date is 12 days after 24 July 2028?,5 August 2028,5 August 2028,5 August 2028,5 August 2028,5 August 2028
+d450,What date is 314 days after 15 February 2022?,26 December 2022,26 December 2022,26 December 2022,26 December 2022,25 December 2022
+d451,How many days after 3 June 2020 is 29 July 2020?,56,56,56,56,56
+d452,What date is 51 days after 25 September 2021?,15 November 2021,15 November 2021,16 November 2021,15 November 2021,15 November 2021
+d453,What date is 327 days after 9 June 2025?,2 May 2026,2 May 2026,2 May 2026,1 May 2026,1 May 2026
+d454,What date is 60 days after 31 January 2020?,31 March 2020,31 March 2020,31 March 2020,31 March 2020,31 March 2020
+d455,What date is 273 days after 4 May 2023?,1 February 2024,1 February 2024,1 February 2024,1 February 2024,1 February 2024
+d456,What day of the week is 21 May 2025?,Wednesday,Wednesday,Wednesday,Wednesday,Thursday
+d457,What date is 16 days after 2 March 2022?,18 March 2022,18 March 2022,18 March 2022,17 March 2022,18 March 2022
+d458,What day of the week is 27 December 2029?,Thursday,Thursday,Thursday,Thursday,Friday
+d459,How many days after 25 August 2028 is 15 October 2028?,51,51,51,51,52
+d460,What day of the week is 6 May 2030?,Monday,Monday,Tuesday,Monday,Monday
+d461,How many days after 10 September 2030 is 1 October 2030?,22,21,21,21,21
+d462,How many days after 27 July 2029 is 19 August 2030?,388,388,389,389,388
+d463,How many days after 8 December 2021 is 11 March 2022?,93,93,93,93,93
+d464,How many days are there between 3 April 2021 and 10 May 2021?,36,37,36,37,37
+d465,What date is 31 days after 22 April 2022?,23 May 2022,23 May 2022,23 May 2022,23 May 2022,22 May 2022
+d466,What day of the week is 6 September 2022?,Tuesday,Tuesday,Tuesday,Tuesday,Wednesday
+d467,How many days after 20 September 2024 is 10 October 2024?,20,20,20,21,20
+d468,How many days after 20 May 2024 is 3 July 2024?,44,43,45,43,44
+d469,What day of the week is 29 February 2028?,Tuesday,Tuesday,Tuesday,Wednesday,Tuesday
+d470,Is 2074 a leap year?,no,no,no,no,no
+d471,What date is 17 days after 3 August 2024?,20 August 2024,20 August 2024,20 August 2024,20 August 2024,20 August 2024
+d472,What day of the week is 25 December 2024?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d473,What date is 32 days after 16 June 2024?,18 July 2024,17 July 2024,18 July 2024,18 July 2024,18 July 2024
+d474,How many days after 1 December 2028 is 2 May 2029?,152,152,152,152,152
+d475,How many days after 13 February 2026 is 9 April 2026?,55,55,55,56,55
+d476,How many days after 6 February 2028 is 23 April 2028?,77,77,78,77,77
+d477,What day of the week is 28 June 2023?,Thursday,Wednesday,Thursday,Wednesday,Thursday
+d478,What date is 49 days after 5 July 2021?,23 August 2021,23 August 2021,23 August 2021,23 August 2021,23 August 2021
+d479,How many days after 10 August 2027 is 28 October 2027?,79,79,79,79,79
+d480,What day of the week is 20 May 2027?,Friday,Friday,Thursday,Thursday,Friday
+d481,What day of the week is 3 March 2023?,Friday,Friday,Friday,Friday,Saturday
+d482,How many days after 10 September 2023 is 21 January 2024?,133,133,133,133,133
+d483,What day of the week is 2 September 2020?,Wednesday,Wednesday,Wednesday,Wednesday,Thursday
+d484,What date is 220 days after 27 April 2025?,3 December 2025,3 December 2025,3 December 2025,3 December 2025,3 December 2025
+d485,How many days after 15 May 2021 is 29 May 2021?,14,14,14,14,14
+d486,Is 1918 a leap year?,no,no,no,no,no
+d487,What date is 29 days after 9 April 2022?,8 May 2022,7 May 2022,8 May 2022,9 May 2022,8 May 2022
+d488,Is 1961 a leap year?,no,no,no,no,no
+d489,What date is 161 days after 24 December 2030?,3 June 2031,3 June 2031,3 June 2031,3 June 2031,3 June 2031
+d490,What day of the week is 4 January 2029?,Thursday,Thursday,Thursday,Thursday,Friday
+d491,What day of the week is 19 December 2028?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d492,How many days after 26 February 2022 is 28 March 2023?,395,395,395,395,396
+d493,What date is 263 days after 14 August 2020?,4 May 2021,4 May 2021,4 May 2021,4 May 2021,5 May 2021
+d494,How many days after 3 December 2022 is 21 July 2023?,232,232,230,230,228
+d495,How many days after 29 March 2023 is 28 April 2023?,30,30,30,30,30
+d496,What day of the week is 21 March 2021?,Sunday,Sunday,Sunday,Sunday,Sunday
+d497,How many days after 7 April 2029 is 16 April 2030?,374,374,374,376,372
+d498,How many days after 9 June 2027 is 26 May 2028?,352,352,352,352,352
+d499,What date is 33 days after 17 August 2025?,18 September 2025,19 September 2025,19 September 2025,18 September 2025,18 September 2025
+d500,What date is 50 days after 2 April 2024?,23 May 2024,22 May 2024,22 May 2024,22 May 2024,22 May 2024
+d501,What day of the week is 30 August 2028?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d502,How many days after 18 October 2025 is 8 April 2026?,172,172,172,172,172
+d503,How many days after 14 April 2021 is 13 March 2022?,333,333,333,334,334
+d504,How many days after 11 December 2029 is 15 November 2030?,339,339,339,339,337
+d505,What date is 24 days after 7 April 2029?,1 May 2029,1 May 2029,3 May 2029,1 May 2029,1 May 2029
+d506,What date is 51 days after 22 March 2026?,12 May 2026,12 May 2026,12 May 2026,12 May 2026,12 May 2026
+d507,How many days after 18 March 2021 is 25 January 2022?,313,313,313,313,313
+d508,What day of the week is 29 December 2027?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d509,What date is 275 days after 28 May 2023?,27 February 2024,27 February 2024,27 February 2024,26 February 2024,26 February 2024
+d510,How many days after 30 October 2020 is 18 November 2020?,19,19,19,19,19
+d511,How many days are there between 27 August 2026 and 19 September 2026?,22,23,23,23,23
+d512,How many days are there between 12 May 2024 and 2 June 2024?,20,20,20,20,21
+d513,How many days after 24 May 2027 is 27 June 2027?,34,34,35,34,34
+d514,How many days after 23 January 2021 is 23 March 2021?,59,59,59,59,59
+d515,How many days after 4 December 2029 is 28 October 2030?,328,328,328,328,328
+d516,How many days after 11 November 2028 is 17 November 2029?,371,371,371,370,370
+d517,What date is 151 days after 26 August 2021?,24 January 2022,24 January 2022,24 January 2022,24 January 2022,23 January 2022
+d518,What date is 208 days after 5 March 2029?,29 September 2029,29 September 2029,29 September 2029,28 September 2029,29 September 2029
+d519,What date is 336 days after 24 May 2022?,25 April 2023,25 April 2023,25 April 2023,26 April 2023,26 April 2023
+d520,What date is 42 days after 28 March 2022?,9 May 2022,9 May 2022,8 May 2022,9 May 2022,9 May 2022
+d521,What date is 59 days after 9 May 2028?,7 July 2028,7 July 2028,7 July 2028,7 July 2028,7 July 2028
+d522,How many days after 26 June 2030 is 25 August 2030?,60,60,60,60,60
+d523,What date is 27 days after 24 June 2028?,21 July 2028,21 July 2028,21 July 2028,21 July 2028,20 July 2028
+d524,How many days after 13 April 2024 is 26 August 2024?,135,135,135,135,137
+d525,What day of the week is 8 July 2022?,Friday,Friday,Friday,Friday,Friday
+d526,What date is 362 days after 27 November 2021?,26 November 2022,24 November 2022,24 November 2022,26 November 2022,23 November 2022
+d527,What date is 314 days after 20 September 2028?,31 July 2029,31 July 2029,31 July 2029,31 July 2029,31 July 2029
+d528,How many days after 20 September 2026 is 3 May 2027?,225,225,225,225,225
+d529,What date is 35 days after 27 February 2030?,3 April 2030,3 April 2030,3 April 2030,3 April 2030,3 April 2030
+d530,What day of the week is 19 August 2030?,Monday,Monday,Tuesday,Monday,Tuesday
+d531,How many days after 8 July 2024 is 2 September 2024?,56,56,86,56,56
+d532,What day of the week is 5 December 2028?,Tuesday,Tuesday,Monday,Tuesday,Tuesday
+d533,How many days after 2 May 2023 is 24 May 2023?,22,22,22,22,22
+d534,What date is 100 days after 11 July 2022?,19 October 2022,19 October 2022,18 October 2022,19 October 2022,19 October 2022
+d535,How many days after 25 February 2027 is 13 April 2027?,47,47,49,47,47
+d536,How many days are there between 19 December 2029 and 7 January 2030?,19,18,19,18,19
+d537,What day of the week is 19 May 2021?,Wednesday,Thursday,Wednesday,Wednesday,Wednesday
+d538,What day of the week is 31 May 2030?,Friday,Friday,Friday,Friday,Friday
+d539,What day of the week is 24 August 2020?,Monday,Monday,Monday,Monday,Monday
+d540,What date is 44 days after 2 February 2025?,18 March 2025,18 March 2025,18 March 2025,18 March 2025,17 March 2025
+d541,What day of the week is 24 March 2022?,Thursday,Thursday,Thursday,Thursday,Friday
+d542,What day of the week is 1 December 2025?,Tuesday,Monday,Monday,Monday,Tuesday
+d543,How many days after 15 September 2025 is 14 October 2025?,29,29,29,29,29
+d544,What day of the week is 28 January 2029?,Sunday,Sunday,Sunday,Sunday,Monday
+d545,What date is 239 days after 14 January 2026?,10 September 2026,10 September 2026,10 September 2026,9 September 2026,10 September 2026
+d546,What date is 52 days after 16 November 2030?,7 January 2031,7 January 2031,7 January 2031,7 January 2031,5 January 2031
+d547,What day of the week is 12 February 2024?,Monday,Monday,Monday,Monday,Monday
+d548,What day of the week is 25 December 2022?,Sunday,Sunday,Sunday,Sunday,Saturday
+d549,Is 2030 a leap year?,no,no,no,no,no
+d550,What date is 29 days after 3 August 2025?,1 September 2025,1 September 2025,1 September 2025,1 September 2025,1 September 2025
+d551,How many days after 29 January 2025 is 25 March 2025?,55,55,55,55,55
+d552,What date is 123 days after 26 November 2028?,29 March 2029,29 March 2029,29 March 2029,28 March 2029,29 March 2029
+d553,How many days after 21 May 2027 is 10 July 2027?,50,50,50,50,52
+d554,What day of the week is 11 December 2024?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d555,What day of the week is 16 March 2030?,Saturday,Saturday,Saturday,Saturday,Sunday
+d556,What date is 373 days after 12 December 2023?,19 December 2024,16 December 2024,19 December 2024,18 December 2024,19 December 2024
+d557,How many days after 23 October 2024 is 12 November 2024?,20,20,20,20,20
+d558,How many days after 17 August 2023 is 11 September 2023?,25,25,25,25,25
+d559,What date is 143 days after 17 June 2027?,7 November 2027,7 November 2027,7 November 2027,7 November 2027,7 November 2027
+d560,What day of the week is 25 December 2026?,Friday,Friday,Friday,Friday,Friday
+d561,What date is 23 days after 8 July 2030?,31 July 2030,31 July 2030,31 July 2030,31 July 2030,31 July 2030
+d562,How many days after 2 April 2024 is 18 September 2024?,169,169,169,169,170
+d563,What date is 26 days after 2 June 2024?,27 June 2024,28 June 2024,28 June 2024,28 June 2024,28 June 2024
+d564,What date is 16 days after 25 August 2028?,10 September 2028,10 September 2028,10 September 2028,10 September 2028,9 September 2028
+d565,What date is 13 days after 22 July 2020?,4 August 2020,4 August 2020,4 August 2020,4 August 2020,4 August 2020
+d566,What date is 22 days after 20 October 2028?,11 November 2028,11 November 2028,11 November 2028,11 November 2028,12 November 2028
+d567,What day of the week is 3 February 2029?,Saturday,Saturday,Saturday,Saturday,Saturday
+d568,What date is 77 days after 31 May 2020?,16 August 2020,16 August 2020,15 August 2020,16 August 2020,15 August 2020
+d569,How many days after 2 December 2028 is 8 April 2029?,127,127,127,127,127
+d570,How many days after 16 January 2021 is 30 January 2021?,14,14,14,14,14
+d571,How many days after 29 January 2023 is 2 July 2023?,154,154,154,185,154
+d572,What day of the week is 13 November 2023?,Monday,Monday,Monday,Monday,Monday
+d573,What date is 223 days after 2 November 2028?,13 June 2029,13 June 2029,13 June 2029,13 June 2029,13 June 2029
+d574,What date is 43 days after 23 September 2024?,5 November 2024,5 November 2024,5 November 2024,5 November 2024,5 November 2024
+d575,What date is 28 days after 4 November 2022?,2 December 2022,2 December 2022,2 December 2022,2 December 2022,2 December 2022
+d576,What date is 55 days after 12 January 2027?,9 March 2027,8 March 2027,8 March 2027,9 March 2027,10 March 2027
+d577,What date is 348 days after 7 September 2023?,20 August 2024,20 August 2024,20 August 2024,18 August 2024,20 August 2024
+d578,What day of the week is 8 July 2020?,Wednesday,Wednesday,Thursday,Wednesday,Wednesday
+d579,What date is 216 days after 10 June 2030?,12 January 2031,12 January 2031,12 January 2031,11 January 2031,11 January 2031
+d580,How many days after 3 August 2024 is 25 August 2024?,22,22,22,22,22
+d581,How many days after 22 January 2022 is 3 September 2022?,224,224,223,224,223
+d582,What date is 43 days after 30 October 2029?,12 December 2029,11 December 2029,12 December 2029,11 December 2029,11 December 2029
+d583,How many days after 6 March 2023 is 16 September 2023?,193,194,194,193,193
+d584,What day of the week is 23 May 2026?,Saturday,Saturday,Saturday,Saturday,Saturday
+d585,How many days are there between 24 July 2027 and 6 August 2027?,13,13,13,13,13
+d586,What day of the week is 9 August 2024?,Friday,Friday,Friday,Friday,Friday
+d587,How many days after 18 October 2025 is 30 November 2025?,43,44,43,44,43
+d588,What day of the week is 28 June 2029?,Thursday,Thursday,Thursday,Thursday,Thursday
+d589,What date is 366 days after 3 September 2026?,4 September 2027,4 September 2027,4 September 2027,2 September 2027,6 September 2027
+d590,What date is 137 days after 1 March 2028?,16 July 2028,16 July 2028,16 July 2028,15 July 2028,15 July 2028
+d591,How many days after 9 June 2021 is 18 September 2021?,101,101,101,101,101
+d592,What date is 29 days after 24 January 2028?,22 February 2028,22 February 2028,22 February 2028,22 February 2028,21 February 2028
+d593,How many days are there between 3 July 2026 and 13 July 2026?,9,9,9,10,9
+d594,What date is 161 days after 28 July 2021?,5 January 2022,5 January 2022,5 January 2022,5 January 2022,5 January 2022
+d595,How many days after 31 August 2026 is 13 September 2026?,13,13,13,13,13
+d596,What day of the week is 22 July 2023?,Saturday,Saturday,Saturday,Saturday,Saturday
+d597,What date is 32 days after 18 February 2023?,22 March 2023,22 March 2023,22 March 2023,22 March 2023,21 March 2023
+d598,What date is 152 days after 28 April 2027?,27 September 2027,27 September 2027,27 September 2027,27 September 2027,27 September 2027
+d599,What day of the week is 24 December 2022?,Saturday,Saturday,Saturday,Saturday,Sunday
+d600,What day of the week is 31 October 2023?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d601,How many days after 26 August 2026 is 6 January 2027?,133,133,133,133,134
+d602,How many days after 21 February 2025 is 29 May 2025?,96,97,98,97,98
+d603,How many days after 13 January 2020 is 5 February 2020?,23,23,23,23,24
+d604,How many days after 22 March 2020 is 29 August 2020?,160,160,160,160,160
+d605,What date is 87 days after 10 November 2030?,5 February 2031,5 February 2031,5 February 2031,5 February 2031,5 February 2031
+d606,How many days after 23 October 2023 is 7 November 2023?,15,15,15,15,15
+d607,What date is 143 days after 3 October 2028?,23 February 2029,23 February 2029,21 February 2029,23 February 2029,23 February 2029
+d608,What day of the week is 21 July 2028?,Friday,Friday,Friday,Friday,Friday
+d609,What date is 321 days after 11 January 2020?,27 November 2020,27 November 2020,26 November 2020,27 November 2020,27 November 2020
+d610,What date is 100 days after 27 March 2027?,5 July 2027,4 July 2027,5 July 2027,5 July 2027,5 July 2027
+d611,What day of the week is 19 September 2025?,Friday,Saturday,Friday,Friday,Friday
+d612,What date is 68 days after 12 June 2022?,19 August 2022,19 August 2022,19 August 2022,20 August 2022,19 August 2022
+d613,How many days after 22 January 2024 is 28 February 2024?,37,37,37,37,37
+d614,What day of the week is 3 July 2024?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d615,How many days after 28 May 2021 is 17 June 2021?,20,20,20,20,20
+d616,What day of the week is 14 September 2021?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d617,What date is 54 days after 27 December 2022?,19 February 2023,19 February 2023,19 February 2023,19 February 2023,19 February 2023
+d618,How many days after 6 January 2021 is 21 September 2021?,258,258,258,258,258
+d619,What date is 155 days after 4 June 2028?,6 November 2028,6 November 2028,4 November 2028,6 November 2028,6 November 2028
+d620,How many days after 24 March 2027 is 19 December 2027?,270,270,270,270,270
+d621,How many days after 16 April 2027 is 5 July 2027?,50,80,80,50,50
+d622,Is 2028 a leap year?,yes,yes,yes,yes,yes
+d623,What day of the week is 21 September 2020?,Monday,Monday,Monday,Monday,Tuesday
+d624,What day of the week is 3 January 2023?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d625,What date is 296 days after 29 March 2021?,19 January 2022,18 January 2022,18 January 2022,19 January 2022,19 January 2022
+d626,What date is 392 days after 9 May 2021?,5 June 2022,5 June 2022,5 June 2022,5 June 2022,7 June 2022
+d627,How many days after 16 July 2028 is 31 August 2028?,46,16,46,46,46
+d628,What day of the week is 30 April 2026?,Thursday,Thursday,Thursday,Thursday,Thursday
+d629,How many days after 14 June 2028 is 15 June 2029?,366,366,366,367,366
+d630,How many days after 23 November 2029 is 5 March 2030?,102,102,102,102,102
+d631,What date is 12 days after 12 September 2027?,24 September 2027,24 September 2027,24 September 2027,24 September 2027,21 September 2027
+d632,How many days after 25 December 2024 is 24 January 2025?,30,30,30,30,28
+d633,What date is 28 days after 19 September 2029?,17 October 2029,17 October 2029,17 October 2029,17 October 2029,17 October 2029
+d634,What date is 58 days after 18 January 2029?,17 March 2029,17 March 2029,17 March 2029,17 March 2029,17 March 2029
+d635,What day of the week is 1 May 2023?,Monday,Monday,Monday,Tuesday,Monday
+d636,What date is 159 days after 30 December 2020?,7 June 2021,7 June 2021,7 June 2021,7 June 2021,6 June 2021
+d637,Is 1977 a leap year?,no,no,no,no,no
+d638,What day of the week is 5 July 2025?,Saturday,Saturday,Saturday,Saturday,Saturday
+d639,What day of the week is 1 August 2020?,Saturday,Saturday,Saturday,Saturday,Saturday
+d640,What day of the week is 19 September 2030?,Thursday,Thursday,Thursday,Thursday,Thursday
+d641,How many days after 5 July 2026 is 13 August 2026?,39,39,39,39,39
+d642,What day of the week is 15 November 2023?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d643,How many days after 9 May 2021 is 10 August 2021?,93,93,93,93,93
+d644,What date is 164 days after 15 November 2020?,28 April 2021,28 April 2021,28 April 2021,28 April 2021,28 April 2021
+d645,How many days after 23 August 2025 is 9 April 2026?,229,228,229,229,229
+d646,How many days after 14 October 2028 is 11 December 2028?,58,58,58,56,57
+d647,What date is 15 days after 10 January 2021?,25 January 2021,25 January 2021,25 January 2021,25 January 2021,25 January 2021
+d648,What day of the week is 18 April 2028?,Tuesday,Tuesday,Tuesday,Monday,Tuesday
+d649,What date is 17 days after 24 June 2020?,11 July 2020,11 July 2020,11 July 2020,11 July 2020,13 July 2020
+d650,How many days after 14 August 2023 is 9 September 2023?,26,26,26,26,26
+d651,What date is 35 days after 3 February 2029?,10 March 2029,10 March 2029,10 March 2029,10 March 2029,10 March 2029
+d652,How many days are there between 24 October 2029 and 13 November 2029?,19,20,20,19,19
+d653,What day of the week is 2 December 2030?,Monday,Tuesday,Monday,Monday,Monday
+d654,What date is 58 days after 28 July 2026?,24 September 2026,24 September 2026,23 September 2026,24 September 2026,24 September 2026
+d655,What date is 236 days after 16 March 2020?,7 November 2020,7 November 2020,7 November 2020,7 November 2020,6 November 2020
+d656,What date is 258 days after 17 April 2027?,31 December 2027,31 December 2027,31 December 2027,31 December 2027,1 January 2028
+d657,How many days after 20 June 2027 is 7 June 2028?,353,353,353,353,352
+d658,What day of the week is 17 December 2028?,Sunday,Sunday,Sunday,Sunday,Sunday
+d659,How many days after 14 April 2022 is 17 February 2023?,309,309,309,309,311
+d660,What day of the week is 23 January 2026?,Friday,Friday,Saturday,Friday,Friday
+d661,What date is 45 days after 28 February 2024?,13 April 2024,13 April 2024,13 April 2024,13 April 2024,13 April 2024
+d662,What day of the week is 14 May 2023?,Sunday,Sunday,Sunday,Sunday,Monday
+d663,What day of the week is 3 April 2021?,Saturday,Sunday,Saturday,Saturday,Saturday
+d664,How many days after 8 November 2025 is 28 September 2026?,324,324,324,324,324
+d665,What date is 377 days after 30 July 2030?,11 August 2031,11 August 2031,11 August 2031,10 August 2031,12 August 2031
+d666,Is 2044 a leap year?,yes,yes,yes,yes,yes
+d667,What day of the week is 31 May 2021?,Monday,Monday,Monday,Monday,Tuesday
+d668,What date is 354 days after 25 January 2029?,14 January 2030,14 January 2030,14 January 2030,14 January 2030,14 January 2030
+d669,How many days after 28 November 2025 is 29 December 2025?,32,31,31,31,31
+d670,What date is 64 days after 11 March 2021?,14 May 2021,14 May 2021,14 May 2021,14 May 2021,14 May 2021
+d671,What day of the week is 29 April 2025?,Tuesday,Tuesday,Tuesday,Wednesday,Tuesday
+d672,How many days after 25 February 2028 is 15 March 2028?,19,19,19,20,19
+d673,What day of the week is 15 May 2022?,Sunday,Sunday,Sunday,Monday,Sunday
+d674,What day of the week is 20 June 2026?,Saturday,Saturday,Saturday,Saturday,Saturday
+d675,How many days after 27 December 2028 is 3 September 2029?,250,250,250,250,250
+d676,Is 1992 a leap year?,yes,yes,yes,yes,yes
+d677,What date is 33 days after 24 September 2027?,27 October 2027,27 October 2027,27 October 2027,27 October 2027,27 October 2027
+d678,How many days after 5 November 2024 is 11 January 2025?,67,67,67,67,67
+d679,Is 2018 a leap year?,no,no,no,no,no
+d680,What day of the week is 9 August 2022?,Tuesday,Tuesday,Tuesday,Tuesday,Wednesday
+d681,What day of the week is 27 October 2021?,Wednesday,Wednesday,Wednesday,Thursday,Wednesday
+d682,How many days after 6 January 2020 is 18 July 2020?,194,194,195,194,194
+d683,What date is 47 days after 15 August 2028?,1 October 2028,1 October 2028,1 October 2028,1 October 2028,1 October 2028
+d684,How many days after 26 August 2023 is 21 March 2024?,208,208,209,209,209
+d685,What day of the week is 1 November 2023?,Wednesday,Wednesday,Wednesday,Tuesday,Wednesday
+d686,How many days after 4 September 2029 is 20 March 2030?,197,197,197,197,197
+d687,How many days after 22 November 2028 is 5 August 2029?,256,256,256,256,256
+d688,What date is 17 days after 14 January 2028?,31 January 2028,31 January 2028,31 January 2028,31 January 2028,31 January 2028
+d689,How many days after 25 January 2023 is 22 March 2023?,56,56,57,56,56
+d690,How many days after 17 January 2024 is 23 September 2024?,250,250,250,251,220
+d691,What date is 207 days after 19 April 2023?,12 November 2023,12 November 2023,12 November 2023,12 November 2023,12 November 2023
+d692,What date is 346 days after 24 August 2025?,5 August 2026,5 August 2026,5 August 2026,5 August 2026,4 August 2026
+d693,What date is 53 days after 24 August 2028?,16 October 2028,16 October 2028,16 October 2028,15 October 2028,16 October 2028
+d694,How many days after 24 November 2024 is 16 December 2024?,22,22,22,22,22
+d695,What date is 26 days after 13 December 2030?,8 January 2031,8 January 2031,8 January 2031,8 January 2031,6 January 2031
+d696,What day of the week is 28 March 2022?,Monday,Monday,Monday,Monday,Monday
+d697,What date is 334 days after 13 October 2028?,12 September 2029,12 September 2029,12 September 2029,12 September 2029,12 September 2029
+d698,What day of the week is 2 December 2023?,Saturday,Saturday,Saturday,Saturday,Saturday
+d699,Is 2052 a leap year?,yes,yes,yes,yes,yes
+d700,How many days after 29 June 2028 is 12 July 2028?,13,13,13,13,13
+d701,What date is 19 days after 27 December 2021?,15 January 2022,15 January 2022,14 January 2022,15 January 2022,15 January 2022
+d702,What date is 382 days after 9 September 2024?,26 September 2025,26 September 2025,26 September 2025,26 September 2025,27 September 2025
+d703,What date is 51 days after 31 December 2022?,20 February 2023,20 February 2023,20 February 2023,20 February 2023,20 February 2023
+d704,What day of the week is 19 February 2027?,Friday,Friday,Friday,Friday,Friday
+d705,How many days after 19 July 2024 is 21 June 2025?,337,337,339,337,337
+d706,Is 1963 a leap year?,no,no,no,no,no
+d707,What date is 56 days after 18 August 2021?,13 October 2021,13 October 2021,13 October 2021,13 October 2021,13 October 2021
+d708,How many days after 22 December 2028 is 1 April 2029?,100,100,100,100,101
+d709,What date is 145 days after 19 April 2023?,11 September 2023,11 September 2023,11 September 2023,11 September 2023,11 September 2023
+d710,What date is 19 days after 15 February 2025?,6 March 2025,6 March 2025,6 March 2025,6 March 2025,6 March 2025
+d711,What date is 68 days after 18 June 2030?,25 August 2030,25 August 2030,25 August 2030,25 August 2030,25 August 2030
+d712,What day of the week is 8 May 2028?,Monday,Tuesday,Monday,Monday,Monday
+d713,What day of the week is 10 January 2029?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d714,How many days after 31 August 2025 is 19 September 2025?,19,19,19,20,19
+d715,How many days are there between 28 October 2030 and 19 November 2030?,22,22,22,21,21
+d716,What day of the week is 24 January 2023?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d717,What day of the week is 22 March 2021?,Monday,Monday,Tuesday,Monday,Monday
+d718,What day of the week is 11 September 2022?,Sunday,Sunday,Sunday,Sunday,Sunday
+d719,What date is 316 days after 31 July 2021?,12 June 2022,12 June 2022,12 June 2022,11 June 2022,11 June 2022
+d720,How many days after 10 August 2023 is 8 September 2023?,29,29,29,30,29
+d721,What date is 235 days after 5 May 2029?,26 December 2029,26 December 2029,26 December 2029,26 December 2029,28 December 2029
+d722,What date is 41 days after 20 December 2020?,30 January 2021,30 January 2021,30 January 2021,30 January 2021,30 January 2021
+d723,How many days after 4 May 2025 is 23 May 2025?,19,19,20,20,19
+d724,How many days after 16 March 2026 is 28 April 2026?,43,43,43,43,42
+d725,How many days after 24 October 2025 is 8 September 2026?,319,320,319,318,319
+d726,What date is 38 days after 21 March 2026?,28 April 2026,28 April 2026,28 April 2026,28 April 2026,28 April 2026
+d727,What date is 298 days after 16 April 2030?,8 February 2031,8 February 2031,7 February 2031,8 February 2031,8 February 2031
+d728,How many days are there between 4 March 2026 and 9 March 2026?,4,4,5,5,4
+d729,What date is 103 days after 8 August 2025?,19 November 2025,19 November 2025,19 November 2025,19 November 2025,19 November 2025
+d730,What date is 150 days after 22 May 2029?,21 October 2029,19 October 2029,19 October 2029,21 October 2029,19 October 2029
+d731,How many days after 13 January 2024 is 5 March 2024?,52,52,53,52,53
+d732,What date is 384 days after 10 October 2026?,29 October 2027,29 October 2027,29 October 2027,29 October 2027,26 October 2027
+d733,How many days after 25 April 2023 is 28 February 2024?,309,340,309,309,309
+d734,How many days after 20 February 2026 is 23 April 2026?,62,62,62,61,62
+d735,What day of the week is 30 October 2022?,Sunday,Sunday,Sunday,Sunday,Monday
+d736,What date is 24 days after 27 April 2029?,21 May 2029,21 May 2029,21 May 2029,21 May 2029,21 May 2029
+d737,Is 1980 a leap year?,yes,yes,yes,yes,yes
+d738,What date is 51 days after 5 June 2021?,26 July 2021,26 July 2021,26 July 2021,26 July 2021,26 July 2021
+d739,How many days after 5 August 2025 is 3 October 2025?,59,59,59,59,59
+d740,What date is 43 days after 9 May 2023?,21 June 2023,21 June 2023,21 June 2023,21 June 2023,21 June 2023
+d741,What day of the week is 10 February 2029?,Saturday,Saturday,Saturday,Saturday,Saturday
+d742,What day of the week is 20 October 2020?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d743,What date is 55 days after 4 March 2027?,28 April 2027,28 April 2027,25 April 2027,28 April 2027,25 April 2027
+d744,How many days after 25 May 2020 is 17 May 2021?,387,358,357,387,387
+d745,How many days after 28 April 2028 is 17 May 2028?,19,19,19,19,19
+d746,How many days after 6 March 2026 is 27 April 2026?,52,52,52,52,22
+d747,How many days after 16 August 2027 is 31 August 2027?,15,15,15,15,15
+d748,How many days after 10 October 2022 is 7 May 2023?,209,209,209,209,210
+d749,What date is 237 days after 8 May 2029?,30 December 2029,30 December 2029,31 December 2029,31 December 2029,30 December 2029
+d750,How many days after 22 April 2029 is 4 May 2030?,377,377,377,378,378
+d751,How many days after 15 October 2022 is 12 November 2022?,28,28,28,28,29
+d752,What date is 295 days after 26 October 2021?,17 August 2022,17 August 2022,17 August 2022,16 August 2022,15 August 2022
+d753,What day of the week is 8 February 2026?,Sunday,Sunday,Sunday,Sunday,Sunday
+d754,How many days after 27 May 2022 is 9 January 2023?,227,226,227,258,258
+d755,What date is 218 days after 26 January 2023?,1 September 2023,1 September 2023,1 September 2023,3 September 2023,1 September 2023
+d756,Is 1939 a leap year?,no,no,no,no,no
+d757,How many days after 28 April 2027 is 21 April 2028?,359,359,359,359,360
+d758,How many days after 16 December 2029 is 14 December 2030?,363,363,364,363,364
+d759,How many days after 5 April 2022 is 12 May 2022?,37,37,37,37,38
+d760,What date is 346 days after 10 October 2021?,19 September 2022,21 September 2022,21 September 2022,19 September 2022,19 September 2022
+d761,How many days after 24 July 2021 is 29 June 2022?,340,340,340,341,342
+d762,What day of the week is 2 April 2021?,Friday,Thursday,Friday,Thursday,Friday
+d763,What day of the week is 23 September 2020?,Wednesday,Wednesday,Wednesday,Thursday,Wednesday
+d764,What day of the week is 25 January 2028?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d765,What day of the week is 5 February 2027?,Friday,Friday,Friday,Saturday,Friday
+d766,How many days after 24 July 2024 is 15 April 2025?,266,265,265,265,266
+d767,What day of the week is 4 September 2026?,Friday,Friday,Friday,Friday,Friday
+d768,What date is 373 days after 1 May 2021?,9 May 2022,9 May 2022,9 May 2022,9 May 2022,8 May 2022
+d769,What day of the week is 11 September 2028?,Monday,Monday,Monday,Monday,Monday
+d770,What date is 218 days after 24 May 2020?,28 December 2020,28 December 2020,28 December 2020,28 December 2020,28 December 2020
+d771,What date is 29 days after 22 October 2027?,20 November 2027,20 November 2027,20 November 2027,19 November 2027,20 November 2027
+d772,What day of the week is 30 October 2029?,Tuesday,Tuesday,Tuesday,Tuesday,Tuesday
+d773,What day of the week is 2 September 2021?,Thursday,Thursday,Friday,Thursday,Thursday
+d774,How many days are there between 8 September 2030 and 9 October 2030?,30,31,31,31,31
+d775,How many days after 15 April 2020 is 18 May 2020?,33,33,33,33,31
+d776,What day of the week is 11 September 2023?,Monday,Monday,Monday,Monday,Monday
+d777,How many days after 17 May 2021 is 26 April 2022?,344,344,344,344,374
+d778,What date is 50 days after 13 December 2025?,1 February 2026,1 February 2026,1 February 2026,1 February 2026,1 February 2026
+d779,How many days after 29 May 2021 is 18 January 2022?,234,234,234,234,235
+d780,What date is 42 days after 25 June 2020?,3 August 2020,6 August 2020,5 August 2020,3 August 2020,3 August 2020
+d781,What date is 58 days after 16 May 2020?,13 July 2020,13 July 2020,13 July 2020,13 July 2020,13 July 2020
+d782,What date is 51 days after 21 April 2020?,11 June 2020,11 June 2020,12 June 2020,11 June 2020,11 June 2020
+d783,What day of the week is 30 August 2020?,Sunday,Sunday,Sunday,Sunday,Sunday
+d784,How many days after 27 February 2028 is 24 July 2028?,148,148,148,148,149
+d785,How many days after 23 September 2025 is 8 October 2025?,15,46,15,15,15
+d786,What date is 29 days after 19 April 2030?,18 May 2030,18 May 2030,18 May 2030,15 May 2030,18 May 2030
+d787,What date is 32 days after 18 February 2021?,22 March 2021,22 March 2021,22 March 2021,22 March 2021,22 March 2021
+d788,What day of the week is 23 December 2026?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d789,How many days after 13 January 2027 is 1 February 2027?,19,19,19,19,19
+d790,What day of the week is 15 August 2024?,Thursday,Thursday,Thursday,Thursday,Thursday
+d791,What date is 18 days after 17 October 2022?,4 November 2022,4 November 2022,4 November 2022,4 November 2022,4 November 2022
+d792,How many days after 1 May 2030 is 3 June 2030?,33,33,63,33,33
+d793,What day of the week is 20 December 2028?,Wednesday,Wednesday,Wednesday,Wednesday,Wednesday
+d794,How many days after 28 August 2021 is 19 September 2021?,22,22,22,22,22
+d795,What day of the week is 10 September 2024?,Wednesday,Tuesday,Tuesday,Wednesday,Tuesday
+d796,What date is 50 days after 6 January 2028?,25 February 2028,25 February 2028,25 February 2028,25 February 2028,25 February 2028
+d797,What date is 326 days after 3 September 2027?,26 July 2028,26 July 2028,26 July 2028,26 July 2028,26 July 2028
+d798,What day of the week is 18 September 2028?,Monday,Monday,Monday,Monday,Tuesday
+d799,What day of the week is 17 June 2024?,Monday,Monday,Monday,Monday,Tuesday
+d800,What date is 31 days after 23 October 2029?,23 November 2029,23 November 2029,23 November 2029,22 November 2029,23 November 2029
