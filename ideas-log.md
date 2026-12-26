@@ -36,3 +36,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-25 | key-ceiling: estimate how wrong an answer key is from a small recheck, and the highest score it allows | built | [key-ceiling](key-ceiling) |
 | 2026-12-25 | tool-mixups: find which similar tools an agent confuses, from its logs | skipped: public skills already test tool choice and work from confusion patterns | |
 | 2026-12-25 | key-copy: tell whether a model has seen a test, from how often it repeats the answer key's mistakes | queued | |
+| 2026-12-26 | key-copy: tell whether a model has seen a test's answer key, from how often it repeats the key's mistakes | built | [key-copy](key-copy) |
+| 2026-12-26 | judge-drift: tell whether a score moved because the model changed or because the judge did | skipped: several public tools and skills already watch a judge for drift | |
+| 2026-12-26 | answer-leak: find test questions and answers sitting in the prompts, examples or skill files an agent reads | queued | |

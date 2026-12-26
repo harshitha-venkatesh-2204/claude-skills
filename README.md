@@ -14,6 +14,7 @@ A skill is a folder of instructions, sometimes with a script, that Claude loads 
 
 | Skill | What it does | Added |
 | --- | --- | --- |
+| [key-copy](key-copy) | Checks whether a model has seen a test's answer key, from how often it repeats the key's mistakes | 2026-12-26 |
 | [key-ceiling](key-ceiling) | Works out how wrong an answer key is from a small recheck, and the highest score it lets a model get | 2026-12-25 |
 | [judge-panel](judge-panel) | Says which LLM judges in a panel to keep, and how many independent votes the panel is really worth | 2026-12-24 |
 | [judge-self](judge-self) | Checks whether LLM judges favor answers from their own model family, or are only noisier than the other judges | 2026-12-23 |
