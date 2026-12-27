@@ -39,3 +39,7 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-26 | key-copy: tell whether a model has seen a test's answer key, from how often it repeats the key's mistakes | built | [key-copy](key-copy) |
 | 2026-12-26 | judge-drift: tell whether a score moved because the model changed or because the judge did | skipped: several public tools and skills already watch a judge for drift | |
 | 2026-12-26 | answer-leak: find test questions and answers sitting in the prompts, examples or skill files an agent reads | queued | |
+| 2026-12-27 | winner-luck: work out what the best of many prompts would score on new questions, after it was picked on the same ones | built | [winner-luck](winner-luck) |
+| 2026-12-27 | answer-leak: find test questions and answers sitting in the prompts, examples or skill files an agent reads | skipped: contamcheck and fewshot-leak already do the core of it | |
+| 2026-12-27 | cheap-first: tell whether a cheap model first and a strong one only when needed would score the same for less | skipped: public tools already tune model cascades | |
+| 2026-12-27 | loop-gain: tell how much of a self improving loop's gain is real, from the results of every step | queued | |
