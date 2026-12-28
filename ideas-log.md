@@ -43,3 +43,8 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-27 | answer-leak: find test questions and answers sitting in the prompts, examples or skill files an agent reads | skipped: contamcheck and fewshot-leak already do the core of it | |
 | 2026-12-27 | cheap-first: tell whether a cheap model first and a strong one only when needed would score the same for less | skipped: public tools already tune model cascades | |
 | 2026-12-27 | loop-gain: tell how much of a self improving loop's gain is real, from the results of every step | queued | |
+| 2026-12-28 | vote-gain: work out what asking a model several times and taking a vote would add, and what it costs, from recorded answers | built | [vote-gain](vote-gain) |
+| 2026-12-28 | loop-gain: tell how much of a self improving loop's gain is real, from the results of every step | skipped: the public tool realgain already works that out from a loop's log | |
+| 2026-12-28 | trust-line: find the confidence above which a model's answers can go out unchecked | skipped: public tools already set that line from labeled answers | |
+| 2026-12-28 | prompt-parts: find which parts of a prompt earn their place by testing them all at once | skipped: several public tools already do this | |
+| 2026-12-28 | mix-shift: tell how much of a change in a score or a cost comes from a different mix of cases, and how much is real | queued | |
