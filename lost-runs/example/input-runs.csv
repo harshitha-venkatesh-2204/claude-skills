@@ -1,0 +1,1063 @@
+task,agent,run,result,ended
+t001,solo,1,pass,done
+t001,solo,2,pass,done
+t001,solo,3,pass,done
+t001,planner,1,pass,done
+t001,planner,2,pass,done
+t001,planner,3,pass,done
+t001,pair,1,pass,done
+t001,pair,2,pass,done
+t001,pair,3,pass,done
+t002,solo,1,pass,done
+t002,solo,2,fail,timeout after 300 s
+t002,solo,3,pass,done
+t002,planner,1,fail,timeout after 300 s
+t002,planner,2,pass,done
+t002,planner,3,pass,done
+t002,pair,1,fail,done
+t002,pair,2,fail,done
+t002,pair,3,fail,done
+t003,solo,1,pass,done
+t003,solo,2,pass,done
+t003,solo,3,fail,done
+t003,planner,1,fail,timeout after 300 s
+t003,planner,2,pass,done
+t003,planner,3,pass,done
+t003,pair,1,pass,done
+t003,pair,2,fail,429 rate limit
+t003,pair,3,pass,done
+t004,solo,1,pass,done
+t004,solo,2,fail,done
+t004,solo,3,pass,done
+t004,planner,1,pass,done
+t004,planner,2,pass,done
+t004,planner,3,pass,done
+t004,pair,1,fail,max turns reached (40)
+t004,pair,2,pass,done
+t004,pair,3,pass,done
+t005,solo,1,pass,done
+t005,solo,2,pass,done
+t005,solo,3,,sandbox crashed
+t005,planner,1,fail,done
+t005,planner,2,fail,timeout after 300 s
+t005,planner,3,fail,done
+t005,pair,1,pass,done
+t005,pair,2,pass,done
+t005,pair,3,fail,done
+t006,solo,1,pass,done
+t006,solo,2,pass,done
+t006,solo,3,pass,done
+t006,planner,1,pass,done
+t006,planner,2,pass,done
+t006,planner,3,pass,done
+t006,pair,1,pass,done
+t006,pair,2,pass,done
+t006,pair,3,pass,done
+t007,solo,1,pass,done
+t007,solo,2,fail,done
+t007,solo,3,pass,timeout after 300 s
+t007,planner,1,pass,done
+t007,planner,2,pass,done
+t007,planner,3,pass,done
+t007,pair,1,pass,done
+t007,pair,2,pass,done
+t007,pair,3,pass,done
+t008,solo,1,fail,max turns reached (40)
+t008,solo,2,fail,done
+t008,solo,3,pass,done
+t008,planner,1,fail,timeout after 300 s
+t008,planner,2,pass,done
+t008,planner,3,pass,done
+t008,pair,1,pass,done
+t008,pair,2,fail,429 rate limit
+t008,pair,3,,sandbox crashed
+t009,solo,1,fail,done
+t009,solo,2,fail,429 rate limit
+t009,solo,3,fail,done
+t009,planner,1,pass,done
+t009,planner,2,fail,timeout after 300 s
+t009,planner,3,pass,done
+t009,pair,1,pass,done
+t009,pair,2,pass,done
+t009,pair,3,pass,done
+t010,solo,1,fail,done
+t010,solo,2,fail,done
+t010,solo,3,fail,done
+t010,planner,1,fail,done
+t010,planner,2,fail,timeout after 300 s
+t010,planner,3,fail,done
+t010,pair,1,fail,429 rate limit
+t010,pair,2,fail,done
+t010,pair,3,pass,done
+t011,solo,1,pass,done
+t011,solo,2,pass,done
+t011,solo,3,pass,done
+t011,planner,1,pass,done
+t011,planner,2,pass,done
+t011,planner,3,pass,done
+t011,pair,1,fail,429 rate limit
+t011,pair,2,pass,done
+t011,pair,3,pass,done
+t012,solo,1,pass,timeout after 300 s
+t012,solo,2,pass,done
+t012,solo,3,pass,done
+t012,planner,1,pass,done
+t012,planner,2,pass,done
+t012,planner,3,pass,done
+t012,pair,1,pass,done
+t012,pair,2,pass,done
+t012,pair,3,pass,done
+t013,solo,1,pass,done
+t013,solo,2,fail,done
+t013,solo,3,pass,done
+t013,planner,1,pass,done
+t013,planner,2,fail,timeout after 300 s
+t013,planner,3,fail,done
+t013,pair,1,pass,done
+t013,pair,2,fail,done
+t013,pair,3,fail,429 rate limit
+t014,solo,1,fail,done
+t014,solo,2,fail,done
+t014,solo,3,fail,done
+t014,planner,1,fail,timeout after 300 s
+t014,planner,2,fail,429 rate limit
+t014,planner,3,fail,done
+t014,pair,1,fail,done
+t014,pair,2,fail,done
+t014,pair,3,fail,done
+t015,solo,1,pass,done
+t015,solo,2,pass,done
+t015,solo,3,pass,done
+t015,planner,1,pass,done
+t015,planner,2,pass,timeout after 300 s
+t015,planner,3,pass,done
+t015,pair,1,pass,done
+t015,pair,2,pass,done
+t015,pair,3,pass,done
+t016,solo,1,pass,done
+t016,solo,2,fail,done
+t016,solo,3,pass,done
+t016,planner,1,pass,done
+t016,planner,2,fail,done
+t016,planner,3,fail,429 rate limit
+t016,pair,1,fail,429 rate limit
+t016,pair,2,pass,done
+t016,pair,3,fail,done
+t017,solo,1,pass,done
+t017,solo,2,pass,done
+t017,solo,3,pass,done
+t017,planner,1,fail,timeout after 300 s
+t017,planner,2,pass,done
+t017,planner,3,pass,done
+t017,pair,1,pass,done
+t017,pair,2,pass,done
+t017,pair,3,fail,timeout after 300 s
+t018,solo,1,pass,done
+t018,solo,2,pass,done
+t018,solo,3,pass,done
+t018,planner,1,pass,done
+t018,planner,2,fail,done
+t018,planner,3,pass,done
+t018,pair,1,pass,done
+t018,pair,2,pass,done
+t018,pair,3,pass,done
+t019,solo,1,fail,done
+t019,solo,2,pass,done
+t019,solo,3,fail,done
+t019,planner,1,fail,done
+t019,planner,2,fail,max turns reached (40)
+t019,planner,3,fail,timeout after 300 s
+t019,pair,1,pass,done
+t019,pair,2,fail,timeout after 300 s
+t019,pair,3,fail,done
+t020,solo,1,pass,done
+t020,solo,2,pass,done
+t020,solo,3,pass,done
+t020,planner,1,pass,done
+t020,planner,2,pass,done
+t020,planner,3,pass,done
+t020,pair,1,pass,done
+t020,pair,2,pass,done
+t020,pair,3,pass,done
+t021,solo,1,fail,done
+t021,solo,2,pass,done
+t021,solo,3,pass,done
+t021,planner,1,pass,done
+t021,planner,2,pass,done
+t021,planner,3,pass,done
+t021,pair,1,fail,done
+t021,pair,2,pass,done
+t021,pair,3,pass,done
+t022,solo,1,fail,done
+t022,solo,2,fail,done
+t022,solo,3,fail,done
+t022,planner,1,fail,done
+t022,planner,2,fail,done
+t022,planner,3,fail,done
+t022,pair,1,fail,429 rate limit
+t022,pair,2,fail,429 rate limit
+t022,pair,3,fail,done
+t023,solo,1,pass,done
+t023,solo,2,pass,done
+t023,solo,3,fail,done
+t023,planner,1,fail,done
+t023,planner,2,fail,done
+t023,planner,3,fail,done
+t023,pair,1,fail,done
+t023,pair,2,,sandbox crashed
+t023,pair,3,pass,done
+t024,solo,1,fail,done
+t024,solo,2,fail,timeout after 300 s
+t024,solo,3,fail,done
+t024,planner,1,pass,done
+t024,planner,2,fail,done
+t024,planner,3,pass,done
+t024,pair,1,pass,done
+t024,pair,2,pass,done
+t024,pair,3,pass,done
+t025,solo,1,pass,done
+t025,solo,2,pass,done
+t025,solo,3,pass,done
+t025,planner,1,pass,done
+t025,planner,2,pass,done
+t025,planner,3,pass,done
+t025,pair,1,pass,done
+t025,pair,2,pass,done
+t025,pair,3,pass,done
+t026,solo,1,fail,done
+t026,solo,2,pass,done
+t026,solo,3,pass,done
+t026,planner,1,pass,done
+t026,planner,2,pass,done
+t026,planner,3,fail,timeout after 300 s
+t026,pair,1,pass,done
+t026,pair,2,fail,done
+t026,pair,3,pass,done
+t027,solo,1,pass,done
+t027,solo,2,pass,done
+t027,solo,3,pass,done
+t027,planner,1,fail,done
+t027,planner,2,pass,done
+t027,planner,3,fail,done
+t027,pair,1,pass,done
+t027,pair,2,pass,timeout after 300 s
+t027,pair,3,pass,done
+t028,solo,1,pass,done
+t028,solo,2,fail,done
+t028,solo,3,pass,done
+t028,planner,1,fail,timeout after 300 s
+t028,planner,2,fail,timeout after 300 s
+t028,planner,3,pass,done
+t028,pair,1,pass,done
+t028,pair,2,pass,done
+t028,pair,3,pass,done
+t029,solo,1,pass,done
+t029,solo,2,pass,done
+t029,solo,3,pass,done
+t029,planner,1,pass,done
+t029,planner,2,pass,done
+t029,planner,3,pass,done
+t029,pair,1,pass,done
+t029,pair,2,pass,done
+t029,pair,3,pass,done
+t030,solo,1,fail,done
+t030,solo,2,pass,done
+t030,solo,3,fail,timeout after 300 s
+t030,planner,1,pass,done
+t030,planner,2,fail,timeout after 300 s
+t030,planner,3,pass,done
+t030,pair,1,fail,429 rate limit
+t030,pair,2,pass,done
+t030,pair,3,fail,done
+t031,solo,1,fail,done
+t031,solo,2,pass,done
+t031,solo,3,pass,done
+t031,planner,1,fail,done
+t031,planner,2,fail,done
+t031,planner,3,fail,done
+t031,pair,1,fail,429 rate limit
+t031,pair,2,pass,done
+t031,pair,3,fail,done
+t032,solo,1,fail,done
+t032,solo,2,fail,done
+t032,solo,3,pass,done
+t032,planner,1,pass,done
+t032,planner,2,fail,timeout after 300 s
+t032,planner,3,pass,done
+t032,pair,1,pass,done
+t032,pair,2,fail,done
+t032,pair,3,pass,done
+t033,solo,1,fail,max turns reached (40)
+t033,solo,2,pass,done
+t033,solo,3,fail,done
+t033,planner,1,pass,done
+t033,planner,2,fail,timeout after 300 s
+t033,planner,3,pass,done
+t033,pair,1,fail,429 rate limit
+t033,pair,2,,sandbox crashed
+t033,pair,3,fail,429 rate limit
+t034,solo,1,pass,done
+t034,solo,2,pass,done
+t034,solo,3,pass,done
+t034,planner,1,pass,done
+t034,planner,2,pass,done
+t034,planner,3,pass,done
+t034,pair,1,pass,done
+t034,pair,2,pass,done
+t034,pair,3,pass,done
+t035,solo,1,fail,done
+t035,solo,2,pass,done
+t035,solo,3,fail,done
+t035,planner,1,fail,done
+t035,planner,2,pass,done
+t035,planner,3,fail,done
+t035,pair,1,pass,done
+t035,pair,2,fail,429 rate limit
+t035,pair,3,fail,done
+t036,solo,1,pass,done
+t036,solo,2,pass,done
+t036,solo,3,pass,done
+t036,planner,1,pass,done
+t036,planner,2,fail,done
+t036,planner,3,fail,done
+t036,pair,1,pass,done
+t036,pair,2,pass,done
+t036,pair,3,pass,done
+t037,solo,1,pass,done
+t037,solo,2,pass,done
+t037,solo,3,pass,done
+t037,planner,1,pass,done
+t037,planner,2,pass,done
+t037,planner,3,pass,done
+t037,pair,1,pass,done
+t037,pair,2,pass,done
+t037,pair,3,pass,done
+t038,solo,1,pass,done
+t038,solo,2,pass,done
+t038,solo,3,pass,done
+t038,planner,1,fail,done
+t038,planner,2,pass,done
+t038,planner,3,pass,done
+t038,pair,1,pass,done
+t038,pair,2,pass,done
+t038,pair,3,pass,done
+t039,solo,1,fail,done
+t039,solo,2,pass,done
+t039,solo,3,pass,done
+t039,planner,1,pass,done
+t039,planner,2,fail,done
+t039,planner,3,pass,done
+t039,pair,1,pass,done
+t039,pair,2,pass,done
+t039,pair,3,pass,done
+t040,solo,1,fail,done
+t040,solo,2,pass,done
+t040,solo,3,pass,done
+t040,planner,1,pass,done
+t040,planner,2,fail,done
+t040,planner,3,fail,max turns reached (40)
+t040,pair,1,fail,done
+t040,pair,2,fail,done
+t040,pair,3,pass,done
+t041,solo,1,pass,done
+t041,solo,2,pass,done
+t041,solo,3,pass,done
+t041,planner,1,pass,done
+t041,planner,2,pass,done
+t041,planner,3,pass,done
+t041,pair,1,pass,done
+t041,pair,2,fail,done
+t041,pair,3,pass,done
+t042,solo,1,pass,done
+t042,solo,2,pass,done
+t042,solo,3,fail,done
+t042,planner,1,pass,done
+t042,planner,2,pass,done
+t042,planner,3,fail,429 rate limit
+t042,pair,1,fail,done
+t042,pair,2,pass,done
+t042,pair,3,pass,done
+t043,solo,1,fail,done
+t043,solo,2,pass,done
+t043,solo,3,pass,done
+t043,planner,1,fail,timeout after 300 s
+t043,planner,2,fail,timeout after 300 s
+t043,planner,3,fail,done
+t043,pair,1,pass,done
+t043,pair,2,fail,done
+t043,pair,3,fail,done
+t044,solo,1,pass,done
+t044,solo,2,pass,done
+t044,solo,3,pass,done
+t044,planner,1,pass,done
+t044,planner,2,pass,done
+t044,planner,3,pass,done
+t044,pair,1,pass,done
+t044,pair,2,pass,done
+t044,pair,3,pass,done
+t045,solo,1,fail,done
+t045,solo,2,fail,done
+t045,solo,3,fail,done
+t045,planner,1,pass,done
+t045,planner,2,fail,timeout after 300 s
+t045,planner,3,fail,done
+t045,pair,1,pass,done
+t045,pair,2,fail,done
+t045,pair,3,pass,done
+t046,solo,1,fail,done
+t046,solo,2,pass,done
+t046,solo,3,fail,done
+t046,planner,1,fail,done
+t046,planner,2,fail,done
+t046,planner,3,fail,done
+t046,pair,1,fail,done
+t046,pair,2,pass,done
+t046,pair,3,pass,done
+t047,solo,1,pass,done
+t047,solo,2,pass,done
+t047,solo,3,fail,done
+t047,planner,1,fail,max turns reached (40)
+t047,planner,2,pass,done
+t047,planner,3,pass,done
+t047,pair,1,pass,done
+t047,pair,2,pass,done
+t047,pair,3,pass,done
+t048,solo,1,pass,timeout after 300 s
+t048,solo,2,pass,done
+t048,solo,3,pass,done
+t048,planner,1,fail,timeout after 300 s
+t048,planner,2,pass,done
+t048,planner,3,pass,done
+t048,pair,1,pass,done
+t048,pair,2,pass,timeout after 300 s
+t048,pair,3,,sandbox crashed
+t049,solo,1,pass,done
+t049,solo,2,fail,done
+t049,solo,3,fail,done
+t049,planner,1,pass,done
+t049,planner,2,fail,429 rate limit
+t049,planner,3,pass,done
+t049,pair,1,pass,done
+t049,pair,2,pass,done
+t049,pair,3,pass,done
+t050,solo,1,fail,done
+t050,solo,2,pass,done
+t050,solo,3,fail,done
+t050,planner,1,fail,done
+t050,planner,2,fail,max turns reached (40)
+t050,planner,3,fail,timeout after 300 s
+t050,pair,1,fail,done
+t050,pair,2,fail,done
+t050,pair,3,fail,done
+t051,solo,1,pass,done
+t051,solo,2,pass,done
+t051,solo,3,pass,done
+t051,planner,1,pass,done
+t051,planner,2,pass,done
+t051,planner,3,pass,done
+t051,pair,1,pass,done
+t051,pair,2,pass,done
+t051,pair,3,pass,done
+t052,solo,1,pass,done
+t052,solo,2,pass,done
+t052,solo,3,pass,done
+t052,planner,1,fail,timeout after 300 s
+t052,planner,2,pass,done
+t052,planner,3,pass,done
+t052,pair,1,pass,done
+t052,pair,2,fail,timeout after 300 s
+t052,pair,3,pass,done
+t053,solo,1,pass,done
+t053,solo,2,pass,done
+t053,solo,3,fail,done
+t053,planner,1,pass,done
+t053,planner,2,pass,done
+t053,planner,3,pass,done
+t053,pair,1,pass,done
+t053,pair,2,pass,done
+t053,pair,3,pass,done
+t054,solo,1,fail,done
+t054,solo,2,,sandbox crashed
+t054,solo,3,fail,done
+t054,planner,1,pass,done
+t054,planner,2,pass,done
+t054,planner,3,pass,done
+t054,pair,1,pass,done
+t054,pair,2,pass,done
+t054,pair,3,fail,429 rate limit
+t055,solo,1,pass,done
+t055,solo,2,pass,done
+t055,solo,3,pass,done
+t055,planner,1,fail,done
+t055,planner,2,pass,done
+t055,planner,3,pass,done
+t055,pair,1,pass,done
+t055,pair,2,pass,timeout after 300 s
+t055,pair,3,pass,done
+t056,solo,1,fail,done
+t056,solo,2,fail,done
+t056,solo,3,pass,done
+t056,planner,1,pass,done
+t056,planner,2,pass,done
+t056,planner,3,fail,max turns reached (40)
+t056,pair,1,pass,done
+t056,pair,2,fail,429 rate limit
+t056,pair,3,fail,429 rate limit
+t057,solo,1,fail,done
+t057,solo,2,pass,done
+t057,solo,3,pass,done
+t057,planner,1,pass,done
+t057,planner,2,pass,done
+t057,planner,3,,sandbox crashed
+t057,pair,1,fail,429 rate limit
+t057,pair,2,fail,timeout after 300 s
+t057,pair,3,pass,done
+t058,solo,1,pass,done
+t058,solo,2,fail,timeout after 300 s
+t058,solo,3,pass,done
+t058,planner,1,pass,done
+t058,planner,2,pass,timeout after 300 s
+t058,planner,3,pass,done
+t058,pair,1,pass,done
+t058,pair,2,fail,429 rate limit
+t058,pair,3,pass,done
+t059,solo,1,pass,done
+t059,solo,2,pass,done
+t059,solo,3,pass,timeout after 300 s
+t059,planner,1,pass,done
+t059,planner,2,fail,done
+t059,planner,3,pass,done
+t059,pair,1,pass,done
+t059,pair,2,pass,done
+t059,pair,3,pass,done
+t060,solo,1,fail,done
+t060,solo,2,fail,done
+t060,solo,3,fail,done
+t060,planner,1,fail,done
+t060,planner,2,fail,timeout after 300 s
+t060,planner,3,fail,timeout after 300 s
+t060,pair,1,fail,done
+t060,pair,2,pass,done
+t060,pair,3,fail,done
+t061,solo,1,pass,done
+t061,solo,2,pass,done
+t061,solo,3,pass,done
+t061,planner,1,pass,done
+t061,planner,2,fail,done
+t061,planner,3,pass,done
+t061,pair,1,pass,done
+t061,pair,2,fail,429 rate limit
+t061,pair,3,pass,done
+t062,solo,1,pass,done
+t062,solo,2,pass,done
+t062,solo,3,pass,done
+t062,planner,1,fail,done
+t062,planner,2,pass,done
+t062,planner,3,pass,done
+t062,pair,1,pass,done
+t062,pair,2,pass,done
+t062,pair,3,fail,429 rate limit
+t063,solo,1,pass,done
+t063,solo,2,fail,done
+t063,solo,3,fail,done
+t063,planner,1,pass,done
+t063,planner,2,pass,done
+t063,planner,3,pass,done
+t063,pair,1,pass,done
+t063,pair,2,pass,done
+t063,pair,3,pass,done
+t064,solo,1,pass,done
+t064,solo,2,fail,done
+t064,solo,3,pass,done
+t064,planner,1,pass,done
+t064,planner,2,pass,done
+t064,planner,3,pass,done
+t064,pair,1,pass,done
+t064,pair,2,pass,done
+t064,pair,3,pass,done
+t065,solo,1,fail,done
+t065,solo,2,fail,done
+t065,solo,3,fail,done
+t065,planner,1,fail,timeout after 300 s
+t065,planner,2,fail,max turns reached (40)
+t065,planner,3,fail,timeout after 300 s
+t065,pair,1,fail,done
+t065,pair,2,fail,done
+t065,pair,3,pass,done
+t066,solo,1,pass,done
+t066,solo,2,pass,done
+t066,solo,3,pass,done
+t066,planner,1,pass,done
+t066,planner,2,pass,done
+t066,planner,3,pass,done
+t066,pair,1,fail,done
+t066,pair,2,pass,done
+t066,pair,3,pass,done
+t067,solo,1,pass,done
+t067,solo,2,pass,done
+t067,solo,3,pass,done
+t067,planner,1,pass,done
+t067,planner,2,pass,done
+t067,planner,3,pass,done
+t067,pair,1,pass,done
+t067,pair,2,pass,done
+t067,pair,3,pass,done
+t068,solo,1,pass,done
+t068,solo,2,fail,done
+t068,solo,3,pass,done
+t068,planner,1,pass,done
+t068,planner,2,pass,done
+t068,planner,3,pass,done
+t068,pair,1,pass,done
+t068,pair,2,pass,done
+t068,pair,3,pass,done
+t069,solo,1,pass,done
+t069,solo,2,pass,done
+t069,solo,3,pass,done
+t069,planner,1,fail,timeout after 300 s
+t069,planner,2,pass,done
+t069,planner,3,pass,done
+t069,pair,1,pass,done
+t069,pair,2,pass,done
+t069,pair,3,fail,done
+t070,solo,1,fail,done
+t070,solo,2,fail,done
+t070,solo,3,fail,done
+t070,planner,1,fail,done
+t070,planner,2,fail,done
+t070,planner,3,fail,done
+t070,pair,1,fail,429 rate limit
+t070,pair,2,fail,done
+t070,pair,3,fail,done
+t071,solo,1,pass,done
+t071,solo,2,pass,done
+t071,solo,3,fail,done
+t071,planner,1,pass,done
+t071,planner,2,pass,done
+t071,planner,3,pass,done
+t071,pair,1,pass,done
+t071,pair,2,pass,done
+t071,pair,3,fail,429 rate limit
+t072,solo,1,pass,done
+t072,solo,2,pass,done
+t072,solo,3,pass,done
+t072,planner,1,pass,done
+t072,planner,2,pass,done
+t072,planner,3,pass,done
+t072,pair,1,pass,done
+t072,pair,2,pass,done
+t072,pair,3,pass,done
+t073,solo,1,fail,done
+t073,solo,2,pass,done
+t073,solo,3,fail,done
+t073,planner,1,pass,done
+t073,planner,2,pass,done
+t073,planner,3,fail,done
+t073,pair,1,fail,done
+t073,pair,2,fail,done
+t073,pair,3,pass,done
+t074,solo,1,pass,done
+t074,solo,2,pass,done
+t074,solo,3,pass,done
+t074,planner,1,fail,timeout after 300 s
+t074,planner,2,fail,done
+t074,planner,3,fail,timeout after 300 s
+t074,pair,1,,sandbox crashed
+t074,pair,2,pass,done
+t074,pair,3,fail,done
+t075,solo,1,pass,done
+t075,solo,2,,sandbox crashed
+t075,solo,3,pass,done
+t075,planner,1,pass,done
+t075,planner,2,pass,done
+t075,planner,3,pass,done
+t075,pair,1,pass,done
+t075,pair,2,pass,done
+t075,pair,3,fail,done
+t076,solo,1,pass,done
+t076,solo,2,fail,done
+t076,solo,3,pass,done
+t076,planner,1,pass,done
+t076,planner,2,pass,done
+t076,planner,3,pass,done
+t076,pair,1,pass,done
+t076,pair,2,fail,done
+t076,pair,3,fail,429 rate limit
+t077,solo,1,fail,done
+t077,solo,2,fail,done
+t077,solo,3,pass,done
+t077,planner,1,fail,done
+t077,planner,2,pass,done
+t077,planner,3,pass,done
+t077,pair,1,fail,done
+t077,pair,2,fail,done
+t077,pair,3,pass,done
+t078,solo,1,fail,done
+t078,solo,2,pass,done
+t078,solo,3,fail,done
+t078,planner,1,fail,timeout after 300 s
+t078,planner,2,pass,done
+t078,planner,3,pass,done
+t078,pair,1,pass,done
+t078,pair,2,fail,done
+t078,pair,3,pass,done
+t079,solo,1,fail,timeout after 300 s
+t079,solo,2,fail,429 rate limit
+t079,solo,3,fail,timeout after 300 s
+t079,planner,1,pass,done
+t079,planner,2,fail,done
+t079,planner,3,pass,done
+t079,pair,1,,sandbox crashed
+t079,pair,2,pass,done
+t079,pair,3,fail,done
+t080,solo,1,pass,done
+t080,solo,2,pass,done
+t080,solo,3,pass,done
+t080,planner,1,pass,done
+t080,planner,2,pass,done
+t080,planner,3,pass,done
+t080,pair,1,pass,done
+t080,pair,2,pass,done
+t080,pair,3,pass,done
+t081,solo,1,pass,done
+t081,solo,2,pass,done
+t081,solo,3,pass,done
+t081,planner,1,fail,429 rate limit
+t081,planner,2,fail,done
+t081,planner,3,pass,done
+t081,pair,1,pass,done
+t081,pair,2,pass,done
+t081,pair,3,pass,done
+t082,solo,1,pass,done
+t082,solo,2,pass,done
+t082,solo,3,pass,done
+t082,planner,1,fail,timeout after 300 s
+t082,planner,2,pass,done
+t082,planner,3,pass,done
+t082,pair,1,pass,done
+t082,pair,2,pass,done
+t082,pair,3,pass,done
+t083,solo,1,pass,done
+t083,solo,2,fail,timeout after 300 s
+t083,solo,3,pass,done
+t083,planner,1,fail,429 rate limit
+t083,planner,2,pass,timeout after 300 s
+t083,planner,3,pass,done
+t083,pair,1,pass,done
+t083,pair,2,pass,done
+t083,pair,3,fail,timeout after 300 s
+t084,solo,1,pass,done
+t084,solo,2,pass,done
+t084,solo,3,pass,done
+t084,planner,1,pass,done
+t084,planner,2,pass,done
+t084,planner,3,pass,done
+t084,pair,1,pass,done
+t084,pair,2,pass,done
+t084,pair,3,pass,done
+t085,solo,1,pass,done
+t085,solo,2,pass,done
+t085,solo,3,pass,done
+t085,planner,1,pass,done
+t085,planner,2,pass,done
+t085,planner,3,pass,done
+t085,pair,1,fail,429 rate limit
+t085,pair,2,pass,done
+t085,pair,3,pass,done
+t086,solo,1,fail,done
+t086,solo,2,fail,timeout after 300 s
+t086,solo,3,fail,done
+t086,planner,1,pass,done
+t086,planner,2,fail,timeout after 300 s
+t086,planner,3,fail,timeout after 300 s
+t086,pair,1,fail,done
+t086,pair,2,fail,done
+t086,pair,3,fail,429 rate limit
+t087,solo,1,fail,429 rate limit
+t087,solo,2,fail,timeout after 300 s
+t087,solo,3,pass,done
+t087,planner,1,pass,done
+t087,planner,2,pass,done
+t087,planner,3,fail,timeout after 300 s
+t087,pair,1,fail,429 rate limit
+t087,pair,2,fail,done
+t087,pair,3,fail,429 rate limit
+t088,solo,1,pass,done
+t088,solo,2,pass,done
+t088,solo,3,fail,429 rate limit
+t088,planner,1,pass,done
+t088,planner,2,fail,done
+t088,planner,3,fail,done
+t088,pair,1,fail,done
+t088,pair,2,fail,429 rate limit
+t088,pair,3,pass,done
+t089,solo,1,fail,done
+t089,solo,2,fail,429 rate limit
+t089,solo,3,fail,timeout after 300 s
+t089,planner,1,pass,done
+t089,planner,2,fail,timeout after 300 s
+t089,planner,3,fail,timeout after 300 s
+t089,pair,1,pass,done
+t089,pair,2,fail,done
+t089,pair,3,fail,429 rate limit
+t090,solo,1,pass,done
+t090,solo,2,pass,done
+t090,solo,3,pass,done
+t090,planner,1,pass,done
+t090,planner,2,fail,done
+t090,planner,3,pass,done
+t090,pair,1,pass,done
+t090,pair,2,pass,done
+t090,pair,3,fail,timeout after 300 s
+t091,solo,1,pass,timeout after 300 s
+t091,solo,2,pass,done
+t091,solo,3,pass,done
+t091,planner,1,pass,done
+t091,planner,2,pass,done
+t091,planner,3,pass,done
+t091,pair,1,pass,timeout after 300 s
+t091,pair,2,pass,done
+t091,pair,3,pass,done
+t092,solo,1,pass,timeout after 300 s
+t092,solo,2,pass,done
+t092,solo,3,pass,done
+t092,planner,1,pass,done
+t092,planner,2,pass,done
+t092,planner,3,pass,done
+t092,pair,1,pass,done
+t092,pair,2,pass,done
+t092,pair,3,pass,done
+t093,solo,1,pass,done
+t093,solo,2,pass,done
+t093,solo,3,fail,done
+t093,planner,1,fail,done
+t093,planner,2,pass,done
+t093,planner,3,fail,max turns reached (40)
+t093,pair,1,pass,done
+t093,pair,2,fail,done
+t093,pair,3,pass,done
+t094,solo,1,fail,timeout after 300 s
+t094,solo,2,pass,done
+t094,solo,3,fail,done
+t094,planner,1,pass,done
+t094,planner,2,pass,done
+t094,planner,3,pass,done
+t094,pair,1,pass,done
+t094,pair,2,,sandbox crashed
+t094,pair,3,fail,429 rate limit
+t095,solo,1,pass,done
+t095,solo,2,pass,done
+t095,solo,3,pass,done
+t095,planner,1,pass,done
+t095,planner,2,pass,done
+t095,planner,3,pass,done
+t095,pair,1,pass,done
+t095,pair,2,,sandbox crashed
+t095,pair,3,pass,done
+t096,solo,1,pass,done
+t096,solo,2,pass,done
+t096,solo,3,pass,done
+t096,planner,1,pass,done
+t096,planner,2,pass,done
+t096,planner,3,pass,timeout after 300 s
+t096,pair,1,pass,done
+t096,pair,2,fail,timeout after 300 s
+t096,pair,3,pass,done
+t097,solo,1,pass,done
+t097,solo,2,fail,done
+t097,solo,3,pass,done
+t097,planner,1,pass,done
+t097,planner,2,pass,done
+t097,planner,3,pass,done
+t097,pair,1,pass,done
+t097,pair,2,pass,done
+t097,pair,3,fail,429 rate limit
+t098,solo,1,fail,done
+t098,solo,2,pass,done
+t098,solo,3,pass,done
+t098,planner,1,fail,done
+t098,planner,2,fail,done
+t098,planner,3,fail,done
+t098,pair,1,pass,done
+t098,pair,2,pass,done
+t098,pair,3,pass,done
+t099,solo,1,pass,done
+t099,solo,2,pass,done
+t099,solo,3,pass,done
+t099,planner,1,pass,done
+t099,planner,2,pass,done
+t099,planner,3,pass,done
+t099,pair,1,pass,done
+t099,pair,2,fail,done
+t099,pair,3,,sandbox crashed
+t100,solo,1,fail,done
+t100,solo,2,pass,done
+t100,solo,3,pass,done
+t100,planner,1,pass,done
+t100,planner,2,pass,done
+t100,planner,3,pass,done
+t100,pair,1,fail,done
+t100,pair,2,fail,done
+t100,pair,3,pass,done
+t101,solo,1,pass,done
+t101,solo,2,pass,done
+t101,solo,3,pass,done
+t101,planner,1,pass,done
+t101,planner,2,pass,done
+t101,planner,3,fail,done
+t101,pair,1,pass,done
+t101,pair,2,pass,done
+t101,pair,3,pass,done
+t102,solo,1,pass,done
+t102,solo,2,pass,done
+t102,solo,3,fail,done
+t102,planner,1,pass,done
+t102,planner,2,fail,timeout after 300 s
+t102,planner,3,pass,done
+t102,pair,1,fail,done
+t102,pair,2,pass,done
+t102,pair,3,fail,429 rate limit
+t103,solo,1,fail,done
+t103,solo,2,fail,done
+t103,solo,3,fail,done
+t103,planner,1,pass,timeout after 300 s
+t103,planner,2,fail,timeout after 300 s
+t103,planner,3,pass,done
+t103,pair,1,pass,done
+t103,pair,2,pass,done
+t103,pair,3,pass,done
+t104,solo,1,pass,done
+t104,solo,2,fail,done
+t104,solo,3,fail,done
+t104,planner,1,fail,timeout after 300 s
+t104,planner,2,fail,timeout after 300 s
+t104,planner,3,,sandbox crashed
+t104,pair,1,fail,429 rate limit
+t104,pair,2,pass,done
+t104,pair,3,fail,done
+t105,solo,1,fail,done
+t105,solo,2,pass,done
+t105,solo,3,fail,timeout after 300 s
+t105,planner,1,pass,done
+t105,planner,2,pass,done
+t105,planner,3,pass,done
+t105,pair,1,fail,429 rate limit
+t105,pair,2,pass,done
+t105,pair,3,,sandbox crashed
+t106,solo,1,pass,done
+t106,solo,2,pass,done
+t106,solo,3,pass,done
+t106,planner,1,pass,done
+t106,planner,2,pass,done
+t106,planner,3,pass,done
+t106,pair,1,fail,done
+t106,pair,2,fail,429 rate limit
+t106,pair,3,pass,timeout after 300 s
+t107,solo,1,pass,done
+t107,solo,2,pass,done
+t107,solo,3,pass,done
+t107,planner,1,pass,done
+t107,planner,2,pass,done
+t107,planner,3,pass,done
+t107,pair,1,pass,done
+t107,pair,2,pass,done
+t107,pair,3,pass,done
+t108,solo,1,pass,done
+t108,solo,2,fail,done
+t108,solo,3,pass,done
+t108,planner,1,fail,done
+t108,planner,2,pass,done
+t108,planner,3,pass,done
+t108,pair,1,fail,429 rate limit
+t108,pair,2,fail,done
+t108,pair,3,pass,done
+t109,solo,1,pass,done
+t109,solo,2,pass,done
+t109,solo,3,pass,done
+t109,planner,1,pass,done
+t109,planner,2,pass,done
+t109,planner,3,pass,done
+t109,pair,1,pass,done
+t109,pair,2,pass,done
+t109,pair,3,pass,done
+t110,solo,1,pass,done
+t110,solo,2,fail,done
+t110,solo,3,pass,done
+t110,planner,1,pass,done
+t110,planner,2,pass,done
+t110,planner,3,pass,done
+t110,pair,1,pass,done
+t110,pair,2,pass,done
+t110,pair,3,pass,done
+t111,solo,1,pass,done
+t111,solo,2,pass,done
+t111,solo,3,pass,timeout after 300 s
+t111,planner,1,pass,done
+t111,planner,2,pass,done
+t111,planner,3,fail,done
+t111,pair,1,fail,done
+t111,pair,2,pass,done
+t111,pair,3,,sandbox crashed
+t112,solo,1,pass,done
+t112,solo,2,fail,done
+t112,solo,3,fail,done
+t112,planner,1,fail,timeout after 300 s
+t112,planner,2,pass,done
+t112,planner,3,fail,429 rate limit
+t112,pair,1,pass,done
+t112,pair,2,pass,done
+t112,pair,3,pass,done
+t113,solo,1,pass,done
+t113,solo,2,pass,done
+t113,solo,3,pass,done
+t113,planner,1,pass,done
+t113,planner,2,pass,done
+t113,planner,3,pass,done
+t113,pair,1,pass,done
+t113,pair,2,pass,done
+t113,pair,3,pass,done
+t114,solo,1,pass,done
+t114,solo,2,pass,done
+t114,solo,3,pass,done
+t114,planner,1,pass,done
+t114,planner,2,pass,done
+t114,planner,3,pass,done
+t114,pair,1,pass,done
+t114,pair,2,pass,done
+t114,pair,3,pass,done
+t115,solo,1,pass,timeout after 300 s
+t115,solo,2,fail,done
+t115,solo,3,pass,done
+t115,planner,1,pass,done
+t115,planner,2,pass,done
+t115,planner,3,pass,timeout after 300 s
+t116,solo,1,fail,done
+t116,solo,2,,sandbox crashed
+t116,solo,3,fail,done
+t116,planner,1,fail,done
+t116,planner,2,fail,done
+t116,planner,3,fail,max turns reached (40)
+t117,solo,1,fail,timeout after 300 s
+t117,solo,2,pass,done
+t117,solo,3,pass,done
+t117,planner,1,pass,done
+t117,planner,2,pass,done
+t117,planner,3,pass,done
+t118,solo,1,pass,done
+t118,solo,2,fail,timeout after 300 s
+t118,solo,3,fail,done
+t118,planner,1,fail,timeout after 300 s
+t118,planner,2,pass,done
+t118,planner,3,pass,done
+t119,solo,1,fail,timeout after 300 s
+t119,solo,2,fail,done
+t119,solo,3,fail,done
+t119,planner,1,pass,done
+t119,planner,2,fail,done
+t119,planner,3,fail,done
+t120,solo,1,pass,done
+t120,solo,2,pass,done
+t120,solo,3,pass,done
+t120,planner,1,fail,done
+t120,planner,2,pass,done
+t120,planner,3,pass,done

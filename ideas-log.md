@@ -48,3 +48,7 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-28 | trust-line: find the confidence above which a model's answers can go out unchecked | skipped: public tools already set that line from labeled answers | |
 | 2026-12-28 | prompt-parts: find which parts of a prompt earn their place by testing them all at once | skipped: several public tools already do this | |
 | 2026-12-28 | mix-shift: tell how much of a change in a score or a cost comes from a different mix of cases, and how much is real | queued | |
+| 2026-12-29 | lost-runs: work out what runs that crashed, timed out or never came back do to an eval score, and whether the same model still wins | built | [lost-runs](lost-runs) |
+| 2026-12-29 | mix-shift: tell how much of a change in a score or a cost comes from a different mix of cases, and how much is real | skipped: a public data analysis skill already splits a change into mix and rate | |
+| 2026-12-29 | cache-break: find what breaks a prompt cache by comparing the requests in a log | skipped: the Claude API can report that itself now | |
+| 2026-12-29 | traffic-fit: work out what an eval score would be on the real mix of requests, and which questions to add | queued | |
