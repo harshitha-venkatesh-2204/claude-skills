@@ -1,0 +1,401 @@
+question,topic,model,correct
+q001,Find a book,current,yes
+q001,Find a book,new,yes
+q002,Library card,current,yes
+q002,Library card,new,yes
+q003,Find a book,current,yes
+q003,Find a book,new,yes
+q004,Find a book,current,yes
+q004,Find a book,new,yes
+q005,Find a book,current,yes
+q005,Find a book,new,no
+q006,Fees,current,yes
+q006,Fees,new,no
+q007,E-books,current,no
+q007,E-books,new,yes
+q008,E-books,current,no
+q008,E-books,new,no
+q009,Find a book,current,yes
+q009,Find a book,new,yes
+q010,Opening hours,current,yes
+q010,Opening hours,new,yes
+q011,Find a book,current,yes
+q011,Find a book,new,yes
+q012,Opening hours,current,yes
+q012,Opening hours,new,yes
+q013,Book a room,current,yes
+q013,Book a room,new,yes
+q014,Library card,current,yes
+q014,Library card,new,yes
+q015,Find a book,current,yes
+q015,Find a book,new,yes
+q016,Library card,current,yes
+q016,Library card,new,yes
+q017,Find a book,current,yes
+q017,Find a book,new,yes
+q018,Find a book,current,yes
+q018,Find a book,new,yes
+q019,Opening hours,current,yes
+q019,Opening hours,new,yes
+q020,Find a book,current,yes
+q020,Find a book,new,yes
+q021,Find a book,current,yes
+q021,Find a book,new,yes
+q022,Library card,current,yes
+q022,Library card,new,yes
+q023,Find a book,current,yes
+q023,Find a book,new,yes
+q024,Opening hours,current,yes
+q024,Opening hours,new,yes
+q025,Book a room,current,yes
+q025,Book a room,new,yes
+q026,Book a room,current,yes
+q026,Book a room,new,yes
+q027,Library card,current,yes
+q027,Library card,new,yes
+q028,Library card,current,yes
+q028,Library card,new,yes
+q029,Find a book,current,yes
+q029,Find a book,new,yes
+q030,Library card,current,yes
+q030,Library card,new,yes
+q031,Library card,current,yes
+q031,Library card,new,yes
+q032,Library card,current,yes
+q032,Library card,new,yes
+q033,E-books,current,yes
+q033,E-books,new,yes
+q034,Find a book,current,yes
+q034,Find a book,new,yes
+q035,Opening hours,current,yes
+q035,Opening hours,new,yes
+q036,E-books,current,yes
+q036,E-books,new,yes
+q037,Book a room,current,no
+q037,Book a room,new,yes
+q038,Book a room,current,yes
+q038,Book a room,new,no
+q039,Find a book,current,yes
+q039,Find a book,new,yes
+q040,Library card,current,yes
+q040,Library card,new,yes
+q041,Book a room,current,yes
+q041,Book a room,new,yes
+q042,Opening hours,current,yes
+q042,Opening hours,new,yes
+q043,Find a book,current,yes
+q043,Find a book,new,yes
+q044,Renew a loan,current,yes
+q044,Renew a loan,new,yes
+q045,Find a book,current,yes
+q045,Find a book,new,yes
+q046,Find a book,current,yes
+q046,Find a book,new,yes
+q047,E-books,current,yes
+q047,E-books,new,no
+q048,Opening hours,current,yes
+q048,Opening hours,new,yes
+q049,Renew a loan,current,yes
+q049,Renew a loan,new,yes
+q050,Library card,current,no
+q050,Library card,new,yes
+q051,Opening hours,current,no
+q051,Opening hours,new,yes
+q052,Opening hours,current,no
+q052,Opening hours,new,no
+q053,Renew a loan,current,yes
+q053,Renew a loan,new,yes
+q054,Find a book,current,yes
+q054,Find a book,new,yes
+q055,Renew a loan,current,yes
+q055,Renew a loan,new,yes
+q056,Find a book,current,yes
+q056,Find a book,new,yes
+q057,Fees,current,no
+q057,Fees,new,no
+q058,Library card,current,no
+q058,Library card,new,no
+q059,Renew a loan,current,no
+q059,Renew a loan,new,no
+q060,Find a book,current,yes
+q060,Find a book,new,yes
+q061,Renew a loan,current,yes
+q061,Renew a loan,new,yes
+q062,Renew a loan,current,yes
+q062,Renew a loan,new,yes
+q063,Opening hours,current,no
+q063,Opening hours,new,yes
+q064,E-books,current,yes
+q064,E-books,new,no
+q065,Book a room,current,no
+q065,Book a room,new,yes
+q066,Library card,current,yes
+q066,Library card,new,yes
+q067,Opening hours,current,yes
+q067,Opening hours,new,yes
+q068,Renew a loan,current,yes
+q068,Renew a loan,new,yes
+q069,Book a room,current,no
+q069,Book a room,new,yes
+q070,Book a room,current,yes
+q070,Book a room,new,yes
+q071,Renew a loan,current,yes
+q071,Renew a loan,new,yes
+q072,Find a book,current,no
+q072,Find a book,new,yes
+q073,Library card,current,yes
+q073,Library card,new,yes
+q074,Opening hours,current,yes
+q074,Opening hours,new,yes
+q075,Renew a loan,current,yes
+q075,Renew a loan,new,yes
+q076,Fees,current,yes
+q076,Fees,new,yes
+q077,Find a book,current,yes
+q077,Find a book,new,yes
+q078,E-books,current,no
+q078,E-books,new,no
+q079,E-books,current,no
+q079,E-books,new,no
+q080,Opening hours,current,yes
+q080,Opening hours,new,yes
+q081,Opening hours,current,yes
+q081,Opening hours,new,yes
+q082,Find a book,current,yes
+q082,Find a book,new,yes
+q083,Find a book,current,yes
+q083,Find a book,new,yes
+q084,E-books,current,yes
+q084,E-books,new,yes
+q085,Book a room,current,no
+q085,Book a room,new,yes
+q086,Opening hours,current,yes
+q086,Opening hours,new,yes
+q087,Find a book,current,yes
+q087,Find a book,new,yes
+q088,Renew a loan,current,yes
+q088,Renew a loan,new,no
+q089,Fees,current,yes
+q089,Fees,new,no
+q090,E-books,current,yes
+q090,E-books,new,yes
+q091,Opening hours,current,yes
+q091,Opening hours,new,yes
+q092,Renew a loan,current,yes
+q092,Renew a loan,new,yes
+q093,Opening hours,current,yes
+q093,Opening hours,new,yes
+q094,Opening hours,current,yes
+q094,Opening hours,new,yes
+q095,Find a book,current,yes
+q095,Find a book,new,yes
+q096,Opening hours,current,yes
+q096,Opening hours,new,yes
+q097,Opening hours,current,yes
+q097,Opening hours,new,yes
+q098,Find a book,current,yes
+q098,Find a book,new,yes
+q099,Book a room,current,yes
+q099,Book a room,new,yes
+q100,E-books,current,yes
+q100,E-books,new,yes
+q101,Opening hours,current,yes
+q101,Opening hours,new,yes
+q102,Find a book,current,yes
+q102,Find a book,new,yes
+q103,E-books,current,yes
+q103,E-books,new,no
+q104,Find a book,current,yes
+q104,Find a book,new,yes
+q105,Fees,current,yes
+q105,Fees,new,yes
+q106,Fees,current,yes
+q106,Fees,new,no
+q107,Renew a loan,current,yes
+q107,Renew a loan,new,yes
+q108,Renew a loan,current,no
+q108,Renew a loan,new,yes
+q109,Find a book,current,yes
+q109,Find a book,new,yes
+q110,E-books,current,yes
+q110,E-books,new,yes
+q111,Opening hours,current,yes
+q111,Opening hours,new,yes
+q112,Find a book,current,yes
+q112,Find a book,new,yes
+q113,Find a book,current,yes
+q113,Find a book,new,yes
+q114,Opening hours,current,yes
+q114,Opening hours,new,yes
+q115,Opening hours,current,yes
+q115,Opening hours,new,yes
+q116,Book a room,current,yes
+q116,Book a room,new,yes
+q117,Book a room,current,yes
+q117,Book a room,new,yes
+q118,Renew a loan,current,yes
+q118,Renew a loan,new,yes
+q119,Library card,current,yes
+q119,Library card,new,yes
+q120,Find a book,current,yes
+q120,Find a book,new,yes
+q121,Opening hours,current,yes
+q121,Opening hours,new,yes
+q122,Renew a loan,current,yes
+q122,Renew a loan,new,yes
+q123,Book a room,current,no
+q123,Book a room,new,yes
+q124,Renew a loan,current,yes
+q124,Renew a loan,new,yes
+q125,Opening hours,current,yes
+q125,Opening hours,new,yes
+q126,Renew a loan,current,yes
+q126,Renew a loan,new,yes
+q127,Opening hours,current,yes
+q127,Opening hours,new,yes
+q128,Book a room,current,yes
+q128,Book a room,new,yes
+q129,Library card,current,yes
+q129,Library card,new,yes
+q130,Opening hours,current,yes
+q130,Opening hours,new,yes
+q131,Library card,current,yes
+q131,Library card,new,yes
+q132,Renew a loan,current,no
+q132,Renew a loan,new,yes
+q133,Opening hours,current,yes
+q133,Opening hours,new,yes
+q134,Opening hours,current,yes
+q134,Opening hours,new,yes
+q135,Library card,current,yes
+q135,Library card,new,yes
+q136,Find a book,current,yes
+q136,Find a book,new,yes
+q137,Find a book,current,yes
+q137,Find a book,new,yes
+q138,Opening hours,current,yes
+q138,Opening hours,new,yes
+q139,Find a book,current,yes
+q139,Find a book,new,yes
+q140,Renew a loan,current,yes
+q140,Renew a loan,new,yes
+q141,Renew a loan,current,yes
+q141,Renew a loan,new,yes
+q142,E-books,current,no
+q142,E-books,new,no
+q143,Opening hours,current,no
+q143,Opening hours,new,yes
+q144,Book a room,current,yes
+q144,Book a room,new,yes
+q145,Book a room,current,no
+q145,Book a room,new,yes
+q146,Opening hours,current,yes
+q146,Opening hours,new,yes
+q147,Find a book,current,yes
+q147,Find a book,new,yes
+q148,Opening hours,current,yes
+q148,Opening hours,new,yes
+q149,Find a book,current,yes
+q149,Find a book,new,yes
+q150,Opening hours,current,yes
+q150,Opening hours,new,yes
+q151,Renew a loan,current,yes
+q151,Renew a loan,new,yes
+q152,Opening hours,current,yes
+q152,Opening hours,new,yes
+q153,Renew a loan,current,no
+q153,Renew a loan,new,no
+q154,Library card,current,yes
+q154,Library card,new,yes
+q155,Book a room,current,yes
+q155,Book a room,new,yes
+q156,Library card,current,yes
+q156,Library card,new,yes
+q157,Find a book,current,no
+q157,Find a book,new,yes
+q158,Opening hours,current,yes
+q158,Opening hours,new,yes
+q159,Book a room,current,no
+q159,Book a room,new,yes
+q160,Renew a loan,current,yes
+q160,Renew a loan,new,yes
+q161,Renew a loan,current,yes
+q161,Renew a loan,new,yes
+q162,Library card,current,yes
+q162,Library card,new,yes
+q163,Book a room,current,yes
+q163,Book a room,new,yes
+q164,Find a book,current,yes
+q164,Find a book,new,yes
+q165,Find a book,current,yes
+q165,Find a book,new,no
+q166,Renew a loan,current,yes
+q166,Renew a loan,new,yes
+q167,Book a room,current,yes
+q167,Book a room,new,yes
+q168,Find a book,current,yes
+q168,Find a book,new,yes
+q169,Book a room,current,yes
+q169,Book a room,new,yes
+q170,Book a room,current,yes
+q170,Book a room,new,yes
+q171,Renew a loan,current,yes
+q171,Renew a loan,new,yes
+q172,Renew a loan,current,yes
+q172,Renew a loan,new,yes
+q173,Find a book,current,yes
+q173,Find a book,new,yes
+q174,Opening hours,current,yes
+q174,Opening hours,new,yes
+q175,Renew a loan,current,yes
+q175,Renew a loan,new,yes
+q176,Find a book,current,yes
+q176,Find a book,new,yes
+q177,Renew a loan,current,yes
+q177,Renew a loan,new,yes
+q178,Book a room,current,yes
+q178,Book a room,new,yes
+q179,Fees,current,no
+q179,Fees,new,no
+q180,Find a book,current,no
+q180,Find a book,new,no
+q181,Renew a loan,current,yes
+q181,Renew a loan,new,no
+q182,Opening hours,current,yes
+q182,Opening hours,new,yes
+q183,Find a book,current,yes
+q183,Find a book,new,yes
+q184,Find a book,current,yes
+q184,Find a book,new,yes
+q185,Library card,current,yes
+q185,Library card,new,yes
+q186,Renew a loan,current,yes
+q186,Renew a loan,new,yes
+q187,Opening hours,current,yes
+q187,Opening hours,new,yes
+q188,Opening hours,current,yes
+q188,Opening hours,new,yes
+q189,Opening hours,current,yes
+q189,Opening hours,new,yes
+q190,Renew a loan,current,yes
+q190,Renew a loan,new,yes
+q191,Renew a loan,current,yes
+q191,Renew a loan,new,yes
+q192,Fees,current,yes
+q192,Fees,new,yes
+q193,Book a room,current,yes
+q193,Book a room,new,yes
+q194,Opening hours,current,yes
+q194,Opening hours,new,yes
+q195,Find a book,current,yes
+q195,Find a book,new,yes
+q196,Book a room,current,yes
+q196,Book a room,new,yes
+q197,Book a room,current,yes
+q197,Book a room,new,yes
+q198,Find a book,current,yes
+q198,Find a book,new,yes
+q199,Opening hours,current,yes
+q199,Opening hours,new,yes
+q200,Book a room,current,yes
+q200,Book a room,new,yes

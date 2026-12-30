@@ -1,0 +1,1201 @@
+request,date,topic
+r0001,2026-11-01,renew a loan
+r0002,2026-11-01,renew a loan
+r0003,2026-11-01,opening hours
+r0004,2026-11-01,e-books
+r0005,2026-11-01,other
+r0006,2026-11-01,opening hours
+r0007,2026-11-01,find a book
+r0008,2026-11-01,find a book
+r0009,2026-11-01,book a room
+r0010,2026-11-01,other
+r0011,2026-11-01,fees
+r0012,2026-11-01,library card
+r0013,2026-11-01,other
+r0014,2026-11-01,renew a loan
+r0015,2026-11-01,find a book
+r0016,2026-11-01,fees
+r0017,2026-11-01,opening hours
+r0018,2026-11-01,e-books
+r0019,2026-11-01,find a book
+r0020,2026-11-01,book a room
+r0021,2026-11-01,find a book
+r0022,2026-11-01,e-books
+r0023,2026-11-01,other
+r0024,2026-11-01,find a book
+r0025,2026-11-01,find a book
+r0026,2026-11-01,find a book
+r0027,2026-11-01,opening hours
+r0028,2026-11-01,e-books
+r0029,2026-11-01,fees
+r0030,2026-11-01,fees
+r0031,2026-11-01,find a book
+r0032,2026-11-01,renew a loan
+r0033,2026-11-01,e-books
+r0034,2026-11-01,find a book
+r0035,2026-11-01,find a book
+r0036,2026-11-01,renew a loan
+r0037,2026-11-01,find a book
+r0038,2026-11-01,e-books
+r0039,2026-11-01,library card
+r0040,2026-11-01,find a book
+r0041,2026-11-02,renew a loan
+r0042,2026-11-02,opening hours
+r0043,2026-11-02,find a book
+r0044,2026-11-02,e-books
+r0045,2026-11-02,e-books
+r0046,2026-11-02,print and scan
+r0047,2026-11-02,find a book
+r0048,2026-11-02,find a book
+r0049,2026-11-02,e-books
+r0050,2026-11-02,find a book
+r0051,2026-11-02,e-books
+r0052,2026-11-02,find a book
+r0053,2026-11-02,e-books
+r0054,2026-11-02,library card
+r0055,2026-11-02,renew a loan
+r0056,2026-11-02,opening hours
+r0057,2026-11-02,e-books
+r0058,2026-11-02,find a book
+r0059,2026-11-02,e-books
+r0060,2026-11-02,other
+r0061,2026-11-02,library card
+r0062,2026-11-02,print and scan
+r0063,2026-11-02,opening hours
+r0064,2026-11-02,print and scan
+r0065,2026-11-02,print and scan
+r0066,2026-11-02,opening hours
+r0067,2026-11-02,library card
+r0068,2026-11-02,fees
+r0069,2026-11-02,opening hours
+r0070,2026-11-02,renew a loan
+r0071,2026-11-02,opening hours
+r0072,2026-11-02,fees
+r0073,2026-11-02,fees
+r0074,2026-11-02,e-books
+r0075,2026-11-02,e-books
+r0076,2026-11-02,find a book
+r0077,2026-11-02,opening hours
+r0078,2026-11-02,renew a loan
+r0079,2026-11-02,print and scan
+r0080,2026-11-02,e-books
+r0081,2026-11-02,find a book
+r0082,2026-11-02,renew a loan
+r0083,2026-11-02,opening hours
+r0084,2026-11-02,e-books
+r0085,2026-11-02,fees
+r0086,2026-11-02,renew a loan
+r0087,2026-11-03,find a book
+r0088,2026-11-03,opening hours
+r0089,2026-11-03,find a book
+r0090,2026-11-03,find a book
+r0091,2026-11-03,fees
+r0092,2026-11-03,e-books
+r0093,2026-11-03,other
+r0094,2026-11-03,book a room
+r0095,2026-11-03,opening hours
+r0096,2026-11-03,print and scan
+r0097,2026-11-03,library card
+r0098,2026-11-03,e-books
+r0099,2026-11-03,e-books
+r0100,2026-11-03,e-books
+r0101,2026-11-03,e-books
+r0102,2026-11-03,e-books
+r0103,2026-11-03,fees
+r0104,2026-11-03,renew a loan
+r0105,2026-11-03,e-books
+r0106,2026-11-03,e-books
+r0107,2026-11-03,other
+r0108,2026-11-03,opening hours
+r0109,2026-11-03,fees
+r0110,2026-11-03,find a book
+r0111,2026-11-03,e-books
+r0112,2026-11-03,e-books
+r0113,2026-11-03,library card
+r0114,2026-11-03,e-books
+r0115,2026-11-03,find a book
+r0116,2026-11-03,find a book
+r0117,2026-11-03,opening hours
+r0118,2026-11-03,find a book
+r0119,2026-11-03,print and scan
+r0120,2026-11-03,find a book
+r0121,2026-11-03,e-books
+r0122,2026-11-03,e-books
+r0123,2026-11-03,find a book
+r0124,2026-11-03,fees
+r0125,2026-11-03,renew a loan
+r0126,2026-11-03,opening hours
+r0127,2026-11-03,renew a loan
+r0128,2026-11-03,library card
+r0129,2026-11-03,print and scan
+r0130,2026-11-03,e-books
+r0131,2026-11-03,library card
+r0132,2026-11-03,library card
+r0133,2026-11-03,book a room
+r0134,2026-11-03,e-books
+r0135,2026-11-03,e-books
+r0136,2026-11-03,fees
+r0137,2026-11-03,renew a loan
+r0138,2026-11-04,e-books
+r0139,2026-11-04,print and scan
+r0140,2026-11-04,e-books
+r0141,2026-11-04,e-books
+r0142,2026-11-04,e-books
+r0143,2026-11-04,fees
+r0144,2026-11-04,e-books
+r0145,2026-11-04,e-books
+r0146,2026-11-04,renew a loan
+r0147,2026-11-04,find a book
+r0148,2026-11-04,find a book
+r0149,2026-11-04,opening hours
+r0150,2026-11-04,e-books
+r0151,2026-11-04,opening hours
+r0152,2026-11-04,e-books
+r0153,2026-11-04,e-books
+r0154,2026-11-04,find a book
+r0155,2026-11-04,find a book
+r0156,2026-11-04,other
+r0157,2026-11-04,find a book
+r0158,2026-11-04,renew a loan
+r0159,2026-11-04,renew a loan
+r0160,2026-11-04,renew a loan
+r0161,2026-11-04,e-books
+r0162,2026-11-04,renew a loan
+r0163,2026-11-04,print and scan
+r0164,2026-11-04,book a room
+r0165,2026-11-04,find a book
+r0166,2026-11-04,print and scan
+r0167,2026-11-04,fees
+r0168,2026-11-04,book a room
+r0169,2026-11-04,e-books
+r0170,2026-11-04,renew a loan
+r0171,2026-11-04,e-books
+r0172,2026-11-04,find a book
+r0173,2026-11-04,find a book
+r0174,2026-11-04,library card
+r0175,2026-11-05,opening hours
+r0176,2026-11-05,e-books
+r0177,2026-11-05,renew a loan
+r0178,2026-11-05,book a room
+r0179,2026-11-05,find a book
+r0180,2026-11-05,e-books
+r0181,2026-11-05,other
+r0182,2026-11-05,fees
+r0183,2026-11-05,find a book
+r0184,2026-11-05,find a book
+r0185,2026-11-05,find a book
+r0186,2026-11-05,opening hours
+r0187,2026-11-05,opening hours
+r0188,2026-11-05,library card
+r0189,2026-11-05,other
+r0190,2026-11-05,e-books
+r0191,2026-11-05,find a book
+r0192,2026-11-05,find a book
+r0193,2026-11-05,opening hours
+r0194,2026-11-05,opening hours
+r0195,2026-11-05,find a book
+r0196,2026-11-05,opening hours
+r0197,2026-11-05,find a book
+r0198,2026-11-05,fees
+r0199,2026-11-05,opening hours
+r0200,2026-11-05,e-books
+r0201,2026-11-05,fees
+r0202,2026-11-05,find a book
+r0203,2026-11-05,e-books
+r0204,2026-11-05,find a book
+r0205,2026-11-05,find a book
+r0206,2026-11-05,find a book
+r0207,2026-11-05,library card
+r0208,2026-11-05,fees
+r0209,2026-11-05,e-books
+r0210,2026-11-05,e-books
+r0211,2026-11-05,find a book
+r0212,2026-11-05,e-books
+r0213,2026-11-05,find a book
+r0214,2026-11-05,library card
+r0215,2026-11-05,e-books
+r0216,2026-11-05,print and scan
+r0217,2026-11-06,find a book
+r0218,2026-11-06,find a book
+r0219,2026-11-06,fees
+r0220,2026-11-06,e-books
+r0221,2026-11-06,find a book
+r0222,2026-11-06,e-books
+r0223,2026-11-06,e-books
+r0224,2026-11-06,renew a loan
+r0225,2026-11-06,e-books
+r0226,2026-11-06,e-books
+r0227,2026-11-06,e-books
+r0228,2026-11-06,find a book
+r0229,2026-11-06,find a book
+r0230,2026-11-06,renew a loan
+r0231,2026-11-06,find a book
+r0232,2026-11-06,find a book
+r0233,2026-11-06,e-books
+r0234,2026-11-06,opening hours
+r0235,2026-11-06,find a book
+r0236,2026-11-06,find a book
+r0237,2026-11-06,renew a loan
+r0238,2026-11-06,e-books
+r0239,2026-11-06,library card
+r0240,2026-11-06,fees
+r0241,2026-11-06,find a book
+r0242,2026-11-06,e-books
+r0243,2026-11-06,find a book
+r0244,2026-11-06,find a book
+r0245,2026-11-06,opening hours
+r0246,2026-11-06,e-books
+r0247,2026-11-06,renew a loan
+r0248,2026-11-06,fees
+r0249,2026-11-06,fees
+r0250,2026-11-06,renew a loan
+r0251,2026-11-06,print and scan
+r0252,2026-11-06,other
+r0253,2026-11-06,e-books
+r0254,2026-11-06,renew a loan
+r0255,2026-11-06,e-books
+r0256,2026-11-06,e-books
+r0257,2026-11-06,e-books
+r0258,2026-11-06,e-books
+r0259,2026-11-06,find a book
+r0260,2026-11-06,find a book
+r0261,2026-11-06,library card
+r0262,2026-11-06,print and scan
+r0263,2026-11-06,find a book
+r0264,2026-11-06,e-books
+r0265,2026-11-06,find a book
+r0266,2026-11-06,renew a loan
+r0267,2026-11-06,fees
+r0268,2026-11-06,opening hours
+r0269,2026-11-06,renew a loan
+r0270,2026-11-06,library card
+r0271,2026-11-06,e-books
+r0272,2026-11-06,renew a loan
+r0273,2026-11-06,renew a loan
+r0274,2026-11-06,e-books
+r0275,2026-11-07,find a book
+r0276,2026-11-07,find a book
+r0277,2026-11-07,opening hours
+r0278,2026-11-07,find a book
+r0279,2026-11-07,e-books
+r0280,2026-11-07,e-books
+r0281,2026-11-07,opening hours
+r0282,2026-11-07,opening hours
+r0283,2026-11-07,e-books
+r0284,2026-11-07,e-books
+r0285,2026-11-07,opening hours
+r0286,2026-11-07,other
+r0287,2026-11-07,renew a loan
+r0288,2026-11-07,find a book
+r0289,2026-11-07,find a book
+r0290,2026-11-07,e-books
+r0291,2026-11-07,print and scan
+r0292,2026-11-07,print and scan
+r0293,2026-11-07,e-books
+r0294,2026-11-07,library card
+r0295,2026-11-07,e-books
+r0296,2026-11-07,opening hours
+r0297,2026-11-07,renew a loan
+r0298,2026-11-07,renew a loan
+r0299,2026-11-07,book a room
+r0300,2026-11-07,fees
+r0301,2026-11-07,fees
+r0302,2026-11-07,find a book
+r0303,2026-11-07,find a book
+r0304,2026-11-07,fees
+r0305,2026-11-07,opening hours
+r0306,2026-11-07,renew a loan
+r0307,2026-11-07,find a book
+r0308,2026-11-07,e-books
+r0309,2026-11-07,other
+r0310,2026-11-07,fees
+r0311,2026-11-07,library card
+r0312,2026-11-08,other
+r0313,2026-11-08,e-books
+r0314,2026-11-08,find a book
+r0315,2026-11-08,fees
+r0316,2026-11-08,fees
+r0317,2026-11-08,other
+r0318,2026-11-08,e-books
+r0319,2026-11-08,book a room
+r0320,2026-11-08,fees
+r0321,2026-11-08,opening hours
+r0322,2026-11-08,fees
+r0323,2026-11-08,opening hours
+r0324,2026-11-08,e-books
+r0325,2026-11-08,library card
+r0326,2026-11-08,e-books
+r0327,2026-11-08,fees
+r0328,2026-11-08,opening hours
+r0329,2026-11-08,renew a loan
+r0330,2026-11-08,opening hours
+r0331,2026-11-08,e-books
+r0332,2026-11-08,fees
+r0333,2026-11-08,find a book
+r0334,2026-11-08,find a book
+r0335,2026-11-08,find a book
+r0336,2026-11-08,print and scan
+r0337,2026-11-08,opening hours
+r0338,2026-11-08,find a book
+r0339,2026-11-08,find a book
+r0340,2026-11-08,opening hours
+r0341,2026-11-08,fees
+r0342,2026-11-08,find a book
+r0343,2026-11-08,e-books
+r0344,2026-11-08,e-books
+r0345,2026-11-08,print and scan
+r0346,2026-11-08,fees
+r0347,2026-11-08,library card
+r0348,2026-11-08,e-books
+r0349,2026-11-08,find a book
+r0350,2026-11-08,e-books
+r0351,2026-11-09,fees
+r0352,2026-11-09,e-books
+r0353,2026-11-09,renew a loan
+r0354,2026-11-09,other
+r0355,2026-11-09,other
+r0356,2026-11-09,opening hours
+r0357,2026-11-09,find a book
+r0358,2026-11-09,find a book
+r0359,2026-11-09,renew a loan
+r0360,2026-11-09,e-books
+r0361,2026-11-09,e-books
+r0362,2026-11-09,find a book
+r0363,2026-11-09,e-books
+r0364,2026-11-09,library card
+r0365,2026-11-09,renew a loan
+r0366,2026-11-09,find a book
+r0367,2026-11-09,fees
+r0368,2026-11-09,e-books
+r0369,2026-11-09,print and scan
+r0370,2026-11-09,find a book
+r0371,2026-11-09,opening hours
+r0372,2026-11-09,fees
+r0373,2026-11-09,print and scan
+r0374,2026-11-09,fees
+r0375,2026-11-09,fees
+r0376,2026-11-09,opening hours
+r0377,2026-11-09,e-books
+r0378,2026-11-09,fees
+r0379,2026-11-09,fees
+r0380,2026-11-09,opening hours
+r0381,2026-11-09,renew a loan
+r0382,2026-11-09,library card
+r0383,2026-11-09,opening hours
+r0384,2026-11-09,fees
+r0385,2026-11-10,find a book
+r0386,2026-11-10,e-books
+r0387,2026-11-10,fees
+r0388,2026-11-10,renew a loan
+r0389,2026-11-10,find a book
+r0390,2026-11-10,print and scan
+r0391,2026-11-10,find a book
+r0392,2026-11-10,e-books
+r0393,2026-11-10,e-books
+r0394,2026-11-10,find a book
+r0395,2026-11-10,fees
+r0396,2026-11-10,fees
+r0397,2026-11-10,renew a loan
+r0398,2026-11-10,e-books
+r0399,2026-11-10,book a room
+r0400,2026-11-10,find a book
+r0401,2026-11-10,find a book
+r0402,2026-11-10,opening hours
+r0403,2026-11-10,renew a loan
+r0404,2026-11-10,find a book
+r0405,2026-11-10,e-books
+r0406,2026-11-10,renew a loan
+r0407,2026-11-10,opening hours
+r0408,2026-11-10,opening hours
+r0409,2026-11-10,e-books
+r0410,2026-11-10,e-books
+r0411,2026-11-10,library card
+r0412,2026-11-10,find a book
+r0413,2026-11-10,renew a loan
+r0414,2026-11-10,print and scan
+r0415,2026-11-10,renew a loan
+r0416,2026-11-10,e-books
+r0417,2026-11-10,e-books
+r0418,2026-11-10,e-books
+r0419,2026-11-10,other
+r0420,2026-11-10,other
+r0421,2026-11-10,e-books
+r0422,2026-11-10,e-books
+r0423,2026-11-10,e-books
+r0424,2026-11-10,find a book
+r0425,2026-11-10,find a book
+r0426,2026-11-10,find a book
+r0427,2026-11-10,find a book
+r0428,2026-11-10,e-books
+r0429,2026-11-10,other
+r0430,2026-11-10,fees
+r0431,2026-11-10,library card
+r0432,2026-11-11,print and scan
+r0433,2026-11-11,fees
+r0434,2026-11-11,find a book
+r0435,2026-11-11,library card
+r0436,2026-11-11,library card
+r0437,2026-11-11,renew a loan
+r0438,2026-11-11,library card
+r0439,2026-11-11,print and scan
+r0440,2026-11-11,find a book
+r0441,2026-11-11,opening hours
+r0442,2026-11-11,find a book
+r0443,2026-11-11,find a book
+r0444,2026-11-11,find a book
+r0445,2026-11-11,other
+r0446,2026-11-11,other
+r0447,2026-11-11,renew a loan
+r0448,2026-11-11,opening hours
+r0449,2026-11-11,find a book
+r0450,2026-11-11,renew a loan
+r0451,2026-11-11,renew a loan
+r0452,2026-11-11,fees
+r0453,2026-11-11,library card
+r0454,2026-11-11,e-books
+r0455,2026-11-11,find a book
+r0456,2026-11-11,opening hours
+r0457,2026-11-11,opening hours
+r0458,2026-11-11,find a book
+r0459,2026-11-11,print and scan
+r0460,2026-11-11,find a book
+r0461,2026-11-11,find a book
+r0462,2026-11-11,find a book
+r0463,2026-11-11,other
+r0464,2026-11-11,opening hours
+r0465,2026-11-11,print and scan
+r0466,2026-11-11,renew a loan
+r0467,2026-11-11,renew a loan
+r0468,2026-11-11,fees
+r0469,2026-11-11,fees
+r0470,2026-11-11,opening hours
+r0471,2026-11-11,fees
+r0472,2026-11-11,library card
+r0473,2026-11-12,e-books
+r0474,2026-11-12,e-books
+r0475,2026-11-12,book a room
+r0476,2026-11-12,library card
+r0477,2026-11-12,find a book
+r0478,2026-11-12,library card
+r0479,2026-11-12,find a book
+r0480,2026-11-12,e-books
+r0481,2026-11-12,find a book
+r0482,2026-11-12,e-books
+r0483,2026-11-12,find a book
+r0484,2026-11-12,print and scan
+r0485,2026-11-12,renew a loan
+r0486,2026-11-12,e-books
+r0487,2026-11-12,find a book
+r0488,2026-11-12,find a book
+r0489,2026-11-12,find a book
+r0490,2026-11-12,e-books
+r0491,2026-11-12,library card
+r0492,2026-11-12,find a book
+r0493,2026-11-12,e-books
+r0494,2026-11-12,fees
+r0495,2026-11-12,e-books
+r0496,2026-11-12,renew a loan
+r0497,2026-11-12,renew a loan
+r0498,2026-11-12,renew a loan
+r0499,2026-11-12,print and scan
+r0500,2026-11-12,e-books
+r0501,2026-11-12,e-books
+r0502,2026-11-12,library card
+r0503,2026-11-12,renew a loan
+r0504,2026-11-12,find a book
+r0505,2026-11-12,opening hours
+r0506,2026-11-12,opening hours
+r0507,2026-11-12,opening hours
+r0508,2026-11-12,library card
+r0509,2026-11-12,renew a loan
+r0510,2026-11-12,find a book
+r0511,2026-11-12,e-books
+r0512,2026-11-12,e-books
+r0513,2026-11-12,e-books
+r0514,2026-11-12,e-books
+r0515,2026-11-12,e-books
+r0516,2026-11-12,e-books
+r0517,2026-11-12,find a book
+r0518,2026-11-12,e-books
+r0519,2026-11-12,renew a loan
+r0520,2026-11-12,find a book
+r0521,2026-11-12,opening hours
+r0522,2026-11-12,find a book
+r0523,2026-11-12,e-books
+r0524,2026-11-13,find a book
+r0525,2026-11-13,find a book
+r0526,2026-11-13,fees
+r0527,2026-11-13,renew a loan
+r0528,2026-11-13,find a book
+r0529,2026-11-13,print and scan
+r0530,2026-11-13,e-books
+r0531,2026-11-13,e-books
+r0532,2026-11-13,e-books
+r0533,2026-11-13,find a book
+r0534,2026-11-13,opening hours
+r0535,2026-11-13,renew a loan
+r0536,2026-11-13,fees
+r0537,2026-11-13,opening hours
+r0538,2026-11-13,e-books
+r0539,2026-11-13,e-books
+r0540,2026-11-13,find a book
+r0541,2026-11-13,find a book
+r0542,2026-11-13,find a book
+r0543,2026-11-13,renew a loan
+r0544,2026-11-13,e-books
+r0545,2026-11-13,opening hours
+r0546,2026-11-13,library card
+r0547,2026-11-13,opening hours
+r0548,2026-11-13,other
+r0549,2026-11-13,e-books
+r0550,2026-11-13,find a book
+r0551,2026-11-13,opening hours
+r0552,2026-11-13,e-books
+r0553,2026-11-13,renew a loan
+r0554,2026-11-13,e-books
+r0555,2026-11-13,fees
+r0556,2026-11-13,opening hours
+r0557,2026-11-13,renew a loan
+r0558,2026-11-13,print and scan
+r0559,2026-11-13,find a book
+r0560,2026-11-13,find a book
+r0561,2026-11-13,opening hours
+r0562,2026-11-14,renew a loan
+r0563,2026-11-14,other
+r0564,2026-11-14,e-books
+r0565,2026-11-14,find a book
+r0566,2026-11-14,find a book
+r0567,2026-11-14,other
+r0568,2026-11-14,find a book
+r0569,2026-11-14,opening hours
+r0570,2026-11-14,print and scan
+r0571,2026-11-14,print and scan
+r0572,2026-11-14,opening hours
+r0573,2026-11-14,opening hours
+r0574,2026-11-14,opening hours
+r0575,2026-11-14,fees
+r0576,2026-11-14,e-books
+r0577,2026-11-14,library card
+r0578,2026-11-14,fees
+r0579,2026-11-14,e-books
+r0580,2026-11-14,opening hours
+r0581,2026-11-14,renew a loan
+r0582,2026-11-14,print and scan
+r0583,2026-11-14,opening hours
+r0584,2026-11-14,find a book
+r0585,2026-11-14,e-books
+r0586,2026-11-14,book a room
+r0587,2026-11-14,find a book
+r0588,2026-11-14,find a book
+r0589,2026-11-14,find a book
+r0590,2026-11-14,find a book
+r0591,2026-11-14,renew a loan
+r0592,2026-11-14,opening hours
+r0593,2026-11-14,renew a loan
+r0594,2026-11-14,opening hours
+r0595,2026-11-15,opening hours
+r0596,2026-11-15,other
+r0597,2026-11-15,find a book
+r0598,2026-11-15,e-books
+r0599,2026-11-15,e-books
+r0600,2026-11-15,fees
+r0601,2026-11-15,fees
+r0602,2026-11-15,find a book
+r0603,2026-11-15,e-books
+r0604,2026-11-15,fees
+r0605,2026-11-15,book a room
+r0606,2026-11-15,e-books
+r0607,2026-11-15,e-books
+r0608,2026-11-15,other
+r0609,2026-11-15,opening hours
+r0610,2026-11-15,library card
+r0611,2026-11-15,renew a loan
+r0612,2026-11-15,opening hours
+r0613,2026-11-15,other
+r0614,2026-11-15,other
+r0615,2026-11-15,library card
+r0616,2026-11-15,e-books
+r0617,2026-11-15,fees
+r0618,2026-11-15,other
+r0619,2026-11-15,library card
+r0620,2026-11-15,e-books
+r0621,2026-11-15,renew a loan
+r0622,2026-11-15,find a book
+r0623,2026-11-15,opening hours
+r0624,2026-11-15,find a book
+r0625,2026-11-15,other
+r0626,2026-11-15,find a book
+r0627,2026-11-15,e-books
+r0628,2026-11-15,fees
+r0629,2026-11-15,find a book
+r0630,2026-11-15,e-books
+r0631,2026-11-15,e-books
+r0632,2026-11-15,fees
+r0633,2026-11-15,opening hours
+r0634,2026-11-15,opening hours
+r0635,2026-11-16,e-books
+r0636,2026-11-16,opening hours
+r0637,2026-11-16,find a book
+r0638,2026-11-16,opening hours
+r0639,2026-11-16,print and scan
+r0640,2026-11-16,print and scan
+r0641,2026-11-16,e-books
+r0642,2026-11-16,find a book
+r0643,2026-11-16,fees
+r0644,2026-11-16,opening hours
+r0645,2026-11-16,print and scan
+r0646,2026-11-16,e-books
+r0647,2026-11-16,e-books
+r0648,2026-11-16,e-books
+r0649,2026-11-16,e-books
+r0650,2026-11-16,renew a loan
+r0651,2026-11-16,e-books
+r0652,2026-11-16,e-books
+r0653,2026-11-16,find a book
+r0654,2026-11-16,find a book
+r0655,2026-11-16,find a book
+r0656,2026-11-16,e-books
+r0657,2026-11-16,renew a loan
+r0658,2026-11-16,renew a loan
+r0659,2026-11-16,opening hours
+r0660,2026-11-16,opening hours
+r0661,2026-11-16,e-books
+r0662,2026-11-16,find a book
+r0663,2026-11-16,e-books
+r0664,2026-11-16,e-books
+r0665,2026-11-16,e-books
+r0666,2026-11-16,opening hours
+r0667,2026-11-16,fees
+r0668,2026-11-16,find a book
+r0669,2026-11-16,renew a loan
+r0670,2026-11-17,renew a loan
+r0671,2026-11-17,e-books
+r0672,2026-11-17,e-books
+r0673,2026-11-17,e-books
+r0674,2026-11-17,e-books
+r0675,2026-11-17,renew a loan
+r0676,2026-11-17,e-books
+r0677,2026-11-17,fees
+r0678,2026-11-17,e-books
+r0679,2026-11-17,e-books
+r0680,2026-11-17,other
+r0681,2026-11-17,e-books
+r0682,2026-11-17,e-books
+r0683,2026-11-17,find a book
+r0684,2026-11-17,find a book
+r0685,2026-11-17,library card
+r0686,2026-11-17,find a book
+r0687,2026-11-17,find a book
+r0688,2026-11-17,opening hours
+r0689,2026-11-17,opening hours
+r0690,2026-11-17,book a room
+r0691,2026-11-17,renew a loan
+r0692,2026-11-17,library card
+r0693,2026-11-17,opening hours
+r0694,2026-11-17,e-books
+r0695,2026-11-17,opening hours
+r0696,2026-11-17,fees
+r0697,2026-11-17,renew a loan
+r0698,2026-11-17,e-books
+r0699,2026-11-17,book a room
+r0700,2026-11-17,fees
+r0701,2026-11-17,opening hours
+r0702,2026-11-17,find a book
+r0703,2026-11-17,e-books
+r0704,2026-11-17,opening hours
+r0705,2026-11-17,e-books
+r0706,2026-11-17,find a book
+r0707,2026-11-17,e-books
+r0708,2026-11-17,renew a loan
+r0709,2026-11-17,find a book
+r0710,2026-11-17,library card
+r0711,2026-11-17,e-books
+r0712,2026-11-17,opening hours
+r0713,2026-11-18,find a book
+r0714,2026-11-18,other
+r0715,2026-11-18,find a book
+r0716,2026-11-18,renew a loan
+r0717,2026-11-18,opening hours
+r0718,2026-11-18,find a book
+r0719,2026-11-18,fees
+r0720,2026-11-18,opening hours
+r0721,2026-11-18,find a book
+r0722,2026-11-18,find a book
+r0723,2026-11-18,find a book
+r0724,2026-11-18,e-books
+r0725,2026-11-18,fees
+r0726,2026-11-18,other
+r0727,2026-11-18,e-books
+r0728,2026-11-18,find a book
+r0729,2026-11-18,opening hours
+r0730,2026-11-18,print and scan
+r0731,2026-11-18,e-books
+r0732,2026-11-18,e-books
+r0733,2026-11-18,e-books
+r0734,2026-11-18,find a book
+r0735,2026-11-18,e-books
+r0736,2026-11-18,e-books
+r0737,2026-11-18,e-books
+r0738,2026-11-18,opening hours
+r0739,2026-11-18,renew a loan
+r0740,2026-11-18,e-books
+r0741,2026-11-18,opening hours
+r0742,2026-11-18,book a room
+r0743,2026-11-18,print and scan
+r0744,2026-11-18,e-books
+r0745,2026-11-18,find a book
+r0746,2026-11-18,find a book
+r0747,2026-11-18,renew a loan
+r0748,2026-11-18,library card
+r0749,2026-11-18,renew a loan
+r0750,2026-11-18,e-books
+r0751,2026-11-18,renew a loan
+r0752,2026-11-18,e-books
+r0753,2026-11-19,find a book
+r0754,2026-11-19,find a book
+r0755,2026-11-19,other
+r0756,2026-11-19,e-books
+r0757,2026-11-19,fees
+r0758,2026-11-19,e-books
+r0759,2026-11-19,renew a loan
+r0760,2026-11-19,find a book
+r0761,2026-11-19,library card
+r0762,2026-11-19,library card
+r0763,2026-11-19,opening hours
+r0764,2026-11-19,renew a loan
+r0765,2026-11-19,find a book
+r0766,2026-11-19,e-books
+r0767,2026-11-19,opening hours
+r0768,2026-11-19,library card
+r0769,2026-11-19,e-books
+r0770,2026-11-19,find a book
+r0771,2026-11-19,e-books
+r0772,2026-11-19,fees
+r0773,2026-11-19,opening hours
+r0774,2026-11-19,renew a loan
+r0775,2026-11-19,renew a loan
+r0776,2026-11-19,renew a loan
+r0777,2026-11-19,book a room
+r0778,2026-11-19,fees
+r0779,2026-11-19,opening hours
+r0780,2026-11-19,find a book
+r0781,2026-11-19,find a book
+r0782,2026-11-19,e-books
+r0783,2026-11-19,find a book
+r0784,2026-11-19,find a book
+r0785,2026-11-19,e-books
+r0786,2026-11-19,library card
+r0787,2026-11-19,e-books
+r0788,2026-11-19,find a book
+r0789,2026-11-19,find a book
+r0790,2026-11-19,find a book
+r0791,2026-11-19,library card
+r0792,2026-11-19,find a book
+r0793,2026-11-19,renew a loan
+r0794,2026-11-19,e-books
+r0795,2026-11-19,fees
+r0796,2026-11-19,library card
+r0797,2026-11-19,opening hours
+r0798,2026-11-19,opening hours
+r0799,2026-11-19,library card
+r0800,2026-11-19,opening hours
+r0801,2026-11-20,renew a loan
+r0802,2026-11-20,e-books
+r0803,2026-11-20,renew a loan
+r0804,2026-11-20,opening hours
+r0805,2026-11-20,e-books
+r0806,2026-11-20,other
+r0807,2026-11-20,library card
+r0808,2026-11-20,find a book
+r0809,2026-11-20,e-books
+r0810,2026-11-20,find a book
+r0811,2026-11-20,other
+r0812,2026-11-20,other
+r0813,2026-11-20,renew a loan
+r0814,2026-11-20,e-books
+r0815,2026-11-20,e-books
+r0816,2026-11-20,find a book
+r0817,2026-11-20,find a book
+r0818,2026-11-20,renew a loan
+r0819,2026-11-20,renew a loan
+r0820,2026-11-20,find a book
+r0821,2026-11-20,opening hours
+r0822,2026-11-20,find a book
+r0823,2026-11-20,other
+r0824,2026-11-20,library card
+r0825,2026-11-20,library card
+r0826,2026-11-20,renew a loan
+r0827,2026-11-20,e-books
+r0828,2026-11-20,fees
+r0829,2026-11-20,fees
+r0830,2026-11-20,opening hours
+r0831,2026-11-20,renew a loan
+r0832,2026-11-20,find a book
+r0833,2026-11-20,e-books
+r0834,2026-11-20,e-books
+r0835,2026-11-20,e-books
+r0836,2026-11-20,library card
+r0837,2026-11-20,other
+r0838,2026-11-20,renew a loan
+r0839,2026-11-20,book a room
+r0840,2026-11-20,find a book
+r0841,2026-11-20,find a book
+r0842,2026-11-21,fees
+r0843,2026-11-21,library card
+r0844,2026-11-21,opening hours
+r0845,2026-11-21,opening hours
+r0846,2026-11-21,print and scan
+r0847,2026-11-21,opening hours
+r0848,2026-11-21,find a book
+r0849,2026-11-21,library card
+r0850,2026-11-21,find a book
+r0851,2026-11-21,opening hours
+r0852,2026-11-21,e-books
+r0853,2026-11-21,e-books
+r0854,2026-11-21,fees
+r0855,2026-11-21,opening hours
+r0856,2026-11-21,e-books
+r0857,2026-11-21,opening hours
+r0858,2026-11-21,find a book
+r0859,2026-11-21,opening hours
+r0860,2026-11-21,opening hours
+r0861,2026-11-21,e-books
+r0862,2026-11-21,fees
+r0863,2026-11-21,e-books
+r0864,2026-11-21,renew a loan
+r0865,2026-11-21,renew a loan
+r0866,2026-11-21,e-books
+r0867,2026-11-21,opening hours
+r0868,2026-11-21,opening hours
+r0869,2026-11-21,e-books
+r0870,2026-11-21,e-books
+r0871,2026-11-21,e-books
+r0872,2026-11-21,renew a loan
+r0873,2026-11-21,find a book
+r0874,2026-11-21,e-books
+r0875,2026-11-21,e-books
+r0876,2026-11-21,fees
+r0877,2026-11-21,find a book
+r0878,2026-11-21,opening hours
+r0879,2026-11-21,opening hours
+r0880,2026-11-21,opening hours
+r0881,2026-11-21,renew a loan
+r0882,2026-11-21,opening hours
+r0883,2026-11-21,find a book
+r0884,2026-11-21,find a book
+r0885,2026-11-21,opening hours
+r0886,2026-11-21,find a book
+r0887,2026-11-21,e-books
+r0888,2026-11-21,e-books
+r0889,2026-11-21,renew a loan
+r0890,2026-11-22,other
+r0891,2026-11-22,find a book
+r0892,2026-11-22,opening hours
+r0893,2026-11-22,print and scan
+r0894,2026-11-22,library card
+r0895,2026-11-22,e-books
+r0896,2026-11-22,fees
+r0897,2026-11-22,fees
+r0898,2026-11-22,library card
+r0899,2026-11-22,opening hours
+r0900,2026-11-22,renew a loan
+r0901,2026-11-22,find a book
+r0902,2026-11-22,e-books
+r0903,2026-11-22,find a book
+r0904,2026-11-22,library card
+r0905,2026-11-22,find a book
+r0906,2026-11-22,find a book
+r0907,2026-11-22,book a room
+r0908,2026-11-22,library card
+r0909,2026-11-22,e-books
+r0910,2026-11-22,e-books
+r0911,2026-11-22,fees
+r0912,2026-11-22,other
+r0913,2026-11-22,find a book
+r0914,2026-11-22,find a book
+r0915,2026-11-22,opening hours
+r0916,2026-11-22,e-books
+r0917,2026-11-22,print and scan
+r0918,2026-11-22,find a book
+r0919,2026-11-22,fees
+r0920,2026-11-22,fees
+r0921,2026-11-22,e-books
+r0922,2026-11-22,renew a loan
+r0923,2026-11-22,e-books
+r0924,2026-11-22,e-books
+r0925,2026-11-22,find a book
+r0926,2026-11-22,e-books
+r0927,2026-11-22,renew a loan
+r0928,2026-11-22,library card
+r0929,2026-11-23,e-books
+r0930,2026-11-23,find a book
+r0931,2026-11-23,find a book
+r0932,2026-11-23,e-books
+r0933,2026-11-23,e-books
+r0934,2026-11-23,e-books
+r0935,2026-11-23,e-books
+r0936,2026-11-23,fees
+r0937,2026-11-23,e-books
+r0938,2026-11-23,print and scan
+r0939,2026-11-23,book a room
+r0940,2026-11-23,find a book
+r0941,2026-11-23,e-books
+r0942,2026-11-23,fees
+r0943,2026-11-23,renew a loan
+r0944,2026-11-23,e-books
+r0945,2026-11-23,print and scan
+r0946,2026-11-23,find a book
+r0947,2026-11-23,fees
+r0948,2026-11-23,find a book
+r0949,2026-11-23,e-books
+r0950,2026-11-23,renew a loan
+r0951,2026-11-23,find a book
+r0952,2026-11-23,renew a loan
+r0953,2026-11-23,find a book
+r0954,2026-11-23,find a book
+r0955,2026-11-23,renew a loan
+r0956,2026-11-23,e-books
+r0957,2026-11-23,e-books
+r0958,2026-11-23,renew a loan
+r0959,2026-11-23,find a book
+r0960,2026-11-23,renew a loan
+r0961,2026-11-23,library card
+r0962,2026-11-23,opening hours
+r0963,2026-11-23,opening hours
+r0964,2026-11-23,print and scan
+r0965,2026-11-23,renew a loan
+r0966,2026-11-23,fees
+r0967,2026-11-23,opening hours
+r0968,2026-11-23,renew a loan
+r0969,2026-11-23,fees
+r0970,2026-11-23,e-books
+r0971,2026-11-23,fees
+r0972,2026-11-23,e-books
+r0973,2026-11-24,renew a loan
+r0974,2026-11-24,e-books
+r0975,2026-11-24,find a book
+r0976,2026-11-24,e-books
+r0977,2026-11-24,e-books
+r0978,2026-11-24,renew a loan
+r0979,2026-11-24,library card
+r0980,2026-11-24,find a book
+r0981,2026-11-24,renew a loan
+r0982,2026-11-24,find a book
+r0983,2026-11-24,e-books
+r0984,2026-11-24,print and scan
+r0985,2026-11-24,find a book
+r0986,2026-11-24,find a book
+r0987,2026-11-24,renew a loan
+r0988,2026-11-24,opening hours
+r0989,2026-11-24,find a book
+r0990,2026-11-24,opening hours
+r0991,2026-11-24,find a book
+r0992,2026-11-24,e-books
+r0993,2026-11-24,e-books
+r0994,2026-11-24,find a book
+r0995,2026-11-24,find a book
+r0996,2026-11-24,opening hours
+r0997,2026-11-24,e-books
+r0998,2026-11-24,find a book
+r0999,2026-11-24,e-books
+r1000,2026-11-24,renew a loan
+r1001,2026-11-24,library card
+r1002,2026-11-24,e-books
+r1003,2026-11-24,other
+r1004,2026-11-24,opening hours
+r1005,2026-11-24,opening hours
+r1006,2026-11-24,library card
+r1007,2026-11-24,renew a loan
+r1008,2026-11-24,opening hours
+r1009,2026-11-24,library card
+r1010,2026-11-24,opening hours
+r1011,2026-11-24,find a book
+r1012,2026-11-24,e-books
+r1013,2026-11-24,find a book
+r1014,2026-11-24,opening hours
+r1015,2026-11-24,find a book
+r1016,2026-11-24,e-books
+r1017,2026-11-24,renew a loan
+r1018,2026-11-24,find a book
+r1019,2026-11-25,opening hours
+r1020,2026-11-25,fees
+r1021,2026-11-25,e-books
+r1022,2026-11-25,fees
+r1023,2026-11-25,e-books
+r1024,2026-11-25,find a book
+r1025,2026-11-25,find a book
+r1026,2026-11-25,find a book
+r1027,2026-11-25,renew a loan
+r1028,2026-11-25,find a book
+r1029,2026-11-25,fees
+r1030,2026-11-25,e-books
+r1031,2026-11-25,find a book
+r1032,2026-11-25,renew a loan
+r1033,2026-11-25,opening hours
+r1034,2026-11-25,book a room
+r1035,2026-11-25,fees
+r1036,2026-11-25,e-books
+r1037,2026-11-25,fees
+r1038,2026-11-25,e-books
+r1039,2026-11-25,find a book
+r1040,2026-11-25,find a book
+r1041,2026-11-25,print and scan
+r1042,2026-11-25,book a room
+r1043,2026-11-25,renew a loan
+r1044,2026-11-25,e-books
+r1045,2026-11-25,find a book
+r1046,2026-11-25,print and scan
+r1047,2026-11-25,fees
+r1048,2026-11-25,find a book
+r1049,2026-11-25,find a book
+r1050,2026-11-25,renew a loan
+r1051,2026-11-25,library card
+r1052,2026-11-25,e-books
+r1053,2026-11-25,library card
+r1054,2026-11-25,other
+r1055,2026-11-25,e-books
+r1056,2026-11-25,fees
+r1057,2026-11-25,renew a loan
+r1058,2026-11-25,fees
+r1059,2026-11-25,renew a loan
+r1060,2026-11-25,opening hours
+r1061,2026-11-25,e-books
+r1062,2026-11-25,e-books
+r1063,2026-11-25,renew a loan
+r1064,2026-11-25,renew a loan
+r1065,2026-11-25,find a book
+r1066,2026-11-25,e-books
+r1067,2026-11-25,library card
+r1068,2026-11-25,other
+r1069,2026-11-25,library card
+r1070,2026-11-25,opening hours
+r1071,2026-11-25,find a book
+r1072,2026-11-26,fees
+r1073,2026-11-26,renew a loan
+r1074,2026-11-26,renew a loan
+r1075,2026-11-26,renew a loan
+r1076,2026-11-26,renew a loan
+r1077,2026-11-26,opening hours
+r1078,2026-11-26,find a book
+r1079,2026-11-26,renew a loan
+r1080,2026-11-26,book a room
+r1081,2026-11-26,e-books
+r1082,2026-11-26,library card
+r1083,2026-11-26,fees
+r1084,2026-11-26,e-books
+r1085,2026-11-26,find a book
+r1086,2026-11-26,e-books
+r1087,2026-11-26,book a room
+r1088,2026-11-26,renew a loan
+r1089,2026-11-26,fees
+r1090,2026-11-26,renew a loan
+r1091,2026-11-26,other
+r1092,2026-11-26,e-books
+r1093,2026-11-26,renew a loan
+r1094,2026-11-26,e-books
+r1095,2026-11-26,renew a loan
+r1096,2026-11-26,e-books
+r1097,2026-11-26,find a book
+r1098,2026-11-26,library card
+r1099,2026-11-26,renew a loan
+r1100,2026-11-26,find a book
+r1101,2026-11-26,opening hours
+r1102,2026-11-26,print and scan
+r1103,2026-11-26,library card
+r1104,2026-11-26,book a room
+r1105,2026-11-26,renew a loan
+r1106,2026-11-26,fees
+r1107,2026-11-26,find a book
+r1108,2026-11-26,find a book
+r1109,2026-11-26,book a room
+r1110,2026-11-26,other
+r1111,2026-11-26,e-books
+r1112,2026-11-26,find a book
+r1113,2026-11-26,e-books
+r1114,2026-11-26,find a book
+r1115,2026-11-26,opening hours
+r1116,2026-11-26,e-books
+r1117,2026-11-26,opening hours
+r1118,2026-11-26,find a book
+r1119,2026-11-26,fees
+r1120,2026-11-26,e-books
+r1121,2026-11-26,other
+r1122,2026-11-27,opening hours
+r1123,2026-11-27,e-books
+r1124,2026-11-27,print and scan
+r1125,2026-11-27,e-books
+r1126,2026-11-27,fees
+r1127,2026-11-27,find a book
+r1128,2026-11-27,print and scan
+r1129,2026-11-27,renew a loan
+r1130,2026-11-27,find a book
+r1131,2026-11-27,find a book
+r1132,2026-11-27,other
+r1133,2026-11-27,find a book
+r1134,2026-11-27,e-books
+r1135,2026-11-27,e-books
+r1136,2026-11-27,fees
+r1137,2026-11-27,renew a loan
+r1138,2026-11-27,library card
+r1139,2026-11-27,library card
+r1140,2026-11-27,library card
+r1141,2026-11-27,library card
+r1142,2026-11-27,e-books
+r1143,2026-11-27,find a book
+r1144,2026-11-27,renew a loan
+r1145,2026-11-27,find a book
+r1146,2026-11-27,find a book
+r1147,2026-11-27,renew a loan
+r1148,2026-11-27,other
+r1149,2026-11-27,opening hours
+r1150,2026-11-27,e-books
+r1151,2026-11-27,find a book
+r1152,2026-11-27,e-books
+r1153,2026-11-27,e-books
+r1154,2026-11-27,opening hours
+r1155,2026-11-27,fees
+r1156,2026-11-27,fees
+r1157,2026-11-27,renew a loan
+r1158,2026-11-27,fees
+r1159,2026-11-27,e-books
+r1160,2026-11-27,fees
+r1161,2026-11-27,renew a loan
+r1162,2026-11-27,book a room
+r1163,2026-11-27,e-books
+r1164,2026-11-27,opening hours
+r1165,2026-11-27,opening hours
+r1166,2026-11-28,library card
+r1167,2026-11-28,find a book
+r1168,2026-11-28,find a book
+r1169,2026-11-28,e-books
+r1170,2026-11-28,renew a loan
+r1171,2026-11-28,e-books
+r1172,2026-11-28,library card
+r1173,2026-11-28,e-books
+r1174,2026-11-28,e-books
+r1175,2026-11-28,find a book
+r1176,2026-11-28,e-books
+r1177,2026-11-28,opening hours
+r1178,2026-11-28,opening hours
+r1179,2026-11-28,e-books
+r1180,2026-11-28,fees
+r1181,2026-11-28,print and scan
+r1182,2026-11-28,print and scan
+r1183,2026-11-28,find a book
+r1184,2026-11-28,other
+r1185,2026-11-28,e-books
+r1186,2026-11-28,find a book
+r1187,2026-11-28,find a book
+r1188,2026-11-28,e-books
+r1189,2026-11-28,book a room
+r1190,2026-11-28,opening hours
+r1191,2026-11-28,fees
+r1192,2026-11-28,print and scan
+r1193,2026-11-28,find a book
+r1194,2026-11-28,renew a loan
+r1195,2026-11-28,opening hours
+r1196,2026-11-28,find a book
+r1197,2026-11-28,fees
+r1198,2026-11-28,e-books
+r1199,2026-11-28,opening hours
+r1200,2026-11-28,fees

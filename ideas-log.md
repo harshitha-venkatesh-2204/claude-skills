@@ -52,3 +52,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-29 | mix-shift: tell how much of a change in a score or a cost comes from a different mix of cases, and how much is real | skipped: a public data analysis skill already splits a change into mix and rate | |
 | 2026-12-29 | cache-break: find what breaks a prompt cache by comparing the requests in a log | skipped: the Claude API can report that itself now | |
 | 2026-12-29 | traffic-fit: work out what an eval score would be on the real mix of requests, and which questions to add | queued | |
+| 2026-12-30 | traffic-fit: work out what an eval score would be on the real mix of requests, and which questions to add | built | [traffic-fit](traffic-fit) |
+| 2026-12-30 | twin-questions: find near copies in a generated test set and how many questions it is really worth | skipped: public tools already find and drop near copies | |
+| 2026-12-30 | fix-first: work out how much the pass rate would rise if each kind of failure were fixed, and which one to fix first | queued | |

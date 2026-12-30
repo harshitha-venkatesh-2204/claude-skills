@@ -1,0 +1,201 @@
+question,kind,weight
+q001,Find a book,0.9936
+q002,Library card,0.6642
+q003,Find a book,0.9936
+q004,Find a book,0.9936
+q005,Find a book,0.9936
+q006,Fees,2.6484
+q007,E-books,3.8487
+q008,E-books,3.8487
+q009,Find a book,0.9936
+q010,Opening hours,0.6434
+q011,Find a book,0.9936
+q012,Opening hours,0.6434
+q013,Book a room,0.1826
+q014,Library card,0.6642
+q015,Find a book,0.9936
+q016,Library card,0.6642
+q017,Find a book,0.9936
+q018,Find a book,0.9936
+q019,Opening hours,0.6434
+q020,Find a book,0.9936
+q021,Find a book,0.9936
+q022,Library card,0.6642
+q023,Find a book,0.9936
+q024,Opening hours,0.6434
+q025,Book a room,0.1826
+q026,Book a room,0.1826
+q027,Library card,0.6642
+q028,Library card,0.6642
+q029,Find a book,0.9936
+q030,Library card,0.6642
+q031,Library card,0.6642
+q032,Library card,0.6642
+q033,E-books,3.8487
+q034,Find a book,0.9936
+q035,Opening hours,0.6434
+q036,E-books,3.8487
+q037,Book a room,0.1826
+q038,Book a room,0.1826
+q039,Find a book,0.9936
+q040,Library card,0.6642
+q041,Book a room,0.1826
+q042,Opening hours,0.6434
+q043,Find a book,0.9936
+q044,Renew a loan,0.8004
+q045,Find a book,0.9936
+q046,Find a book,0.9936
+q047,E-books,3.8487
+q048,Opening hours,0.6434
+q049,Renew a loan,0.8004
+q050,Library card,0.6642
+q051,Opening hours,0.6434
+q052,Opening hours,0.6434
+q053,Renew a loan,0.8004
+q054,Find a book,0.9936
+q055,Renew a loan,0.8004
+q056,Find a book,0.9936
+q057,Fees,2.6484
+q058,Library card,0.6642
+q059,Renew a loan,0.8004
+q060,Find a book,0.9936
+q061,Renew a loan,0.8004
+q062,Renew a loan,0.8004
+q063,Opening hours,0.6434
+q064,E-books,3.8487
+q065,Book a room,0.1826
+q066,Library card,0.6642
+q067,Opening hours,0.6434
+q068,Renew a loan,0.8004
+q069,Book a room,0.1826
+q070,Book a room,0.1826
+q071,Renew a loan,0.8004
+q072,Find a book,0.9936
+q073,Library card,0.6642
+q074,Opening hours,0.6434
+q075,Renew a loan,0.8004
+q076,Fees,2.6484
+q077,Find a book,0.9936
+q078,E-books,3.8487
+q079,E-books,3.8487
+q080,Opening hours,0.6434
+q081,Opening hours,0.6434
+q082,Find a book,0.9936
+q083,Find a book,0.9936
+q084,E-books,3.8487
+q085,Book a room,0.1826
+q086,Opening hours,0.6434
+q087,Find a book,0.9936
+q088,Renew a loan,0.8004
+q089,Fees,2.6484
+q090,E-books,3.8487
+q091,Opening hours,0.6434
+q092,Renew a loan,0.8004
+q093,Opening hours,0.6434
+q094,Opening hours,0.6434
+q095,Find a book,0.9936
+q096,Opening hours,0.6434
+q097,Opening hours,0.6434
+q098,Find a book,0.9936
+q099,Book a room,0.1826
+q100,E-books,3.8487
+q101,Opening hours,0.6434
+q102,Find a book,0.9936
+q103,E-books,3.8487
+q104,Find a book,0.9936
+q105,Fees,2.6484
+q106,Fees,2.6484
+q107,Renew a loan,0.8004
+q108,Renew a loan,0.8004
+q109,Find a book,0.9936
+q110,E-books,3.8487
+q111,Opening hours,0.6434
+q112,Find a book,0.9936
+q113,Find a book,0.9936
+q114,Opening hours,0.6434
+q115,Opening hours,0.6434
+q116,Book a room,0.1826
+q117,Book a room,0.1826
+q118,Renew a loan,0.8004
+q119,Library card,0.6642
+q120,Find a book,0.9936
+q121,Opening hours,0.6434
+q122,Renew a loan,0.8004
+q123,Book a room,0.1826
+q124,Renew a loan,0.8004
+q125,Opening hours,0.6434
+q126,Renew a loan,0.8004
+q127,Opening hours,0.6434
+q128,Book a room,0.1826
+q129,Library card,0.6642
+q130,Opening hours,0.6434
+q131,Library card,0.6642
+q132,Renew a loan,0.8004
+q133,Opening hours,0.6434
+q134,Opening hours,0.6434
+q135,Library card,0.6642
+q136,Find a book,0.9936
+q137,Find a book,0.9936
+q138,Opening hours,0.6434
+q139,Find a book,0.9936
+q140,Renew a loan,0.8004
+q141,Renew a loan,0.8004
+q142,E-books,3.8487
+q143,Opening hours,0.6434
+q144,Book a room,0.1826
+q145,Book a room,0.1826
+q146,Opening hours,0.6434
+q147,Find a book,0.9936
+q148,Opening hours,0.6434
+q149,Find a book,0.9936
+q150,Opening hours,0.6434
+q151,Renew a loan,0.8004
+q152,Opening hours,0.6434
+q153,Renew a loan,0.8004
+q154,Library card,0.6642
+q155,Book a room,0.1826
+q156,Library card,0.6642
+q157,Find a book,0.9936
+q158,Opening hours,0.6434
+q159,Book a room,0.1826
+q160,Renew a loan,0.8004
+q161,Renew a loan,0.8004
+q162,Library card,0.6642
+q163,Book a room,0.1826
+q164,Find a book,0.9936
+q165,Find a book,0.9936
+q166,Renew a loan,0.8004
+q167,Book a room,0.1826
+q168,Find a book,0.9936
+q169,Book a room,0.1826
+q170,Book a room,0.1826
+q171,Renew a loan,0.8004
+q172,Renew a loan,0.8004
+q173,Find a book,0.9936
+q174,Opening hours,0.6434
+q175,Renew a loan,0.8004
+q176,Find a book,0.9936
+q177,Renew a loan,0.8004
+q178,Book a room,0.1826
+q179,Fees,2.6484
+q180,Find a book,0.9936
+q181,Renew a loan,0.8004
+q182,Opening hours,0.6434
+q183,Find a book,0.9936
+q184,Find a book,0.9936
+q185,Library card,0.6642
+q186,Renew a loan,0.8004
+q187,Opening hours,0.6434
+q188,Opening hours,0.6434
+q189,Opening hours,0.6434
+q190,Renew a loan,0.8004
+q191,Renew a loan,0.8004
+q192,Fees,2.6484
+q193,Book a room,0.1826
+q194,Opening hours,0.6434
+q195,Find a book,0.9936
+q196,Book a room,0.1826
+q197,Book a room,0.1826
+q198,Find a book,0.9936
+q199,Opening hours,0.6434
+q200,Book a room,0.1826
