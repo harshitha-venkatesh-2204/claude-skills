@@ -55,3 +55,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-30 | traffic-fit: work out what an eval score would be on the real mix of requests, and which questions to add | built | [traffic-fit](traffic-fit) |
 | 2026-12-30 | twin-questions: find near copies in a generated test set and how many questions it is really worth | skipped: public tools already find and drop near copies | |
 | 2026-12-30 | fix-first: work out how much the pass rate would rise if each kind of failure were fixed, and which one to fix first | queued | |
+| 2026-12-31 | fix-first: work out how much the pass rate would rise if each kind of failure were fixed, and which one to fix first | built | [fix-first](fix-first) |
+| 2026-12-31 | fix-luck: work out how much of an improvement is luck when only the failed runs are repeated after a fix | queued | |
+| 2026-12-31 | judge-scale: check whether an LLM judge really uses its scale from 1 to 5, or gives nearly everything the same grade | queued | |

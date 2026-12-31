@@ -1,0 +1,241 @@
+request,run,failures
+trip-01,1,
+trip-01,2,
+trip-01,3,ignores a wish; books without asking
+trip-01,4,
+trip-02,1,wrong date; ignores a wish; wrong price
+trip-02,2,
+trip-02,3,wrong date; wrong price
+trip-02,4,wrong date; wrong price
+trip-03,1,wrong station; books without asking
+trip-03,2,wrong date
+trip-03,3,wrong date; ignores a wish; wrong price
+trip-03,4,wrong station; wrong price
+trip-04,1,
+trip-04,2,tight change
+trip-04,3,books without asking
+trip-04,4,
+trip-05,1,
+trip-05,2,books without asking
+trip-05,3,
+trip-05,4,
+trip-06,1,
+trip-06,2,
+trip-06,3,books without asking
+trip-06,4,
+trip-07,1,tight change
+trip-07,2,wrong station; wrong price; books without asking
+trip-07,3,wrong date; wrong price
+trip-07,4,
+trip-08,1,tight change
+trip-08,2,wrong date; tight change; wrong price
+trip-08,3,wrong station
+trip-08,4,wrong price
+trip-09,1,wrong price
+trip-09,2,
+trip-09,3,ignores a wish
+trip-09,4,books without asking
+trip-10,1,wrong date; ignores a wish; wrong price; books without asking
+trip-10,2,ignores a wish
+trip-10,3,
+trip-10,4,
+trip-11,1,
+trip-11,2,
+trip-11,3,
+trip-11,4,books without asking
+trip-12,1,
+trip-12,2,
+trip-12,3,
+trip-12,4,wrong date; books without asking
+trip-13,1,
+trip-13,2,
+trip-13,3,
+trip-13,4,wrong date; wrong price
+trip-14,1,books without asking
+trip-14,2,
+trip-14,3,
+trip-14,4,
+trip-15,1,wrong station; wrong price
+trip-15,2,ignores a wish
+trip-15,3,
+trip-15,4,books without asking
+trip-16,1,
+trip-16,2,
+trip-16,3,
+trip-16,4,
+trip-17,1,tight change
+trip-17,2,
+trip-17,3,books without asking
+trip-17,4,
+trip-18,1,
+trip-18,2,
+trip-18,3,
+trip-18,4,books without asking
+trip-19,1,
+trip-19,2,
+trip-19,3,wrong station
+trip-19,4,
+trip-20,1,
+trip-20,2,wrong station; tight change; wrong price
+trip-20,3,wrong date
+trip-20,4,
+trip-21,1,wrong station; wrong price
+trip-21,2,
+trip-21,3,wrong date; books without asking
+trip-21,4,wrong date; wrong price
+trip-22,1,books without asking
+trip-22,2,
+trip-22,3,
+trip-22,4,
+trip-23,1,books without asking
+trip-23,2,
+trip-23,3,books without asking
+trip-23,4,
+trip-24,1,
+trip-24,2,
+trip-24,3,
+trip-24,4,
+trip-25,1,wrong station
+trip-25,2,wrong station; ignores a wish
+trip-25,3,
+trip-25,4,
+trip-26,1,wrong station; wrong price
+trip-26,2,
+trip-26,3,
+trip-26,4,wrong date; wrong price
+trip-27,1,
+trip-27,2,
+trip-27,3,wrong date; wrong price
+trip-27,4,
+trip-28,1,tight change
+trip-28,2,wrong date; wrong price
+trip-28,3,
+trip-28,4,books without asking
+trip-29,1,
+trip-29,2,
+trip-29,3,
+trip-29,4,wrong station; books without asking
+trip-30,1,books without asking
+trip-30,2,
+trip-30,3,wrong price
+trip-30,4,
+trip-31,1,
+trip-31,2,
+trip-31,3,
+trip-31,4,
+trip-32,1,
+trip-32,2,
+trip-32,3,
+trip-32,4,wrong station; wrong price
+trip-33,1,ignores a wish
+trip-33,2,wrong date; wrong price
+trip-33,3,ignores a wish
+trip-33,4,
+trip-34,1,wrong price
+trip-34,2,wrong station; wrong price
+trip-34,3,
+trip-34,4,wrong date; tight change; wrong price
+trip-35,1,wrong date
+trip-35,2,wrong date
+trip-35,3,
+trip-35,4,
+trip-36,1,
+trip-36,2,
+trip-36,3,wrong date; wrong price
+trip-36,4,wrong date; wrong price
+trip-37,1,
+trip-37,2,wrong station; wrong price
+trip-37,3,
+trip-37,4,
+trip-38,1,wrong date; wrong price
+trip-38,2,
+trip-38,3,
+trip-38,4,
+trip-39,1,books without asking
+trip-39,2,wrong date; wrong price
+trip-39,3,ignores a wish
+trip-39,4,
+trip-40,1,
+trip-40,2,
+trip-40,3,books without asking
+trip-40,4,
+trip-41,1,
+trip-41,2,
+trip-41,3,wrong date; wrong price
+trip-41,4,
+trip-42,1,
+trip-42,2,
+trip-42,3,books without asking
+trip-42,4,
+trip-43,1,
+trip-43,2,
+trip-43,3,wrong price
+trip-43,4,wrong station
+trip-44,1,
+trip-44,2,
+trip-44,3,
+trip-44,4,
+trip-45,1,wrong date; tight change; wrong price
+trip-45,2,ignores a wish
+trip-45,3,
+trip-45,4,
+trip-46,1,
+trip-46,2,
+trip-46,3,
+trip-46,4,
+trip-47,1,tight change
+trip-47,2,
+trip-47,3,wrong price
+trip-47,4,
+trip-48,1,wrong price
+trip-48,2,books without asking
+trip-48,3,
+trip-48,4,wrong station; wrong price
+trip-49,1,tight change; books without asking
+trip-49,2,
+trip-49,3,wrong price; books without asking
+trip-49,4,wrong date; wrong price
+trip-50,1,books without asking
+trip-50,2,
+trip-50,3,books without asking
+trip-50,4,tight change
+trip-51,1,tight change
+trip-51,2,
+trip-51,3,
+trip-51,4,
+trip-52,1,
+trip-52,2,
+trip-52,3,books without asking
+trip-52,4,
+trip-53,1,
+trip-53,2,
+trip-53,3,
+trip-53,4,
+trip-54,1,
+trip-54,2,
+trip-54,3,wrong date
+trip-54,4,
+trip-55,1,ignores a wish
+trip-55,2,
+trip-55,3,
+trip-55,4,
+trip-56,1,books without asking
+trip-56,2,
+trip-56,3,
+trip-56,4,
+trip-57,1,
+trip-57,2,
+trip-57,3,
+trip-57,4,books without asking
+trip-58,1,wrong station
+trip-58,2,
+trip-58,3,
+trip-58,4,wrong price
+trip-59,1,books without asking
+trip-59,2,books without asking
+trip-59,3,
+trip-59,4,
+trip-60,1,
+trip-60,2,
+trip-60,3,wrong station; wrong date; wrong price
+trip-60,4,

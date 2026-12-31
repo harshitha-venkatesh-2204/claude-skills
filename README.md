@@ -14,6 +14,7 @@ A skill is a folder of instructions, sometimes with a script, that Claude loads 
 
 | Skill | What it does | Added |
 | --- | --- | --- |
+| [fix-first](fix-first) | Works out how far the pass rate would rise if one kind of failure were fixed, and which kind to fix first | 2026-12-31 |
 | [traffic-fit](traffic-fit) | Works out what an eval score would be on the real mix of requests, and which questions to write next | 2026-12-30 |
 | [lost-runs](lost-runs) | Works out what runs that crashed, timed out or never came back do to an eval score, and whether the same model still wins | 2026-12-29 |
 | [vote-gain](vote-gain) | Works out what asking a model several times and taking a vote would add, and what it costs, from answers you already have | 2026-12-28 |
