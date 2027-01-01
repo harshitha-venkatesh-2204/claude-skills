@@ -58,3 +58,6 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2026-12-31 | fix-first: work out how much the pass rate would rise if each kind of failure were fixed, and which one to fix first | built | [fix-first](fix-first) |
 | 2026-12-31 | fix-luck: work out how much of an improvement is luck when only the failed runs are repeated after a fix | queued | |
 | 2026-12-31 | judge-scale: check whether an LLM judge really uses its scale from 1 to 5, or gives nearly everything the same grade | queued | |
+| 2027-01-01 | fix-luck: work out how much of an improvement is luck when only the failed cases are run again after a fix | built | [fix-luck](fix-luck) |
+| 2027-01-01 | steady-pass: work out how often an agent passes a task every time and not only once | skipped: public tools already report it | |
+| 2027-01-01 | seen-gap: tell whether a fix helps as much with failures nobody looked at as with those it was written for | queued | |
