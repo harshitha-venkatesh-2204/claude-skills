@@ -61,3 +61,5 @@ Ideas considered for this repository. A built idea links to its folder.
 | 2027-01-01 | fix-luck: work out how much of an improvement is luck when only the failed cases are run again after a fix | built | [fix-luck](fix-luck) |
 | 2027-01-01 | steady-pass: work out how often an agent passes a task every time and not only once | skipped: public tools already report it | |
 | 2027-01-01 | seen-gap: tell whether a fix helps as much with failures nobody looked at as with those it was written for | queued | |
+| 2027-01-02 | judge-scale: work out how many of an LLM judge's grades mean something, and whether fewer grades or pass or fail would do | built | [judge-scale](judge-scale) |
+| 2027-01-02 | judge-halo: tell whether a judge's grades for accuracy, tone and so on measure different things, or one impression given several times | queued | |

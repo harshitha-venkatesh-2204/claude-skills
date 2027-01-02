@@ -14,6 +14,7 @@ A skill is a folder of instructions, sometimes with a script, that Claude loads 
 
 | Skill | What it does | Added |
 | --- | --- | --- |
+| [judge-scale](judge-scale) | Works out how many of an LLM judge's grades mean something, and whether fewer grades or pass or fail would do | 2027-01-02 |
 | [fix-luck](fix-luck) | Works out how much of an improvement is luck when only the failed cases were run again after a fix | 2027-01-01 |
 | [fix-first](fix-first) | Works out how far the pass rate would rise if one kind of failure were fixed, and which kind to fix first | 2026-12-31 |
 | [traffic-fit](traffic-fit) | Works out what an eval score would be on the real mix of requests, and which questions to write next | 2026-12-30 |
